@@ -1,18 +1,259 @@
 {
   "generatedFor": "build/hub_seed.json",
   "totalArticles": 50,
-  "approved": 32,
-  "pending": 18,
+  "approved": 7,
+  "pending": 43,
   "instructions": "برای هر ردیف، titleFa (عنوان فارسی) و summaryFa (دو جمله) را پر کن و در assets/content/editorial_fa.json زیر کلید articles با همین id بگذار. متن انگلیسی را کپی نکن؛ اپ آن را رد می‌کند.",
   "items": [
+    {
+      "id": "8e86d6a2423d477fab3efd4811ec2a479149d0d7",
+      "series": "F1",
+      "publishedAt": "2026-12-01T23:34:16Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/kimi-antonelli-can-match-lewis-hamiltons-mercedes-record-in-abu-dhabi/10879645/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "18794447ab1eae9230aa8feea38f166d49f3585e",
+      "series": "F1",
+      "publishedAt": "2026-12-01T23:24:11Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/mclaren-apologises-to-lando-norris-for-qatar-start-issue-should-never-happen-twice/10879394/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "0350e19121f9109650baad99e328b41e3eecdcde",
+      "series": "F1",
+      "publishedAt": "2026-12-01T18:08:27Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/alex-albon-marries-long-term-partner-lily-muni-he-lifetime-contract-signed/10879761/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "bfb3e581b29078b2f281c41d95e0f5b6bc428503",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-01T18:04:11Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/motogp/news/davide-tardozzi-ducati-replacement-marc-marquez-fernandez/10879750/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "e8868b81c4062b312dad88f55174583119b85088",
+      "series": "F1",
+      "publishedAt": "2026-12-01T17:33:57Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/imsa/news/report-max-verstappen-to-compete-in-rolex-24-at-daytona/10879741/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "112c3db1afacccb125c9ad1a03f2d9aa83b82299",
+      "series": "F1",
+      "publishedAt": "2026-12-01T17:00:00Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/f1/news/1111772/1/ollie-bearman-hits-out-haas-after-losing-crucial-point-audi-qatar-gp",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "82f9d997804a4032291e6c320731fbf97c6da1e3",
+      "series": "F1",
+      "publishedAt": "2026-12-01T16:48:04Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-suggests-qatar-f1-track-changes-either-that-or-we-dont-race-here/10879581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "8258d2d9d82922c98d89f60be37ab98f87973bc6",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-01T16:21:00Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/motogp/news/fabio-quartararo-tops-valencia-test-on-honda-debut-as-motogps-new-850cc-era-begins/10879717/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "469b43370bfdc838af75113d924c776bc65b5b7c",
+      "series": "F1",
+      "publishedAt": "2026-12-01T16:10:25Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-2026-start-time-schedule-how-to-watch/10879708/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "315ea6e88dfb94a7fb3ac0a324c60a2a124f8450",
+      "series": "F1",
+      "publishedAt": "2026-12-01T16:04:56Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-2026-uk-times-schedule-how-to-watch/10879706/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "6b957a3409fde38dba812b2dfdd005bb27e93067",
+      "series": "F1",
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/f1/news/1111767/1/kimi-antonellis-hopes-racing-alongside-max-verstappen-addressed-toto-wolff",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "60c4d47acd8322dd078417f4cc9e8c3532472f4e",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/motogp/results/1111579/1/2026-valencia-motogp-test-results-first-official-850cc-pirelli-lap-times",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "45a1f339f055697e27a98dcd7158b31a5c8a8bbb",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-01T15:57:25Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/motogp/news/1111769/1/fabio-quartararo-tops-valencia-motogp-test-honda-debut-marc-marquez-fifth",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "153309083e8450a249ad84f29b22c52379a0eb58",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-01T15:25:09Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/motogp/news/1111760/1/ducati-no-decision-marc-marquezs-replacement-valencia",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "7b376c15c6addf63cc90a5e5fc2ab0de698da9a2",
+      "series": "F1",
+      "publishedAt": "2026-12-01T15:15:00Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/f1/news/1111753/1/fia-reviews-f1-start-procedures-after-worrying-qatar-gp-safety-scare",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "923712e29901ecf00a90a0bdfd60da90349e8769",
+      "series": "F1",
+      "publishedAt": "2026-12-01T15:13:14Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/the-reason-for-toto-wolff-stopping-kimi-antonellis-fight-with-george-russell-at-f1s-qatar-gp/10879607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "903ad92f404782382907072ac0a4b3c4e600ac99",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-01T14:55:09Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/motogp/news/1111617/1/pictures-2026-valencia-motogp-test",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "23b305c9b5ce32928b17a67af4b9a67912441974",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-01T14:35:10Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/motogp/news/raul-fernandez-surge-como-opcion-real-para-sustituir-a-marquez-en-ducati/10879675/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "19540d0c0658267e038972a363a62fccd22f0a97",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-01T14:30:09Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/motogp/news/1111740/1/pirelli-explains-stance-asymmetric-motogp-tyres",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "65c395a084f8aa95be2397c202263f5f1ff7c481",
+      "series": "F1",
+      "publishedAt": "2026-12-01T14:30:00Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/f1/news/1111738/1/lewis-hamilton-questions-qatar-gps-place-f1-calendar-without-circuit-changes",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "ddadad0d4901972ada3f5d04f6cf6e12e1dfe4f9",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-01T14:00:44Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/motogp/news/ktm-copies-aprilia-fduct-design-2027-850cc-bike/10879669/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "19dfe13fd9bac61cad62793de8b910f47a9c170f",
+      "series": "F1",
+      "publishedAt": "2026-12-01T14:00:02Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/mercedes-apologises-to-ferrari-after-toto-wolff-wrongly-blames-ferrari-for-russells-qatar-gp-damage/10879406/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "4d70f2a382de74b9889c33860bc7f2b83efce7d7",
+      "series": "F1",
+      "publishedAt": "2026-12-01T13:00:02Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/oscar-piastri-power-units-arent-really-the-cause-of-my-struggles-in-2026/10879389/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "c7e1e5b9f5a27a3c76a4f9287dc3e3398f481756",
+      "series": "F1",
+      "publishedAt": "2026-12-01T13:00:00Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/f1/news/1111707/1/fernando-alonsos-cheeky-dakar-joke-highlights-aston-martins-f1-struggles",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "7e4a331b77503413234747393ed7d317b99c4a4d",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-01T12:19:52Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/motogp/news/1111699/1/fabio-quartararos-first-impression-honda-motogp-bike-revealed",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "691af43fd8b15f140b33778314edf9d75c95e686",
+      "series": "F1",
+      "publishedAt": "2026-12-01T12:00:03Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/red-bull-admits-we-owe-him-one-after-isack-hadjars-qatar-front-wing-failure/10879382/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "ae1674b2aa3867b1b93185f20ab5a417c677b025",
+      "series": "F1",
+      "publishedAt": "2026-12-01T12:00:00Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/f1/news/1111690/1/george-russells-private-talks-mercedes-revealed-amid-max-verstappen-feud",
+      "titleFa": "",
+      "summaryFa": ""
+    },
     {
       "id": "f3ab127344945280012d70cb7e87580f90d07a0d",
       "series": "F1",
       "publishedAt": "2026-12-01T11:50:09Z",
       "source": "Motorsport.com",
       "link": "https://www.motorsport.com/f1/news/what-went-wrong-with-lewis-hamiltons-steering-wheel-in-f1-qatar-gp/10879601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "titleEn": "What actually went wrong with Lewis Hamilton’s steering wheel in F1 Qatar GP",
-      "summaryEn": "One number captures the scale of Ferrari's struggles at Formula 1’s Qatar Grand Prix: Kimi Antonelli finished a minute clear of Lewis Hamilton and Charles Leclerc. Yet that gap does not tell the whole story.",
       "titleFa": "",
       "summaryFa": ""
     },
@@ -22,19 +263,6 @@
       "publishedAt": "2026-12-01T11:48:09Z",
       "source": "Crash.net",
       "link": "https://www.crash.net/motogp/news/1111685/1/raul-fernandez-shock-ducati-link-replace-marc-marquez",
-      "titleEn": "Raul Fernandez in shock Ducati link to replace Marc Marquez",
-      "summaryEn": "Raul Fernandez is linked with Marc Marquez’s factory Ducati MotoGP seat, but Trackhouse owner Justin Marks insists his contract stands.",
-      "titleFa": "",
-      "summaryFa": ""
-    },
-    {
-      "id": "903ad92f404782382907072ac0a4b3c4e600ac99",
-      "series": "MotoGP",
-      "publishedAt": "2026-12-01T11:24:09Z",
-      "source": "Crash.net",
-      "link": "https://www.crash.net/motogp/news/1111617/1/pictures-2026-valencia-motogp-test",
-      "titleEn": "PICTURES: 2026 Valencia MotoGP Test",
-      "summaryEn": "First pictures from the 2026 Valencia MotoGP test, marking the official start of the new 850cc/Pirelli era.",
       "titleFa": "",
       "summaryFa": ""
     },
@@ -44,8 +272,6 @@
       "publishedAt": "2026-12-01T11:20:00Z",
       "source": "Crash.net",
       "link": "https://www.crash.net/f1/news/1111672/1/kimi-antonelli-sends-message-toto-wolff-after-qatar-gp-radio-intervention",
-      "titleEn": "Kimi Antonelli sends message to Toto Wolff after Qatar GP radio intervention",
-      "summaryEn": "Kimi Antonelli has played down Toto Wolff's concerns over his battle with George Russell at the Qatar Grand Prix.",
       "titleFa": "",
       "summaryFa": ""
     },
@@ -55,19 +281,6 @@
       "publishedAt": "2026-12-01T11:00:03Z",
       "source": "Motorsport.com",
       "link": "https://www.motorsport.com/f1/news/toto-wolff-has-not-a-lot-of-sympathy-for-cadillac-shareholders-flipping-the-entry/10879361/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "titleEn": "Toto Wolff has “not a lot of sympathy” for Cadillac shareholders “flipping the entry”",
-      "summaryEn": "Fresh off watching Mercedes dominate the 2026 Qatar Grand Prix with a 1–2 finish, Toto Wolff turned his fire toward an off-track saga threatening to reopen Formula 1’s bitterest expansion debate: reports that Cadillac F1’s controlling investors are already exploring a sale. Asked after Sunday’s race at Losail whether talks of a share sale and Cadillac’s delayed in-house engine program ...Keep reading",
-      "titleFa": "",
-      "summaryFa": ""
-    },
-    {
-      "id": "60c4d47acd8322dd078417f4cc9e8c3532472f4e",
-      "series": "MotoGP",
-      "publishedAt": "2026-12-01T11:00:00Z",
-      "source": "Crash.net",
-      "link": "https://www.crash.net/motogp/results/1111579/1/2026-valencia-motogp-test-results-first-official-850cc-pirelli-lap-times",
-      "titleEn": "2026 Valencia MotoGP Test Results: First official 850cc lap times",
-      "summaryEn": "12pm results as the Valencia MotoGP test officially launches the 850cc era, with major rider moves, five rookies and the arrival of Pirelli tyres.",
       "titleFa": "",
       "summaryFa": ""
     },
@@ -77,8 +290,6 @@
       "publishedAt": "2026-12-01T10:56:25Z",
       "source": "Motorsport.com",
       "link": "https://www.motorsport.com/motogp/news/first-images-of-marc-marquez-aboard-850cc-ducati-in-final-motogp-appearance/10879564/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
-      "titleEn": "First images of Marc Marquez aboard 850cc Ducati in final MotoGP appearance",
-      "summaryEn": "Marc Marquez took to the track on Tuesday morning in what will be his final official appearance as a MotoGP rider, putting Ducati's new 850cc prototype through its paces at the Valencia test. Marquez was immediately on pace on his first run, initially going third-quickest with a 1m30.455s before posting a time of 1m30.122s to snatch the top spot on the timesheets from team-mate Pedro ...Keep reading",
       "titleFa": "",
       "summaryFa": ""
     },
@@ -88,8 +299,6 @@
       "publishedAt": "2026-12-01T10:42:04Z",
       "source": "Motorsport.com",
       "link": "https://www.motorsport.com/motogp/news/motogps-new-850cc-era-begins-with-highly-anticipated-valencia-test/10879590/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
-      "titleEn": "MotoGP’s new 850cc era begins with highly-anticipated Valencia test",
-      "summaryEn": "MotoGP’s new 850cc era is finally under way, with Tuesday’s Valencia test marking the official start of the 2027 season. Although the manufacturers had already carried out extensive private testing with their new bikes, Tuesday marked the first opportunity for them to run the prototypes in public.",
       "titleFa": "",
       "summaryFa": ""
     },
@@ -99,8 +308,6 @@
       "publishedAt": "2026-12-01T10:40:00Z",
       "source": "Crash.net",
       "link": "https://www.crash.net/f1/news/1111659/1/stefano-domenicali-makes-defiant-statement-over-future-f1-engines",
-      "titleEn": "Stefano Domenicali makes defiant statement over future of F1 engines",
-      "summaryEn": "Stefano Domenicali has outlined his vision for Formula 1's future power units ahead of the planned return of V8 engines in 2030.",
       "titleFa": "",
       "summaryFa": ""
     },
@@ -110,8 +317,6 @@
       "publishedAt": "2026-12-01T10:15:48Z",
       "source": "Crash.net",
       "link": "https://www.crash.net/motogp/news/1111650/1/vr46-provides-rider-update-ducati-still-looks-marc-marquez-replacement",
-      "titleEn": "VR46 provides rider update as Ducati still looks for Marc Marquez replacement",
-      "summaryEn": "Pablo Nieto says there haven’t been many discussions with Ducati over 2027 riders",
       "titleFa": "",
       "summaryFa": ""
     },
@@ -121,8 +326,6 @@
       "publishedAt": "2026-12-01T10:08:17Z",
       "source": "Crash.net",
       "link": "https://www.crash.net/motogp/news/1111643/1/first-look-jorge-martin-begins-yamaha-motogp-career-valencia-test",
-      "titleEn": "FIRST LOOK: Jorge Martin begins Yamaha MotoGP career at Valencia test",
-      "summaryEn": "Jorge Martin begins his Yamaha MotoGP career at Valencia, as he also samples 850cc machinery and Pirelli tyres for the first time.",
       "titleFa": "",
       "summaryFa": ""
     },
@@ -132,8 +335,6 @@
       "publishedAt": "2026-12-01T09:57:23Z",
       "source": "Crash.net",
       "link": "https://www.crash.net/motogp/news/1111636/1/first-look-fabio-quartararo-makes-honda-debut-valencia-motogp-test",
-      "titleEn": "First look: Fabio Quartararo makes Honda debut in Valencia MotoGP test",
-      "summaryEn": "Fabio Quartararo has ridden his first laps on the Honda",
       "titleFa": "",
       "summaryFa": ""
     },
@@ -143,8 +344,6 @@
       "publishedAt": "2026-12-01T09:45:09Z",
       "source": "Crash.net",
       "link": "https://www.crash.net/motogp/news/1111634/1/first-look-pecco-bagnaia-makes-aprilia-motogp-debut-2026-valencia-test",
-      "titleEn": "FIRST LOOK: Pecco Bagnaia makes Aprilia MotoGP debut at 2026 Valencia test",
-      "summaryEn": "Pecco Bagnaia begins his Aprilia MotoGP career at Valencia.",
       "titleFa": "",
       "summaryFa": ""
     },
@@ -154,8 +353,6 @@
       "publishedAt": "2026-12-01T09:42:52Z",
       "source": "Crash.net",
       "link": "https://www.crash.net/motogp/news/1111627/1/first-look-pedro-acosta-makes-his-ducati-motogp-debut-valencia-test",
-      "titleEn": "First look: Pedro Acosta makes his Ducati MotoGP debut in Valencia test",
-      "summaryEn": "Pedro Acosta has completed his first laps on the Ducati in MotoGP",
       "titleFa": "",
       "summaryFa": ""
     },
@@ -165,8 +362,6 @@
       "publishedAt": "2026-12-01T09:40:00Z",
       "source": "Crash.net",
       "link": "https://www.crash.net/f1/news/1111626/1/colton-herta-receives-public-apology-will-buxton-after-brutal-criticism",
-      "titleEn": "Colton Herta receives public apology from Will Buxton after brutal criticism",
-      "summaryEn": "Will Buxton has publicly apologised to Colton Herta after his previous criticism of the American driver's decision to walk away from F2",
       "titleFa": "",
       "summaryFa": ""
     },
@@ -176,8 +371,6 @@
       "publishedAt": "2026-12-01T09:20:34Z",
       "source": "Motorsport.com",
       "link": "https://www.motorsport.com/f1/news/liam-lawson-apologises-for-rude-clash-with-arvid-lindblad-in-qatar-gp/10879481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "titleEn": "Liam Lawson apologises for \"rude\" clash with Arvid Lindblad in Qatar GP",
-      "summaryEn": "Liam Lawson apologised for the lap-one clash with his Racing Bulls Formula 1 team-mate Arvid Lindblad at the Qatar Grand Prix. Lindblad started eighth with Lawson in 10th at Lusail on Sunday but the former dropped behind Ferrari’s Lewis Hamilton at Turn 1, leaving him vulnerable to an attack from the Kiwi.",
       "titleFa": "",
       "summaryFa": ""
     },
@@ -187,8 +380,6 @@
       "publishedAt": "2026-12-01T09:10:09Z",
       "source": "Crash.net",
       "link": "https://www.crash.net/motogp/news/1111599/1/pecco-bagnaias-defiant-first-words-aprilia-motogp-rider",
-      "titleEn": "Pecco Bagnaia's defiant first words as an Aprilia MotoGP rider",
-      "summaryEn": "Pecco Bagnaia delivers a defiant message to his new Aprilia team as the 2027 MotoGP era begins at Valencia today.",
       "titleFa": "",
       "summaryFa": ""
     },
@@ -198,8 +389,6 @@
       "publishedAt": "2026-12-01T08:13:25Z",
       "source": "Crash.net",
       "link": "https://www.crash.net/motogp/live/1044238/motogp-valencia-test-live-updates-new-850cc-era-begins",
-      "titleEn": "MotoGP Valencia Test LIVE: Updates as Ducati leads first 850cc test",
-      "summaryEn": "Live updates from the MotoGP post-season Valencia test",
       "titleFa": "",
       "summaryFa": ""
     }
