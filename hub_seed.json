@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T04:23:01Z",
+  "generatedAt": "2026-12-06T16:28:02Z",
   "entries": {
     "sports": {
-      "generatedAt": "2026-12-06T04:23:01Z",
+      "generatedAt": "2026-12-06T16:28:02Z",
       "season": 2026,
       "races": [
         {
@@ -1787,7 +1787,7 @@
         {
           "id": "F2-2026-12-06",
           "series": "F2",
-          "name": "Abu Dhabi",
+          "name": "Emirati Grand Prix",
           "circuit": "Yas Marina Circuit",
           "city": "Abu Dhabi",
           "country": "امارات",
@@ -1824,11 +1824,401 @@
       ]
     },
     "articles": {
-      "generatedAt": "2026-12-06T04:23:01Z",
+      "generatedAt": "2026-12-06T16:28:02Z",
       "count": 400,
       "offset": 0,
       "limit": 50,
       "articles": [
+        {
+          "id": "26ce5255201f8ea9d9084a612b31b0a07eee8022",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T16:21:37Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YBVjddJY/s6/george-russell-mercedes-a10881067-b705-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/sergio-perez-praised-by-f1-fans-for-checking-on-struggling-george-russell-after-abu-dhabi-gp/10881067/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "eb4c825620e08b528579334713f68d54340ed19b",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T16:15:01Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/si202612060193.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112219/1/max-verstappen-wanted-retire-car-abu-dhabi-gp-kept-me-going",
+          "readMinutes": 1
+        },
+        {
+          "id": "41cb5f3b5b32a39f89259399325de4ef7ad72c83",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T16:12:39Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YBVjddJY/s6/george-russell-mercedes-a10881040-b705-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/russell-defends-norris-pass-and-says-abu-dhabi-track-limits-line-should-not-decide-title-fight/10881040/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "49f264615e0ebabc2e1f50727b6959341702c20d",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T16:10:58Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459159_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112220/1/not-good-charles-leclerc-slams-ferrari-f1-struggles",
+          "readMinutes": 1
+        },
+        {
+          "id": "c7d351931de75b1cbd3fc454a10206e4738a2e7c",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T16:02:04Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/68Vw1PQ2/s6/max-verstappen-red-bull-racing.jpg",
+          "link": "https://www.motorsport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881042/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "ad8829d210f8db6150c84d47ff0e8ea0caa388c8",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T15:52:14Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/Y9lNO172/s6/oscar-piastri-mclaren-a10881029-b706-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/no-regrets-over-piastri-call-stella-says-mclaren-nailed-pit-timing-despite-near-miss/10881029/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "d06e885b55cfc9811f4b30c9ce60eef71cc34bf1",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T15:50:00Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460022_hires-3.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112217/1/lewis-hamilton-consoles-glum-isack-hadjar-after-slowing-down-team-abu-dhabi",
+          "readMinutes": 1
+        },
+        {
+          "id": "559d8dcb84a498b6b72bac470396bfcea2b3c8c6",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T15:37:13Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0LdeRrm0/s6/lando-norris-mclaren-a10881022-b706-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/stella-urges-stewards-to-protect-racing-room-after-norris-russell-flashpoint/10881022/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "3ad1b006e469cc424787377ef367b190ccdfd910",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T15:27:06Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460226_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/feature/1111788/1/f1-2026-driver-head-heads-who-won-battle-each-team",
+          "readMinutes": 1
+        },
+        {
+          "id": "1daf159201314e81e4ddcdf0c31a3ea979760293",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T15:14:04Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/si202612060400.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112215/1/teary-max-verstappen-explains-emotional-abu-dhabi-gp-victory",
+          "readMinutes": 1
+        },
+        {
+          "id": "e7b60bc47f915486f91161627b61fd4abe366d4b",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T15:03:52Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6zoDZ370/s6/lando-norris-mclaren.jpg",
+          "link": "https://www.motorsport.com/f1/news/lando-norris-investigation-threatens-mclarens-p3-in-f1-constructors-championship/10881008/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "591e88779eec513ee5927cd4fca7c5f672dfbcbd",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T14:59:24Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/24QGjO5Y/s6/max-verstappen-red-bull-racing-a10881005-b707-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/max-verstappen-dedicates-emotional-abu-dhabi-win-to-late-uncle-i-promised-my-family/10881005/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "7f6b66aad696cbb782a526280a29b780da1874ec",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T14:55:52Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459511_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112211/1/lando-norris-under-investigation-mclaren-risk-losing-third-f1-standings",
+          "readMinutes": 1
+        },
+        {
+          "id": "6f9c44365ff69847f43ea0b71aad7dc5546dc17f",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T14:49:16Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460264_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/results/1112212/1/formula-1-2026-final-world-championship-standings",
+          "readMinutes": 1
+        },
+        {
+          "id": "9fc41b4dd38ee503a5d307adeab4ba2e62847cbb",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T14:49:01Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YBVjdb8Y/s6/valtteri-bottas-cadillac-racin.jpg",
+          "link": "https://www.motorsport.com/f1/news/five-quick-takeaways-from-abu-dhabi-gp/10880964/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "ae1e97efaf95d02eeed03a87d0566151d30cd06d",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T14:45:01Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/24QGjO5Y/s6/max-verstappen-red-bull-racing-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-race-report-10880975/10880975/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "3606a3795fa5dcf4fffaddceecd4745f4aa65333",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T14:40:00Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460623_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/results/1112208/1/f1-abu-dhabi-grand-prix-full-race-results",
+          "readMinutes": 1
+        },
+        {
+          "id": "5c331765c17bf75c740a61b1f81ad9bb2aca377d",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T14:39:01Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/si202612060401.jpg?width=1200",
+          "link": "https://www.crash.net/f1/race-report/1112207/1/max-verstappen-wins-thrilling-abu-dhabi-gp-daring-oscar-piastri-overtake",
+          "readMinutes": 1
+        },
+        {
+          "id": "8a305b4b6c6cec281ce19620fb329a6bd7cdd4dd",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T14:09:14Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2Qed1mP2/s6/oliver-bearman-haas-f1-team-a10880981-b708-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/oliver-bearman-asked-to-sign-12million-richard-mille-on-a-yacht-at-abu-dhabi-gp/10880981/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "83fababaa461b108d46777ee32c2a57d58e16c01",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T13:49:38Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVPJJW0/s6/lewis-hamilton-ferrari-a10880978-b708-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/lewis-hamilton-reads-out-his-spotify-wrapped-but-ferrari-keeps-his-top-artist-secret/10880978/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "dfab3e0cb443e2305a40c9a70059f84d4948804a",
+          "series": "MotoGP",
+          "category": "news",
+          "publishedAt": "2026-12-06T13:34:23Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1369521_hires.jpg?width=1200",
+          "link": "https://www.crash.net/motogp/news/1112155/1/why-hondas-motogp-valencia-test-pace-wasnt-surprise",
+          "readMinutes": 1
+        },
+        {
+          "id": "4de4206a15939cf3758ea60ac4ee3a75aa62f570",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T12:00:00Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460753_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-will-isack-hadjar-convert-surprise-pole-maiden-win",
+          "readMinutes": 1
+        },
+        {
+          "id": "a067075cb0523fa791e3ec5caf614f2bb18b53e6",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T11:13:59Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6gplLMm0/s6/oracle-red-bull-racing-team-ra.jpg",
+          "link": "https://www.motorsport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880922/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "fb8c03b50edf988a95e22577888ccd94328630c2",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T11:06:00Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/si202612040286.jpg?width=1200",
+          "link": "https://www.crash.net/f1/results/1112081/1/f1-abu-dhabi-grand-prix-full-starting-grid-after-qualifying",
+          "readMinutes": 1
+        },
+        {
+          "id": "beedb3067d20a28752d4985c73343e381a00cbb6",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T10:55:00Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459949_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1111577/1/what-time-next-f1-race-full-abu-dhabi-gp-schedule-and-how-watch",
+          "readMinutes": 1
+        },
+        {
+          "id": "043b15610d47e5c49f2deafb0025669705085610",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T10:50:00Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-04/si202411240350.jpg?width=1200",
+          "link": "https://www.crash.net/f1/feature/1092971/1/five-best-max-verstappen-and-gianpiero-lambiase-f1-radio-exchanges",
+          "readMinutes": 1
+        },
+        {
+          "id": "098af5c0ab4f22736dfa4a5f8cbcdb9744f5adee",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T10:45:00Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459685_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112107/1/max-verstappen-reflects-family-bereavement-ahead-f1-season-finale",
+          "readMinutes": 1
+        },
+        {
+          "id": "20b32bbd2af6c544ae71248315e322a7eac0883e",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T10:38:57Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0JXRy5yY/s6/isack-hadjar-red-bull-racing-m.jpg",
+          "link": "https://www.motorsport.com/f1/news/mclaren-on-abu-dhabi-fight-with-red-bull-max-verstappen-will-want-to-win-not-play-tactical-games/10880926/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "ff5127dc2450b0d808eddb4d5cd6557b5dde99e9",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T10:28:50Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0JXRyvpY/s6/george-russell-mercedes-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880896/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "b1ef80761720db5c61e614d368cbdf5342edcd2e",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T10:28:50Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459550_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112106/1/fernando-alonso-provides-f1-retirement-hint-candid-martin-brundle-interview",
+          "readMinutes": 1
+        },
+        {
+          "id": "413482e2d2ea316b147e611a64aa7181d6e820bb",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T10:17:00Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459880_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112105/1/f1-announces-major-abu-dhabi-grand-prix-contract-extension-until-2040",
+          "readMinutes": 1
+        },
+        {
+          "id": "6093c37f1eec571d11d16ac3c9fc0b3b0088c7b0",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T10:12:19Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2Qe8m832/s6/f1-cars-lined-up-at-the-start-.jpg",
+          "link": "https://www.motorsport.com/f1/news/abu-dhabi-gp-lands-10-year-contract-extension-with-f1-until-2040/10880902/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "d006381c8e65d6fe949b7c8fcfba0c3a03bba3ca",
+          "series": "MotoGP",
+          "category": "news",
+          "publishedAt": "2026-12-06T10:07:53Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1365149_hires.jpg?width=1200",
+          "link": "https://www.crash.net/motogp/news/1112104/1/marc-marquez-explains-why-he-kept-motogp-retirement-decision-secret-ducati",
+          "readMinutes": 1
+        },
+        {
+          "id": "3c920b1c26ca3525bdd5dbd898e1bcb7929b907c",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T09:40:00Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1396704_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112103/1/mclaren-join-mercedes-questioning-cadillac-f1-ownership-amid-sale-speculation",
+          "readMinutes": 1
+        },
+        {
+          "id": "232ac5d54693e69e0b6c496458c5f8f33707fdb1",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T09:31:05Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1458471_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f2/news/1112101/1/alpine-f1-junior-alex-dunne-wins-f2-title-first-corner-crash-nikola-tsolov",
+          "readMinutes": 1
+        },
+        {
+          "id": "66a02204ca812ac9f37c6702658733724e916993",
+          "series": "MotoGP",
+          "category": "news",
+          "publishedAt": "2026-12-06T09:28:51Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1368685_hires.jpg?width=1200",
+          "link": "https://www.crash.net/motogp/news/1112102/1/motogp-hopeful-advanced-discussions-trackhouse-amid-ducati-dilemma",
+          "readMinutes": 1
+        },
+        {
+          "id": "3ff3894e1c20735dde94dd339a3ff5d0e364472a",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T08:58:12Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren.jpg",
+          "link": "https://www.motorsport.com/f1/news/zak-brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880882/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "125068bf345d9347174621c79c2e00682bf83959",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T08:42:56Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVPJOq0/s6/isack-hadjar-red-bull-racing-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/how-isack-hadjar-raised-his-game-in-f1-watching-the-other-guys-drive-made-me-hungry/10880849/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "d4a90c1910676d5bbedf36101fbef0cb2c2491b0",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T08:19:26Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/63QaRMg2/s6/isack-hadjar-red-bull-racing.jpg",
+          "link": "https://www.motorsport.com/f1/news/will-max-verstappen-help-isack-hadjar-to-his-first-f1-win-beating-mclaren-is-the-main-target/10880846/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
         {
           "id": "10062131ced7ae0d2941a5cfbe87015be3c09112",
           "series": "F1",
@@ -1857,16 +2247,6 @@
           "source": "Motorsport.com",
           "imageUrl": "https://cdn-1.motorsport.com/images/amp/YWKAMVBY/s6/oscar-piastri-mclaren.jpg",
           "link": "https://www.motorsport.com/f1/news/mclaren-flattered-itself-with-practice-pace-not-surprised-by-abu-dhabi-f1-quali-deficit/10880824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "beedb3067d20a28752d4985c73343e381a00cbb6",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T17:24:45Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459949_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1111577/1/what-time-next-f1-race-full-abu-dhabi-gp-schedule-and-how-watch",
           "readMinutes": 1
         },
         {
@@ -1947,386 +2327,6 @@
           "source": "Crash.net",
           "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460093_hires.jpg?width=1200",
           "link": "https://www.crash.net/f1/news/1112093/1/jenson-button-suggests-max-verstappen-rattled-isack-hadjar-pole-abu-dhabi-gp",
-          "readMinutes": 1
-        },
-        {
-          "id": "07178929401a902a936d82d94f73bc2bfd5463af",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T16:30:02Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2y7Qrkp6/s6/george-russell-mercedes-alexan-a10880711-b708-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/george-russell-nervous-for-wedding-speech-at-alex-albons-upcoming-thailand-celebrations/10880711/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "113af0c891f3e4827bfb09b1df269b876a0fa780",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T16:30:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459576_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1112092/1/charles-leclerc-makes-bleak-admission-ahead-f1-season-finale-abu-dhabi",
-          "readMinutes": 1
-        },
-        {
-          "id": "6e3068614232fee544f0721f2c060b282096a5f8",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T16:26:34Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2GdKEjEY/s6/max-verstappen-red-bull-racing.jpg",
-          "link": "https://www.motorsport.com/f1/news/again-it-didnt-work-out-on-my-side-max-verstappen-puzzled-by-persistent-balance-issues/10880759/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "c5dbabeba9247a0beacd6aec7d9323d33ac2f3b5",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T16:18:45Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0LdeRlN0/s6/lewis-hamilton-ferrari-isack-h.jpg",
-          "link": "https://www.motorsport.com/f1/news/they-got-rid-of-the-old-guy-lewis-hamilton-lands-helmut-marko-dig-after-hadjars-maiden-f1-pole/10880753/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "bf8eb1e3de2919cd7ed1806849ee4da94a663c3a",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T16:06:27Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/Y9lNOEx2/s6/max-verstappen-red-bull-racing-a10880740-b707-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/max-verstappen-admits-weird-balance-struggle-as-isack-hadjar-takes-abu-dhabi-pole/10880740/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "8135dc276656c95ad8acfb991a6e5b5668fd6e8a",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T16:05:52Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459687_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1112089/1/lewis-hamilton-says-ferraris-abu-dhabi-qualifying-pace-when-i-was-mercedes",
-          "readMinutes": 1
-        },
-        {
-          "id": "f7477cfe4d55268dfa487368165c44a55339ded3",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T15:59:02Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460035_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1112088/1/isack-hadjar-reveals-key-maiden-f1-pole-i-didnt-learn-how-drive",
-          "readMinutes": 1
-        },
-        {
-          "id": "7bcf66c84229b81404079a95538c06e0ad969c47",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T15:55:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459592_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1112086/1/max-verstappen-explains-red-bull-struggles-after-qualifying-defeat-isack-hadjar",
-          "readMinutes": 1
-        },
-        {
-          "id": "28fabc9d6c86f18ba9e11ff438be0c7e75722d65",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T15:53:26Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2wlK8MeY/s6/isack-hadjar-red-bull-racing-a10880732-b707-5.jpg",
-          "link": "https://www.motorsport.com/f1/news/laurent-mekies-explains-why-isack-hadjar-found-grip-that-max-verstappen-couldnt-in-abu-dhabi-qualif/10880732/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "7e028eee10b7d0c13d7eace8481fe4d51bfea80e",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T15:26:57Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YBVjdpnY/s6/isack-hadjar-red-bull-racing.jpg",
-          "link": "https://www.motorsport.com/f1/news/2026-f1-abu-dhabi-grand-prix-starting-grid/10880724/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "dd3c0e70721e66e3ef52ac6d6a019378a476a661",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T15:17:53Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6n7ba7l0/s6/charles-leclerc-ferrari-george.jpg",
-          "link": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-final-stats-after-abu-dhabi-gp/10880451/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "e5c1f9e3a6bc2c71cc9baa0345ab05897416a4a8",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T15:15:45Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/25dL5pQ0/s6/isack-hadjar-red-bull-racing-3.jpg",
-          "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-qualifying-report-10880687/10880687/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "0d4ef1d172dd651f79500c754d5540717f8c99ea",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T15:15:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459839_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/results/1112083/1/f1-abu-dhabi-grand-prix-full-qualifying-results",
-          "readMinutes": 1
-        },
-        {
-          "id": "3d4b3c98d9818b391e14fbaf096eb9f598dd1c09",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T15:10:02Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460008_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1112080/1/isack-hadjar-takes-first-f1-pole-season-ending-abu-dhabi-gp",
-          "readMinutes": 1
-        },
-        {
-          "id": "fb8c03b50edf988a95e22577888ccd94328630c2",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T15:09:21Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/si202612040286.jpg?width=1200",
-          "link": "https://www.crash.net/f1/results/1112081/1/f1-abu-dhabi-grand-prix-full-starting-grid-after-qualifying",
-          "readMinutes": 1
-        },
-        {
-          "id": "3cb73acb4c4850e3849c261bffe147c3ed90fab0",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T14:02:56Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YMXb1yK2/s6/lewis-hamilton-ferrari-a10880695-b708-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/inside-lewis-hamiltons-sold-out-19500-suite-at-the-f1-abu-dhabi-gp/10880695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "7bc4b270d6d8e6130de068e6bc11896f44aa4195",
-          "series": "MotoGP",
-          "category": "news",
-          "publishedAt": "2026-12-05T13:17:45Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/68Vw5bl2/s6/fabio-quartararo-yamaha-factor-2.jpg",
-          "link": "https://www.motorsport.com/motogp/news/thieves-target-fabio-quartararos-luxury-home-in-andorra-during-valencia-gp/10880671/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "367463650b66c69d1aaca4de1274b404678fdcdb",
-          "series": "MotoGP",
-          "category": "news",
-          "publishedAt": "2026-12-05T13:12:06Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1365896_hires.jpg?width=1200",
-          "link": "https://www.crash.net/motogp/news/1112025/1/fabio-quartararos-home-burgled-while-he-was-racing-valencia-motogp-finale",
-          "readMinutes": 1
-        },
-        {
-          "id": "de20e13b55bd9bedaeb46cdb9261194454ff8fff",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T13:00:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459737_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-qualifying-updates",
-          "readMinutes": 1
-        },
-        {
-          "id": "a201c9bb7794458f788f977d7c11340f16e99989",
-          "series": "MotoGP",
-          "category": "news",
-          "publishedAt": "2026-12-05T12:38:33Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/25dL1Jl0/s6/raul-fernandez-trackhouse-raci-2.jpg",
-          "link": "https://www.motorsport.com/motogp/news/raul-fernandez-compare-bikes-850cc-1000cc/10880240/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "8705d25be9409f3cec4962dda14c704f7b308b26",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T11:41:59Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YXyK74j6/s6/lando-norris-mclaren-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp3-report/10880637/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "94fb42dafddf297c48f704fc0689e67e7a70d4de",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T11:40:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1458997_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/results/1112019/1/f1-abu-dhabi-grand-prix-full-final-practice-results",
-          "readMinutes": 1
-        },
-        {
-          "id": "c5ba0f95c4031ab022879d8629907d2f5cd18588",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T11:33:47Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459054_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1112018/1/lando-norris-tops-final-abu-dhabi-practice-mclaren-red-bull-battle-hots",
-          "readMinutes": 1
-        },
-        {
-          "id": "ff8822258fce193727245cacde5b3681a1781b5e",
-          "series": "MotoGP",
-          "category": "news",
-          "publishedAt": "2026-12-05T11:25:04Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_792699_hires.jpg?width=1200",
-          "link": "https://www.crash.net/motogp/news/1112016/1/marc-marquez-calls-valentino-rossi-his-most-intelligent-motogp-rival",
-          "readMinutes": 1
-        },
-        {
-          "id": "043b15610d47e5c49f2deafb0025669705085610",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T10:30:15Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-04/si202411240350.jpg?width=1200",
-          "link": "https://www.crash.net/f1/feature/1092971/1/five-best-max-verstappen-and-gianpiero-lambiase-f1-radio-exchanges",
-          "readMinutes": 1
-        },
-        {
-          "id": "d3e399171ee9ac4f2446af3e30bac79c0eb89f98",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T09:52:28Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/si202607190147.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1111966/1/mclaren-reveals-plan-place-red-bull-gianpiero-lambiase-move",
-          "readMinutes": 1
-        },
-        {
-          "id": "d29f263db71ca32773192f063fbe4deabe4b9c39",
-          "series": "MotoGP",
-          "category": "news",
-          "publishedAt": "2026-12-05T09:39:21Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1367692_hires.jpg?width=1200",
-          "link": "https://www.crash.net/motogp/news/1111964/1/motogp-governing-body-fim-announces-results-presidential-election",
-          "readMinutes": 1
-        },
-        {
-          "id": "c51a770f73ca14999126158f96bd9b39bdd3879e",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T09:31:44Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2wlKajpY/s6/lewis-hamilton-ferrari-a10880607-b708-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/elon-musk-hits-back-at-lewis-hamiltons-criticism-of-the-worlds-richest-people/10880607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "61a70379db9be3a4b5545db4f447f3359936af14",
-          "series": "MotoGP",
-          "category": "news",
-          "publishedAt": "2026-12-05T09:27:38Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/68Vw55Q2/s6/brad-binder-red-bull-ktm-facto.jpg",
-          "link": "https://www.motorsport.com/motogp/news/brad-binder-has-made-his-peace-with-end-of-motogp-career/10879384/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "e6979627bad4c08943c018c5e2870cb500ff6400",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T09:15:03Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1458663_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1111960/1/lewis-hamilton-branded-hypocrite-elon-musk-after-calling-out-trillionaire",
-          "readMinutes": 1
-        },
-        {
-          "id": "2825c26942567808e0d6475a01908fcb7093f589",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T09:15:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1450993_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1111959/1/pirelli-reveals-new-f1-tyres-2027",
-          "readMinutes": 1
-        },
-        {
-          "id": "f61f727f15274ca03dbb6f484e38e65e125f5122",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T09:04:07Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0Zq81zL6/s6/charles-leclerc-ferrari-freder.jpg",
-          "link": "https://www.motorsport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880592/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "9f9987f01676109740fe684f28284f34abd52b11",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T08:11:51Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6lmdzA10/s6/cadillac-pirelli-test-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/pirelli-to-boost-f1-strategy-with-softest-c6-compound-for-2027/10880581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "e93062ff972d5d39dbb334b657aa54324a8fd8b1",
-          "series": "MotoGP",
-          "category": "news",
-          "publishedAt": "2026-12-05T08:00:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1365324_hires_1600x900.jpg?width=1200",
-          "link": "https://www.crash.net/motogp/feature/1111956/1/how-bbc-just-proved-marc-marquez-correct-spoty-omission",
-          "readMinutes": 1
-        },
-        {
-          "id": "004a72d760f24af30ac464d7e7ffe05d30499f27",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-04T22:53:16Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVPaaO0/s6/andrea-kimi-antonelli-mercedes-a10880478-b705-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/bradley-lord-flags-mercedes-urgent-abu-dhabi-mystery-after-qatar-rout-half-a-second-off/10880478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "b5b63e9139fd339cb4dec4d156d706f94a5a1dc6",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-04T22:46:36Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2GdKZbEY/s6/george-russell-mercedes-andrea-a10880463-b705-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/fred-vasseur-warns-mercedes-george-russell-wont-accept-to-stay-behind-kimi-antonelli/10880463/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "f1c6dc13496ff4bde1bbb00cc437ad68fbcb4b4e",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-04T22:02:50Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0arEdzP2/s6/toto-wolff-mercedes-a10880446-b705-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/toto-wolff-stefano-domenicali-needs-to-pay-for-missing-f1-team-bosses-dinner/10880446/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "02a151877596f97d42572caa041667769e6320ba",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-04T18:59:20Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6DGgrd9Y/s6/george-russell-mercedes.jpg",
-          "link": "https://www.motorsport.com/f1/news/half-a-second-off-mercedes-puzzled-by-lack-of-pace-in-abu-dhabi-after-qatar-dominance/10880537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
           "readMinutes": 1
         }
       ]
@@ -2705,9 +2705,9 @@
       "drivers": [
         {
           "position": 1,
-          "points": 223,
+          "points": 237,
           "wins": 2,
-          "podiums": 9,
+          "podiums": 10,
           "driverId": "alex-dunne",
           "teamId": "",
           "driverName": "Alex Dunne",
@@ -2745,7 +2745,7 @@
         },
         {
           "position": 5,
-          "points": 160,
+          "points": 166,
           "wins": 3,
           "podiums": 6,
           "driverId": "noel-leon",
@@ -2755,9 +2755,9 @@
         },
         {
           "position": 6,
-          "points": 147,
+          "points": 159,
           "wins": 3,
-          "podiums": 8,
+          "podiums": 9,
           "driverId": "dino-beganovic",
           "teamId": "",
           "driverName": "Dino Beganovic",
@@ -2785,7 +2785,7 @@
         },
         {
           "position": 9,
-          "points": 96,
+          "points": 104,
           "wins": 0,
           "podiums": 4,
           "driverId": "laurens-van-hoepen",
@@ -2805,7 +2805,7 @@
         },
         {
           "position": 11,
-          "points": 82,
+          "points": 85,
           "wins": 1,
           "podiums": 2,
           "driverId": "ritomo-miyata",
@@ -2815,7 +2815,7 @@
         },
         {
           "position": 12,
-          "points": 71,
+          "points": 75,
           "wins": 0,
           "podiums": 1,
           "driverId": "tasanapol-inthraphuvasak",
@@ -2835,22 +2835,22 @@
         },
         {
           "position": 14,
+          "points": 48,
+          "wins": 1,
+          "podiums": 2,
+          "driverId": "john-bennett",
+          "teamId": "",
+          "driverName": "John Bennett",
+          "teamName": null
+        },
+        {
+          "position": 15,
           "points": 43,
           "wins": 0,
           "podiums": 3,
           "driverId": "rafael-villagomez",
           "teamId": "",
           "driverName": "Rafael Villagómez",
-          "teamName": null
-        },
-        {
-          "position": 15,
-          "points": 38,
-          "wins": 1,
-          "podiums": 2,
-          "driverId": "john-bennett",
-          "teamId": "",
-          "driverName": "John Bennett",
           "teamName": null
         },
         {
@@ -2865,7 +2865,7 @@
         },
         {
           "position": 17,
-          "points": 31,
+          "points": 33,
           "wins": 0,
           "podiums": 1,
           "driverId": "sebastian-montoya",
@@ -2898,13 +2898,23 @@
           "points": 21,
           "wins": 0,
           "podiums": 0,
+          "driverId": "ugo-ugochukwu",
+          "teamId": "",
+          "driverName": "Ugo Ugochukwu",
+          "teamName": null
+        },
+        {
+          "position": 21,
+          "points": 21,
+          "wins": 0,
+          "podiums": 0,
           "driverId": "mari-boya",
           "teamId": "",
           "driverName": "Mari Boya",
           "teamName": null
         },
         {
-          "position": 21,
+          "position": 22,
           "points": 15,
           "wins": 0,
           "podiums": 0,
@@ -2914,7 +2924,7 @@
           "teamName": null
         },
         {
-          "position": 22,
+          "position": 23,
           "points": 10,
           "wins": 0,
           "podiums": 0,
@@ -2924,8 +2934,8 @@
           "teamName": null
         },
         {
-          "position": 23,
-          "points": 4,
+          "position": 24,
+          "points": 6,
           "wins": 0,
           "podiums": 0,
           "driverId": "freddie-slater",
@@ -2934,23 +2944,13 @@
           "teamName": null
         },
         {
-          "position": 24,
+          "position": 25,
           "points": 2,
           "wins": 0,
           "podiums": 0,
           "driverId": "hiyu-yamakoshi",
           "teamId": "",
           "driverName": "Hiyu Yamakoshi",
-          "teamName": null
-        },
-        {
-          "position": 25,
-          "points": 2,
-          "wins": 0,
-          "podiums": 0,
-          "driverId": "ugo-ugochukwu",
-          "teamId": "",
-          "driverName": "Ugo Ugochukwu",
           "teamName": null
         },
         {
@@ -2987,7 +2987,7 @@
       "teams": [
         {
           "position": 1,
-          "points": 380,
+          "points": 386,
           "wins": 8,
           "podiums": 15,
           "driverId": "",
@@ -2997,9 +2997,9 @@
         },
         {
           "position": 2,
-          "points": 341,
+          "points": 355,
           "wins": 4,
-          "podiums": 12,
+          "podiums": 13,
           "driverId": "",
           "teamId": "rodin-motorsport",
           "driverName": null,
@@ -3007,7 +3007,7 @@
         },
         {
           "position": 3,
-          "points": 316,
+          "points": 318,
           "wins": 6,
           "podiums": 9,
           "driverId": "",
@@ -3027,9 +3027,9 @@
         },
         {
           "position": 5,
-          "points": 184,
+          "points": 198,
           "wins": 3,
-          "podiums": 9,
+          "podiums": 10,
           "driverId": "",
           "teamId": "dams-lucas-oil",
           "driverName": null,
@@ -3037,7 +3037,7 @@
         },
         {
           "position": 6,
-          "points": 165,
+          "points": 169,
           "wins": 1,
           "podiums": 4,
           "driverId": "",
@@ -3047,7 +3047,7 @@
         },
         {
           "position": 7,
-          "points": 134,
+          "points": 152,
           "wins": 1,
           "podiums": 6,
           "driverId": "",
@@ -3057,7 +3057,7 @@
         },
         {
           "position": 8,
-          "points": 108,
+          "points": 111,
           "wins": 1,
           "podiums": 2,
           "driverId": "",
@@ -3067,9 +3067,9 @@
         },
         {
           "position": 9,
-          "points": 62,
-          "wins": 0,
-          "podiums": 3,
+          "points": 81,
+          "wins": 1,
+          "podiums": 4,
           "driverId": "",
           "teamId": "van-amersfoort-racing",
           "driverName": null,
