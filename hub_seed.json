@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T16:28:02Z",
+  "generatedAt": "2026-12-06T16:52:01Z",
   "entries": {
     "sports": {
-      "generatedAt": "2026-12-06T16:28:02Z",
+      "generatedAt": "2026-12-06T16:52:01Z",
       "season": 2026,
       "races": [
         {
@@ -1824,11 +1824,21 @@
       ]
     },
     "articles": {
-      "generatedAt": "2026-12-06T16:28:02Z",
+      "generatedAt": "2026-12-06T16:52:01Z",
       "count": 400,
       "offset": 0,
       "limit": 50,
       "articles": [
+        {
+          "id": "d2aa794d943dd574642c079cec7b74991380ba02",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T16:30:04Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YMX3L1L2/s6/kim-kardashian-at-the-podium-c-a10880983-b708-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/kim-kardashian-gets-behind-wheel-of-lewis-hamiltons-ferrari-ahead-of-abu-dhabi-gp/10880983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
         {
           "id": "26ce5255201f8ea9d9084a612b31b0a07eee8022",
           "series": "F1",
@@ -2318,16 +2328,6 @@
           "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVPa4O0/s6/lewis-hamilton-ferrari-a10880747-b704-2.jpg",
           "link": "https://www.motorsport.com/f1/news/lewis-hamilton-really-elated-for-isack-hadjar-after-first-pole-i-remember-watching-him-in-formula-2/10880747/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
           "readMinutes": 1
-        },
-        {
-          "id": "a1e1dc3aeeb2f628b6f35cf4570ad6b6edcbd339",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T16:31:55Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460093_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1112093/1/jenson-button-suggests-max-verstappen-rattled-isack-hadjar-pole-abu-dhabi-gp",
-          "readMinutes": 1
         }
       ]
     },
@@ -2705,8 +2705,8 @@
       "drivers": [
         {
           "position": 1,
-          "points": 237,
-          "wins": 2,
+          "points": 242,
+          "wins": 3,
           "podiums": 10,
           "driverId": "alex-dunne",
           "teamId": "",
@@ -2745,7 +2745,7 @@
         },
         {
           "position": 5,
-          "points": 166,
+          "points": 168,
           "wins": 3,
           "podiums": 6,
           "driverId": "noel-leon",
@@ -2755,7 +2755,7 @@
         },
         {
           "position": 6,
-          "points": 159,
+          "points": 161,
           "wins": 3,
           "podiums": 9,
           "driverId": "dino-beganovic",
@@ -2775,22 +2775,22 @@
         },
         {
           "position": 8,
+          "points": 106,
+          "wins": 0,
+          "podiums": 4,
+          "driverId": "laurens-van-hoepen",
+          "teamId": "",
+          "driverName": "Laurens van Hoepen",
+          "teamName": null
+        },
+        {
+          "position": 9,
           "points": 105,
           "wins": 3,
           "podiums": 4,
           "driverId": "joshua-durksen",
           "teamId": "",
           "driverName": "Joshua Dürksen",
-          "teamName": null
-        },
-        {
-          "position": 9,
-          "points": 104,
-          "wins": 0,
-          "podiums": 4,
-          "driverId": "laurens-van-hoepen",
-          "teamId": "",
-          "driverName": "Laurens van Hoepen",
           "teamName": null
         },
         {
@@ -2805,7 +2805,7 @@
         },
         {
           "position": 11,
-          "points": 85,
+          "points": 86,
           "wins": 1,
           "podiums": 2,
           "driverId": "ritomo-miyata",
@@ -2815,7 +2815,7 @@
         },
         {
           "position": 12,
-          "points": 75,
+          "points": 77,
           "wins": 0,
           "podiums": 1,
           "driverId": "tasanapol-inthraphuvasak",
@@ -2835,9 +2835,9 @@
         },
         {
           "position": 14,
-          "points": 48,
+          "points": 50,
           "wins": 1,
-          "podiums": 2,
+          "podiums": 3,
           "driverId": "john-bennett",
           "teamId": "",
           "driverName": "John Bennett",
@@ -2845,7 +2845,7 @@
         },
         {
           "position": 15,
-          "points": 43,
+          "points": 44,
           "wins": 0,
           "podiums": 3,
           "driverId": "rafael-villagomez",
@@ -2865,7 +2865,7 @@
         },
         {
           "position": 17,
-          "points": 33,
+          "points": 34,
           "wins": 0,
           "podiums": 1,
           "driverId": "sebastian-montoya",
@@ -2898,23 +2898,13 @@
           "points": 21,
           "wins": 0,
           "podiums": 0,
-          "driverId": "ugo-ugochukwu",
-          "teamId": "",
-          "driverName": "Ugo Ugochukwu",
-          "teamName": null
-        },
-        {
-          "position": 21,
-          "points": 21,
-          "wins": 0,
-          "podiums": 0,
           "driverId": "mari-boya",
           "teamId": "",
           "driverName": "Mari Boya",
           "teamName": null
         },
         {
-          "position": 22,
+          "position": 21,
           "points": 15,
           "wins": 0,
           "podiums": 0,
@@ -2924,7 +2914,7 @@
           "teamName": null
         },
         {
-          "position": 23,
+          "position": 22,
           "points": 10,
           "wins": 0,
           "podiums": 0,
@@ -2934,8 +2924,8 @@
           "teamName": null
         },
         {
-          "position": 24,
-          "points": 6,
+          "position": 23,
+          "points": 7,
           "wins": 0,
           "podiums": 0,
           "driverId": "freddie-slater",
@@ -2944,13 +2934,23 @@
           "teamName": null
         },
         {
-          "position": 25,
+          "position": 24,
           "points": 2,
           "wins": 0,
           "podiums": 0,
           "driverId": "hiyu-yamakoshi",
           "teamId": "",
           "driverName": "Hiyu Yamakoshi",
+          "teamName": null
+        },
+        {
+          "position": 25,
+          "points": 2,
+          "wins": 0,
+          "podiums": 0,
+          "driverId": "ugo-ugochukwu",
+          "teamId": "",
+          "driverName": "Ugo Ugochukwu",
           "teamName": null
         },
         {
@@ -2987,7 +2987,7 @@
       "teams": [
         {
           "position": 1,
-          "points": 386,
+          "points": 388,
           "wins": 8,
           "podiums": 15,
           "driverId": "",
@@ -2997,8 +2997,8 @@
         },
         {
           "position": 2,
-          "points": 355,
-          "wins": 4,
+          "points": 360,
+          "wins": 5,
           "podiums": 13,
           "driverId": "",
           "teamId": "rodin-motorsport",
@@ -3007,7 +3007,7 @@
         },
         {
           "position": 3,
-          "points": 318,
+          "points": 319,
           "wins": 6,
           "podiums": 9,
           "driverId": "",
@@ -3027,7 +3027,7 @@
         },
         {
           "position": 5,
-          "points": 198,
+          "points": 201,
           "wins": 3,
           "podiums": 10,
           "driverId": "",
@@ -3037,7 +3037,7 @@
         },
         {
           "position": 6,
-          "points": 169,
+          "points": 171,
           "wins": 1,
           "podiums": 4,
           "driverId": "",
@@ -3047,9 +3047,9 @@
         },
         {
           "position": 7,
-          "points": 152,
+          "points": 156,
           "wins": 1,
-          "podiums": 6,
+          "podiums": 7,
           "driverId": "",
           "teamId": "trident",
           "driverName": null,
@@ -3057,7 +3057,7 @@
         },
         {
           "position": 8,
-          "points": 111,
+          "points": 112,
           "wins": 1,
           "podiums": 2,
           "driverId": "",
@@ -3067,9 +3067,9 @@
         },
         {
           "position": 9,
-          "points": 81,
-          "wins": 1,
-          "podiums": 4,
+          "points": 63,
+          "wins": 0,
+          "podiums": 3,
           "driverId": "",
           "teamId": "van-amersfoort-racing",
           "driverName": null,
