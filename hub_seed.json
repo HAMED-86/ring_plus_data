@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T04:10:02Z",
+  "generatedAt": "2026-12-06T04:23:01Z",
   "entries": {
     "sports": {
-      "generatedAt": "2026-12-06T04:10:02Z",
+      "generatedAt": "2026-12-06T04:23:01Z",
       "season": 2026,
       "races": [
         {
@@ -1381,7 +1381,7 @@
         {
           "id": "f1-2026-16",
           "series": "F1",
-          "name": "Bahrain Grand Prix in Malaysia",
+          "name": "Malaysian Grand Prix",
           "circuit": "Sepang International Circuit",
           "city": "Kuala Lumpur",
           "country": "مالزی",
@@ -1824,7 +1824,7 @@
       ]
     },
     "articles": {
-      "generatedAt": "2026-12-06T04:10:02Z",
+      "generatedAt": "2026-12-06T04:23:01Z",
       "count": 400,
       "offset": 0,
       "limit": 50,
