@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T16:52:01Z",
+  "generatedAt": "2026-12-07T04:30:01Z",
   "entries": {
     "sports": {
-      "generatedAt": "2026-12-06T16:52:01Z",
+      "generatedAt": "2026-12-07T04:30:01Z",
       "season": 2026,
       "races": [
         {
@@ -1824,11 +1824,131 @@
       ]
     },
     "articles": {
-      "generatedAt": "2026-12-06T16:52:01Z",
+      "generatedAt": "2026-12-07T04:30:01Z",
       "count": 400,
       "offset": 0,
       "limit": 50,
       "articles": [
+        {
+          "id": "912a75eb38526aafc78253adfba1728d2aa74c31",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T23:53:18Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren-a10881061-b706-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "90974244152278702d1c9ba4a436d11954098367",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T20:23:19Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/01QNybD0/s6/lando-norris-mclaren.jpg",
+          "link": "https://www.motorsport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "5dfd82f8a1140dca6a59b633215f7d25e427f601",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T20:15:32Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0R7BOyO2/s6/charles-leclerc-ferrari-a10881078-b704-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/leclerc-relieved-to-end-2026-cleanly-with-hamilton-otherwise-it-would-have-been-a-pain-to-go-into-t/10881078/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "cc86f442df7ba489c1ae9a34825f7998c410b169",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T19:52:16Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460617_hires_0.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112229/1/mclaren-appeals-lando-norris-penalty-lost-f1-constructors-battle-red-bull",
+          "readMinutes": 1
+        },
+        {
+          "id": "7606085a8896a875008201265983444d7ea7c391",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T19:04:46Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2wlK8n8Y/s6/max-verstappen-red-bull-racing-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "c74c17b8396a3e83b3500cce57d1ffeea8eb7740",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T17:50:53Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2y7QE4e6/s6/lando-norris-mclaren.jpg",
+          "link": "https://www.motorsport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-lando-norris-time-penalty/10881105/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "3606a3795fa5dcf4fffaddceecd4745f4aa65333",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T17:39:00Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460623_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/results/1112208/1/f1-abu-dhabi-grand-prix-full-race-results",
+          "readMinutes": 1
+        },
+        {
+          "id": "b0ea1d577cf9d406bf6753f56906ff36ad9e8e8d",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T17:36:29Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460637_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112228/1/f1-stewards-drop-verdict-decide-mclaren-red-bull-p3",
+          "readMinutes": 1
+        },
+        {
+          "id": "1a1dd50d74ac16bf03f706b8c7302dbbd68e4f93",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T16:56:34Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YMXbjyn2/s6/isack-hadjar-red-bull-racing.jpg",
+          "link": "https://www.motorsport.com/f1/news/from-good-to-terrible-and-an-embarrassing-end-isack-hadjar-bemoans-red-bull-issue/10881080/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "9a22841886a582d2acb5c813ef35bcb6b14ef96f",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T16:50:27Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/si202612060395.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112224/1/max-verstappen-discloses-secret-surprise-turn-12-overtakes",
+          "readMinutes": 1
+        },
+        {
+          "id": "d8f2cdb858c8cedb2d74902070b1ada57f2b78e8",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T16:50:00Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1457786_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112223/1/george-russell-comes-lando-norris-defence-mclaren-await-crucial-fia-verdict",
+          "readMinutes": 1
+        },
+        {
+          "id": "3890535e7354ebb0ee7245d5aa9360c9c4f33a2e",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-06T16:48:21Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460235_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112226/1/fernando-alonso-brands-aston-martin-f1-car-borderline-unsafe-2026",
+          "readMinutes": 1
+        },
         {
           "id": "d2aa794d943dd574642c079cec7b74991380ba02",
           "series": "F1",
@@ -1997,16 +2117,6 @@
           "source": "Motorsport.com",
           "imageUrl": "https://cdn-1.motorsport.com/images/amp/24QGjO5Y/s6/max-verstappen-red-bull-racing-2.jpg",
           "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-race-report-10880975/10880975/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "3606a3795fa5dcf4fffaddceecd4745f4aa65333",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-06T14:40:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460623_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/results/1112208/1/f1-abu-dhabi-grand-prix-full-race-results",
           "readMinutes": 1
         },
         {
@@ -2218,116 +2328,6 @@
           "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVPJOq0/s6/isack-hadjar-red-bull-racing-2.jpg",
           "link": "https://www.motorsport.com/f1/news/how-isack-hadjar-raised-his-game-in-f1-watching-the-other-guys-drive-made-me-hungry/10880849/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
           "readMinutes": 1
-        },
-        {
-          "id": "d4a90c1910676d5bbedf36101fbef0cb2c2491b0",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-06T08:19:26Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/63QaRMg2/s6/isack-hadjar-red-bull-racing.jpg",
-          "link": "https://www.motorsport.com/f1/news/will-max-verstappen-help-isack-hadjar-to-his-first-f1-win-beating-mclaren-is-the-main-target/10880846/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "10062131ced7ae0d2941a5cfbe87015be3c09112",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T18:35:02Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2y7QEVe6/s6/si202612040437-a10880707-b708-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/mad-mike-reveals-rotary-powered-f1-drift-car-livery-to-liam-lawsons-approval/10880707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "d8e88c723d4e8782efcc60fd2ae1ad6ff68842eb",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T18:00:04Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0kZXJdV6/s6/lando-norris-mclaren-a10880703-b708-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "d5da2d2facaeac40e9cc9a8f52fa85f9e69f9cc5",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T17:57:25Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YWKAMVBY/s6/oscar-piastri-mclaren.jpg",
-          "link": "https://www.motorsport.com/f1/news/mclaren-flattered-itself-with-practice-pace-not-surprised-by-abu-dhabi-f1-quali-deficit/10880824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "1d8753cf6a0f8b1f792483bfd1f76f1ed8810c74",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T17:19:01Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/si202612050201.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1112100/1/lewis-hamilton-savages-helmut-marko-after-isack-hadjar-pole-they-got-rid-old-guy",
-          "readMinutes": 1
-        },
-        {
-          "id": "74c98d6c39e7756e8c90444ec8d7c160caee7fd6",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T17:11:35Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/27NoX9X0/s6/gabriel-bortoleto-audi-f1-team.jpg",
-          "link": "https://www.motorsport.com/f1/news/gabriel-bortoleto-furious-after-audi-mechanical-in-abu-dhabi-gp-qualifying-as-tension-in-haas-battl/10880802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "56183183b1a4de8cb38c789cb3ae9f1aaced3e36",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T17:05:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460028_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1112098/1/mercedes-turnaround-friday-pace-struggles-explained",
-          "readMinutes": 1
-        },
-        {
-          "id": "fc5fe726b191bb88e7dd285274bfa799eae25d39",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T17:03:08Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/25dL5Dk0/s6/lewis-hamilton-ferrari-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-simulations-miles-off-every-f1-weekend/10880792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "67383ae0678cd5e4a5fd5520747b1a5c87cf5355",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T16:45:04Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVPJoy0/s6/charles-leclerc-ferrari-a10880763-b704-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/charles-leclerc-i-dont-have-much-optimism-that-something-will-make-me-smile-tomorrow/10880763/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "cf2b39d02b99096678deae844236d0a91e0f7812",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T16:34:22Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459604_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1112096/1/lando-norris-delivers-brutal-mclaren-abu-dhabi-qualifying-verdict-after-false",
-          "readMinutes": 1
-        },
-        {
-          "id": "f60cd1bcb2d84831d4d7a630b7256cc5929c56f2",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-05T16:33:04Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVPa4O0/s6/lewis-hamilton-ferrari-a10880747-b704-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/lewis-hamilton-really-elated-for-isack-hadjar-after-first-pole-i-remember-watching-him-in-formula-2/10880747/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
         }
       ]
     },
@@ -2337,9 +2337,9 @@
       "drivers": [
         {
           "position": 1,
-          "points": 427,
+          "points": 442,
           "wins": 10,
-          "podiums": 17,
+          "podiums": 18,
           "driverId": "antonelli",
           "teamId": "mercedes",
           "driverName": "Andrea Kimi Antonelli",
@@ -2347,9 +2347,9 @@
         },
         {
           "position": 2,
-          "points": 316,
-          "wins": 4,
-          "podiums": 13,
+          "points": 341,
+          "wins": 5,
+          "podiums": 14,
           "driverId": "max_verstappen",
           "teamId": "red_bull",
           "driverName": "Max Verstappen",
@@ -2357,7 +2357,7 @@
         },
         {
           "position": 3,
-          "points": 282,
+          "points": 294,
           "wins": 3,
           "podiums": 9,
           "driverId": "russell",
@@ -2367,17 +2367,7 @@
         },
         {
           "position": 4,
-          "points": 275,
-          "wins": 1,
-          "podiums": 7,
-          "driverId": "hamilton",
-          "teamId": "ferrari",
-          "driverName": "Lewis Hamilton",
-          "teamName": "Ferrari"
-        },
-        {
-          "position": 5,
-          "points": 274,
+          "points": 284,
           "wins": 3,
           "podiums": 7,
           "driverId": "norris",
@@ -2386,8 +2376,18 @@
           "teamName": "McLaren"
         },
         {
+          "position": 5,
+          "points": 283,
+          "wins": 1,
+          "podiums": 7,
+          "driverId": "hamilton",
+          "teamId": "ferrari",
+          "driverName": "Lewis Hamilton",
+          "teamName": "Ferrari"
+        },
+        {
           "position": 6,
-          "points": 256,
+          "points": 262,
           "wins": 1,
           "podiums": 6,
           "driverId": "leclerc",
@@ -2397,9 +2397,9 @@
         },
         {
           "position": 7,
-          "points": 182,
+          "points": 200,
           "wins": 0,
-          "podiums": 4,
+          "podiums": 5,
           "driverId": "piastri",
           "teamId": "mclaren",
           "driverName": "Oscar Piastri",
@@ -2407,7 +2407,7 @@
         },
         {
           "position": 8,
-          "points": 126,
+          "points": 130,
           "wins": 0,
           "podiums": 3,
           "driverId": "hadjar",
@@ -2427,7 +2427,7 @@
         },
         {
           "position": 10,
-          "points": 52,
+          "points": 54,
           "wins": 0,
           "podiums": 0,
           "driverId": "gasly",
@@ -2457,7 +2457,7 @@
         },
         {
           "position": 13,
-          "points": 23,
+          "points": 24,
           "wins": 0,
           "podiums": 0,
           "driverId": "bearman",
@@ -2589,9 +2589,9 @@
       "teams": [
         {
           "position": 1,
-          "points": 709,
+          "points": 736,
           "wins": 13,
-          "podiums": 26,
+          "podiums": 27,
           "driverId": "",
           "teamId": "mercedes",
           "driverName": null,
@@ -2599,7 +2599,7 @@
         },
         {
           "position": 2,
-          "points": 531,
+          "points": 545,
           "wins": 2,
           "podiums": 13,
           "driverId": "",
@@ -2609,9 +2609,9 @@
         },
         {
           "position": 3,
-          "points": 456,
-          "wins": 4,
-          "podiums": 16,
+          "points": 485,
+          "wins": 5,
+          "podiums": 17,
           "driverId": "",
           "teamId": "red_bull",
           "driverName": null,
@@ -2619,9 +2619,9 @@
         },
         {
           "position": 4,
-          "points": 456,
+          "points": 484,
           "wins": 3,
-          "podiums": 11,
+          "podiums": 12,
           "driverId": "",
           "teamId": "mclaren",
           "driverName": null,
@@ -2639,7 +2639,7 @@
         },
         {
           "position": 6,
-          "points": 87,
+          "points": 89,
           "wins": 0,
           "podiums": 0,
           "driverId": "",
@@ -2649,7 +2649,7 @@
         },
         {
           "position": 7,
-          "points": 31,
+          "points": 32,
           "wins": 0,
           "podiums": 0,
           "driverId": "",
@@ -16492,6 +16492,521 @@
           "teamId": "cadillac",
           "teamName": "Cadillac F1 Team",
           "q1": null,
+          "q2": null,
+          "q3": null
+        }
+      ]
+    },
+    "results_f1-2026-23": {
+      "raceId": "f1-2026-23",
+      "series": "F1",
+      "round": 23,
+      "results": [
+        {
+          "position": 1,
+          "driverId": "max_verstappen",
+          "driverName": "Max Verstappen",
+          "teamId": "red_bull",
+          "teamName": "Red Bull",
+          "grid": 4,
+          "laps": 58,
+          "points": 25,
+          "status": "Finished",
+          "time": "1:27:36.635",
+          "fastestLap": "1:27.335"
+        },
+        {
+          "position": 2,
+          "driverId": "piastri",
+          "driverName": "Oscar Piastri",
+          "teamId": "mclaren",
+          "teamName": "McLaren",
+          "grid": 5,
+          "laps": 58,
+          "points": 18,
+          "status": "Finished",
+          "time": "+1.672",
+          "fastestLap": "1:28.070"
+        },
+        {
+          "position": 3,
+          "driverId": "antonelli",
+          "driverName": "Andrea Kimi Antonelli",
+          "teamId": "mercedes",
+          "teamName": "Mercedes",
+          "grid": 2,
+          "laps": 58,
+          "points": 15,
+          "status": "Finished",
+          "time": "+2.315",
+          "fastestLap": "1:28.226"
+        },
+        {
+          "position": 4,
+          "driverId": "russell",
+          "driverName": "George Russell",
+          "teamId": "mercedes",
+          "teamName": "Mercedes",
+          "grid": 3,
+          "laps": 58,
+          "points": 12,
+          "status": "Finished",
+          "time": "+9.533",
+          "fastestLap": "1:27.850"
+        },
+        {
+          "position": 5,
+          "driverId": "norris",
+          "driverName": "Lando Norris",
+          "teamId": "mclaren",
+          "teamName": "McLaren",
+          "grid": 7,
+          "laps": 58,
+          "points": 10,
+          "status": "Finished",
+          "time": "+13.790",
+          "fastestLap": "1:27.949"
+        },
+        {
+          "position": 6,
+          "driverId": "hamilton",
+          "driverName": "Lewis Hamilton",
+          "teamId": "ferrari",
+          "teamName": "Ferrari",
+          "grid": 6,
+          "laps": 58,
+          "points": 8,
+          "status": "Finished",
+          "time": "+15.802",
+          "fastestLap": "1:27.508"
+        },
+        {
+          "position": 7,
+          "driverId": "leclerc",
+          "driverName": "Charles Leclerc",
+          "teamId": "ferrari",
+          "teamName": "Ferrari",
+          "grid": 8,
+          "laps": 58,
+          "points": 6,
+          "status": "Finished",
+          "time": "+17.050",
+          "fastestLap": "1:27.970"
+        },
+        {
+          "position": 8,
+          "driverId": "hadjar",
+          "driverName": "Isack Hadjar",
+          "teamId": "red_bull",
+          "teamName": "Red Bull",
+          "grid": 1,
+          "laps": 58,
+          "points": 4,
+          "status": "Finished",
+          "time": "+23.772",
+          "fastestLap": "1:28.109"
+        },
+        {
+          "position": 9,
+          "driverId": "gasly",
+          "driverName": "Pierre Gasly",
+          "teamId": "alpine",
+          "teamName": "Alpine F1 Team",
+          "grid": 11,
+          "laps": 58,
+          "points": 2,
+          "status": "Finished",
+          "time": "+1:14.443",
+          "fastestLap": "1:30.027"
+        },
+        {
+          "position": 10,
+          "driverId": "bearman",
+          "driverName": "Oliver Bearman",
+          "teamId": "haas",
+          "teamName": "Haas F1 Team",
+          "grid": 14,
+          "laps": 58,
+          "points": 1,
+          "status": "Finished",
+          "time": "+1:23.174",
+          "fastestLap": "1:28.953"
+        },
+        {
+          "position": 11,
+          "driverId": "colapinto",
+          "driverName": "Franco Colapinto",
+          "teamId": "alpine",
+          "teamName": "Alpine F1 Team",
+          "grid": 13,
+          "laps": 58,
+          "points": 0,
+          "status": "Finished",
+          "time": "+1:25.366",
+          "fastestLap": "1:28.587"
+        },
+        {
+          "position": 12,
+          "driverId": "hulkenberg",
+          "driverName": "Nico Hülkenberg",
+          "teamId": "audi",
+          "teamName": "Audi",
+          "grid": 12,
+          "laps": 58,
+          "points": 0,
+          "status": "Finished",
+          "time": "+1:26.310",
+          "fastestLap": "1:28.816"
+        },
+        {
+          "position": 13,
+          "driverId": "lawson",
+          "driverName": "Liam Lawson",
+          "teamId": "rb",
+          "teamName": "RB F1 Team",
+          "grid": 10,
+          "laps": 58,
+          "points": 0,
+          "status": "Finished",
+          "time": "+1:26.852",
+          "fastestLap": "1:29.659"
+        },
+        {
+          "position": 14,
+          "driverId": "sainz",
+          "driverName": "Carlos Sainz",
+          "teamId": "williams",
+          "teamName": "Williams",
+          "grid": 15,
+          "laps": 57,
+          "points": 0,
+          "status": "Lapped",
+          "time": "+25.512",
+          "fastestLap": "1:29.357"
+        },
+        {
+          "position": 15,
+          "driverId": "rafael_camara",
+          "driverName": "Rafael Camara",
+          "teamId": "haas",
+          "teamName": "Haas F1 Team",
+          "grid": 18,
+          "laps": 57,
+          "points": 0,
+          "status": "Lapped",
+          "time": "+27.573",
+          "fastestLap": "1:28.799"
+        },
+        {
+          "position": 16,
+          "driverId": "alonso",
+          "driverName": "Fernando Alonso",
+          "teamId": "aston_martin",
+          "teamName": "Aston Martin",
+          "grid": 19,
+          "laps": 57,
+          "points": 0,
+          "status": "Lapped",
+          "time": "+28.556",
+          "fastestLap": "1:29.172"
+        },
+        {
+          "position": 17,
+          "driverId": "albon",
+          "driverName": "Alexander Albon",
+          "teamId": "williams",
+          "teamName": "Williams",
+          "grid": 17,
+          "laps": 57,
+          "points": 0,
+          "status": "Lapped",
+          "time": "+29.295",
+          "fastestLap": "1:28.532"
+        },
+        {
+          "position": 18,
+          "driverId": "stroll",
+          "driverName": "Lance Stroll",
+          "teamId": "aston_martin",
+          "teamName": "Aston Martin",
+          "grid": 20,
+          "laps": 57,
+          "points": 0,
+          "status": "Lapped",
+          "time": "+47.508",
+          "fastestLap": "1:29.479"
+        },
+        {
+          "position": 19,
+          "driverId": "perez",
+          "driverName": "Sergio Pérez",
+          "teamId": "cadillac",
+          "teamName": "Cadillac F1 Team",
+          "grid": 22,
+          "laps": 56,
+          "points": 0,
+          "status": "Lapped",
+          "time": "+11.733",
+          "fastestLap": "1:30.157"
+        },
+        {
+          "position": 20,
+          "driverId": "bortoleto",
+          "driverName": "Gabriel Bortoleto",
+          "teamId": "audi",
+          "teamName": "Audi",
+          "grid": 16,
+          "laps": 36,
+          "points": 0,
+          "status": "Retired",
+          "time": null,
+          "fastestLap": "1:29.754"
+        },
+        {
+          "position": 21,
+          "driverId": "bottas",
+          "driverName": "Valtteri Bottas",
+          "teamId": "cadillac",
+          "teamName": "Cadillac F1 Team",
+          "grid": 21,
+          "laps": 23,
+          "points": 0,
+          "status": "Retired",
+          "time": null,
+          "fastestLap": "1:31.568"
+        },
+        {
+          "position": 22,
+          "driverId": "arvid_lindblad",
+          "driverName": "Arvid Lindblad",
+          "teamId": "rb",
+          "teamName": "RB F1 Team",
+          "grid": 9,
+          "laps": 0,
+          "points": 0,
+          "status": "Retired",
+          "time": null,
+          "fastestLap": null
+        }
+      ],
+      "qualifying": [
+        {
+          "position": 1,
+          "driverId": "hadjar",
+          "driverName": "Isack Hadjar",
+          "teamId": "red_bull",
+          "teamName": "Red Bull",
+          "q1": "1:24.544",
+          "q2": "1:24.110",
+          "q3": "1:23.956"
+        },
+        {
+          "position": 2,
+          "driverId": "antonelli",
+          "driverName": "Andrea Kimi Antonelli",
+          "teamId": "mercedes",
+          "teamName": "Mercedes",
+          "q1": "1:25.142",
+          "q2": "1:24.692",
+          "q3": "1:24.073"
+        },
+        {
+          "position": 3,
+          "driverId": "russell",
+          "driverName": "George Russell",
+          "teamId": "mercedes",
+          "teamName": "Mercedes",
+          "q1": "1:24.965",
+          "q2": "1:24.495",
+          "q3": "1:24.160"
+        },
+        {
+          "position": 4,
+          "driverId": "max_verstappen",
+          "driverName": "Max Verstappen",
+          "teamId": "red_bull",
+          "teamName": "Red Bull",
+          "q1": "1:24.635",
+          "q2": "1:24.171",
+          "q3": "1:24.164"
+        },
+        {
+          "position": 5,
+          "driverId": "piastri",
+          "driverName": "Oscar Piastri",
+          "teamId": "mclaren",
+          "teamName": "McLaren",
+          "q1": "1:25.028",
+          "q2": "1:24.360",
+          "q3": "1:24.222"
+        },
+        {
+          "position": 6,
+          "driverId": "hamilton",
+          "driverName": "Lewis Hamilton",
+          "teamId": "ferrari",
+          "teamName": "Ferrari",
+          "q1": "1:25.000",
+          "q2": "1:24.578",
+          "q3": "1:24.225"
+        },
+        {
+          "position": 7,
+          "driverId": "norris",
+          "driverName": "Lando Norris",
+          "teamId": "mclaren",
+          "teamName": "McLaren",
+          "q1": "1:25.303",
+          "q2": "1:24.534",
+          "q3": "1:24.309"
+        },
+        {
+          "position": 8,
+          "driverId": "leclerc",
+          "driverName": "Charles Leclerc",
+          "teamId": "ferrari",
+          "teamName": "Ferrari",
+          "q1": "1:24.980",
+          "q2": "1:24.648",
+          "q3": "1:24.390"
+        },
+        {
+          "position": 9,
+          "driverId": "arvid_lindblad",
+          "driverName": "Arvid Lindblad",
+          "teamId": "rb",
+          "teamName": "RB F1 Team",
+          "q1": "1:25.171",
+          "q2": "1:24.713",
+          "q3": "1:24.966"
+        },
+        {
+          "position": 10,
+          "driverId": "lawson",
+          "driverName": "Liam Lawson",
+          "teamId": "rb",
+          "teamName": "RB F1 Team",
+          "q1": "1:25.375",
+          "q2": "1:25.053",
+          "q3": "1:25.219"
+        },
+        {
+          "position": 11,
+          "driverId": "gasly",
+          "driverName": "Pierre Gasly",
+          "teamId": "alpine",
+          "teamName": "Alpine F1 Team",
+          "q1": "1:25.503",
+          "q2": "1:25.169",
+          "q3": null
+        },
+        {
+          "position": 12,
+          "driverId": "hulkenberg",
+          "driverName": "Nico Hülkenberg",
+          "teamId": "audi",
+          "teamName": "Audi",
+          "q1": "1:25.414",
+          "q2": "1:25.210",
+          "q3": null
+        },
+        {
+          "position": 13,
+          "driverId": "colapinto",
+          "driverName": "Franco Colapinto",
+          "teamId": "alpine",
+          "teamName": "Alpine F1 Team",
+          "q1": "1:25.738",
+          "q2": "1:25.320",
+          "q3": null
+        },
+        {
+          "position": 14,
+          "driverId": "bearman",
+          "driverName": "Oliver Bearman",
+          "teamId": "haas",
+          "teamName": "Haas F1 Team",
+          "q1": "1:25.602",
+          "q2": "1:25.548",
+          "q3": null
+        },
+        {
+          "position": 15,
+          "driverId": "sainz",
+          "driverName": "Carlos Sainz",
+          "teamId": "williams",
+          "teamName": "Williams",
+          "q1": "1:26.051",
+          "q2": "1:25.801",
+          "q3": null
+        },
+        {
+          "position": 16,
+          "driverId": "bortoleto",
+          "driverName": "Gabriel Bortoleto",
+          "teamId": "audi",
+          "teamName": "Audi",
+          "q1": "1:25.476",
+          "q2": null,
+          "q3": null
+        },
+        {
+          "position": 17,
+          "driverId": "albon",
+          "driverName": "Alexander Albon",
+          "teamId": "williams",
+          "teamName": "Williams",
+          "q1": "1:26.102",
+          "q2": null,
+          "q3": null
+        },
+        {
+          "position": 18,
+          "driverId": "rafael_camara",
+          "driverName": "Rafael Camara",
+          "teamId": "haas",
+          "teamName": "Haas F1 Team",
+          "q1": "1:26.458",
+          "q2": null,
+          "q3": null
+        },
+        {
+          "position": 19,
+          "driverId": "alonso",
+          "driverName": "Fernando Alonso",
+          "teamId": "aston_martin",
+          "teamName": "Aston Martin",
+          "q1": "1:26.513",
+          "q2": null,
+          "q3": null
+        },
+        {
+          "position": 20,
+          "driverId": "stroll",
+          "driverName": "Lance Stroll",
+          "teamId": "aston_martin",
+          "teamName": "Aston Martin",
+          "q1": "1:26.810",
+          "q2": null,
+          "q3": null
+        },
+        {
+          "position": 21,
+          "driverId": "bottas",
+          "driverName": "Valtteri Bottas",
+          "teamId": "cadillac",
+          "teamName": "Cadillac F1 Team",
+          "q1": "1:26.851",
+          "q2": null,
+          "q3": null
+        },
+        {
+          "position": 22,
+          "driverId": "perez",
+          "driverName": "Sergio Pérez",
+          "teamId": "cadillac",
+          "teamName": "Cadillac F1 Team",
+          "q1": "1:26.994",
           "q2": null,
           "q3": null
         }

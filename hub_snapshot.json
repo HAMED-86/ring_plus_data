@@ -1,8 +1,128 @@
 {
-  "generatedAt": "2026-12-06T16:52:01Z",
+  "generatedAt": "2026-12-07T04:30:01Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "912a75eb38526aafc78253adfba1728d2aa74c31",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-06T23:53:18Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren-a10881061-b706-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "90974244152278702d1c9ba4a436d11954098367",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-06T20:23:19Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/01QNybD0/s6/lando-norris-mclaren.jpg",
+      "link": "https://www.motorsport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "5dfd82f8a1140dca6a59b633215f7d25e427f601",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-06T20:15:32Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0R7BOyO2/s6/charles-leclerc-ferrari-a10881078-b704-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/leclerc-relieved-to-end-2026-cleanly-with-hamilton-otherwise-it-would-have-been-a-pain-to-go-into-t/10881078/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "cc86f442df7ba489c1ae9a34825f7998c410b169",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-06T19:52:16Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460617_hires_0.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112229/1/mclaren-appeals-lando-norris-penalty-lost-f1-constructors-battle-red-bull",
+      "readMinutes": 1
+    },
+    {
+      "id": "7606085a8896a875008201265983444d7ea7c391",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-06T19:04:46Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2wlK8n8Y/s6/max-verstappen-red-bull-racing-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "c74c17b8396a3e83b3500cce57d1ffeea8eb7740",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-06T17:50:53Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2y7QE4e6/s6/lando-norris-mclaren.jpg",
+      "link": "https://www.motorsport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-lando-norris-time-penalty/10881105/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "3606a3795fa5dcf4fffaddceecd4745f4aa65333",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-06T17:39:00Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460623_hires.jpg?width=1200",
+      "link": "https://www.crash.net/f1/results/1112208/1/f1-abu-dhabi-grand-prix-full-race-results",
+      "readMinutes": 1
+    },
+    {
+      "id": "b0ea1d577cf9d406bf6753f56906ff36ad9e8e8d",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-06T17:36:29Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460637_hires.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112228/1/f1-stewards-drop-verdict-decide-mclaren-red-bull-p3",
+      "readMinutes": 1
+    },
+    {
+      "id": "1a1dd50d74ac16bf03f706b8c7302dbbd68e4f93",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-06T16:56:34Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YMXbjyn2/s6/isack-hadjar-red-bull-racing.jpg",
+      "link": "https://www.motorsport.com/f1/news/from-good-to-terrible-and-an-embarrassing-end-isack-hadjar-bemoans-red-bull-issue/10881080/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "9a22841886a582d2acb5c813ef35bcb6b14ef96f",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-06T16:50:27Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/si202612060395.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112224/1/max-verstappen-discloses-secret-surprise-turn-12-overtakes",
+      "readMinutes": 1
+    },
+    {
+      "id": "d8f2cdb858c8cedb2d74902070b1ada57f2b78e8",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-06T16:50:00Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1457786_hires.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112223/1/george-russell-comes-lando-norris-defence-mclaren-await-crucial-fia-verdict",
+      "readMinutes": 1
+    },
+    {
+      "id": "3890535e7354ebb0ee7245d5aa9360c9c4f33a2e",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-06T16:48:21Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460235_hires.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112226/1/fernando-alonso-brands-aston-martin-f1-car-borderline-unsafe-2026",
+      "readMinutes": 1
+    },
     {
       "id": "d2aa794d943dd574642c079cec7b74991380ba02",
       "series": "F1",
@@ -171,16 +291,6 @@
       "source": "Motorsport.com",
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/24QGjO5Y/s6/max-verstappen-red-bull-racing-2.jpg",
       "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-race-report-10880975/10880975/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "3606a3795fa5dcf4fffaddceecd4745f4aa65333",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-06T14:40:00Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460623_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/results/1112208/1/f1-abu-dhabi-grand-prix-full-race-results",
       "readMinutes": 1
     },
     {
@@ -3892,116 +4002,6 @@
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/6AlvV19Y/s6/marc-marquez-ducati-team.jpg",
       "link": "https://www.motorsport.com/motogp/news/marc-marquez-unsure-what-he-will-do-after-motogp-retirement/10878244/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
       "readMinutes": 1
-    },
-    {
-      "id": "d5c086428b86f1ede5f61ace4ebae1bab3e9699d",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-11-28T12:04:46Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/68VWnDB2/s6/nikolas-tombazis-fia.jpg",
-      "link": "https://www.motorsport.com/f1/news/fia-considering-return-of-drs-alongside-push-to-pass-for-f1-in-2030/10878475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "dc0b4972e604a7a99301a310194cd18abaea593f",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-11-28T11:55:02Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6b8ZArn2/s6/george-russell-mercedes-a10878305-b705-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/two-years-later-george-russell-softens-stance-on-max-verstappens-infamous-2024-in-the-wall-threat/10878305/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "65981b02f4cef0fec3177906b71c58cf03c34d84",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-11-28T11:41:45Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1366197_hires.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111195/1/dani-pedrosa-reveals-marc-marquez-advice-motogp-retirement-decision",
-      "readMinutes": 1
-    },
-    {
-      "id": "3292c91d378562b237d1fb60a2df310366ae212b",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-11-28T11:40:45Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1366187_hires_1600x900.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111193/1/ducatis-marc-marquez-dilemma-puts-vr46-complicated-motogp-situation",
-      "readMinutes": 1
-    },
-    {
-      "id": "57ac0eaf0e83af4de8dbc2a3eea2019bbc9f9d1b",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-11-28T11:08:18Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1367155_hires.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111191/1/marc-marquez-reacts-final-motogp-qualifying-real-speed-there",
-      "readMinutes": 1
-    },
-    {
-      "id": "7463e2af65c0690f55e3ff6256af47ce31924f45",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-11-28T11:01:04Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0mXyx9a6/s6/marco-bezzecchi-aprilia-racing.jpg",
-      "link": "https://www.motorsport.com/motogp/news/motogp-valencia-grand-prix-marco-bezzecchi-scorches-to-pole-position-marc-marquez-second/10878551/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "20fdba21311ac3e2ad99a3cba66133ed0b3a5e00",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-11-28T10:40:10Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/24QeqOXY/s6/alexander-albon-williams-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/why-williams-breached-the-2025-f1-cost-cap/10878544/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "e2d0eece0a568629065fde224a171a72566fa520",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-11-28T10:39:45Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1366362_hires.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111187/1/marco-bezzecchi-beats-marc-marquez-valencia-motogp-pole-new-lap-record",
-      "readMinutes": 1
-    },
-    {
-      "id": "72bfb7828f55d4541535d5aae53881fc79c605c5",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-11-28T09:42:58Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0LdemoV0/s6/george-russell-mercedes-a10878293-b705-3.jpg",
-      "link": "https://www.motorsport.com/f1/news/george-russell-draws-pointed-contrast-between-hamiltons-grace-and-dignity-and-verstappens-style/10878293/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "43b6a61e81c2921f6978754f1583e5895d40b143",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-11-28T09:22:35Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6AErKXv6/s6/dani-pedrosa-red-bull-ktm-tech.jpg",
-      "link": "https://www.motorsport.com/motogp/news/dani-pedrosa-leaves-ktm-test-rider-role-after-eight-years/10878522/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "6a27d2ccdd0a0356014eee53f267cb946dd407fb",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-11-28T09:22:11Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1366171_hires.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111160/1/luca-marini-explains-why-he-missed-marc-marquez-farewell-photo",
-      "readMinutes": 1
     }
   ],
   "status": [
@@ -4024,7 +4024,7 @@
     {
       "name": "results:F1",
       "state": "refreshed",
-      "rows": 963
+      "rows": 1007
     },
     {
       "name": "calendar:F2",
