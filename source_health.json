@@ -1,0 +1,65 @@
+{
+  "checkedAt": "2026-12-08T04:33:02.500926+00:00",
+  "sources": {
+    "jolpi:calendar": {
+      "ok": true,
+      "rows": 23
+    },
+    "jolpi:standings": {
+      "ok": true,
+      "rows": 25
+    },
+    "wiki:F2:calendar": {
+      "ok": true,
+      "rows": 14
+    },
+    "wiki:F2:standings": {
+      "ok": true,
+      "rows": 28
+    },
+    "wiki:F3:calendar": {
+      "ok": true,
+      "rows": 9
+    },
+    "wiki:F3:standings": {
+      "ok": true,
+      "rows": 35
+    },
+    "wiki:FormulaE:calendar": {
+      "ok": true,
+      "rows": 17
+    },
+    "wiki:FormulaE:standings": {
+      "ok": true,
+      "rows": 20
+    },
+    "wiki:MotoGP:calendar": {
+      "ok": true,
+      "rows": 22
+    },
+    "wiki:MotoGP:standings": {
+      "ok": true,
+      "rows": 33
+    },
+    "wiki:Moto2:calendar": {
+      "ok": true,
+      "rows": 22
+    },
+    "wiki:Moto2:standings": {
+      "ok": true,
+      "rows": 35
+    },
+    "wiki:Moto3:calendar": {
+      "ok": true,
+      "rows": 22
+    },
+    "wiki:Moto3:standings": {
+      "ok": true,
+      "rows": 34
+    },
+    "rss": {
+      "ok": true,
+      "rows": 200
+    }
+  }
+}
