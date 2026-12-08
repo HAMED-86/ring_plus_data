@@ -1,8 +1,18 @@
 {
   "generatedFor": "build/hub_seed.json",
   "totalArticles": 50,
-  "approved": 50,
-  "pending": 0,
+  "approved": 49,
+  "pending": 1,
   "instructions": "برای هر ردیف، titleFa (عنوان فارسی) و summaryFa (دو جمله) را پر کن و در assets/content/editorial_fa.json زیر کلید articles با همین id بگذار. متن انگلیسی را کپی نکن؛ اپ آن را رد می‌کند.",
-  "items": []
+  "items": [
+    {
+      "id": "474b75733c0988774084499fbb119fefeb96ddc1",
+      "series": "F1",
+      "publishedAt": "2026-12-07T14:17:10Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/jolyon-palmer-calls-for-change-to-f1-stewarding-following-lando-norris-investigation/10881303/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    }
+  ]
 }
