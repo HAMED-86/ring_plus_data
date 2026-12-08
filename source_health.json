@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T04:33:02.500926+00:00",
+  "checkedAt": "2026-12-08T04:54:02.441623+00:00",
   "sources": {
     "jolpi:calendar": {
       "ok": true,
@@ -8,6 +8,10 @@
     "jolpi:standings": {
       "ok": true,
       "rows": 25
+    },
+    "jolpi:results": {
+      "ok": true,
+      "rows": 1
     },
     "wiki:F2:calendar": {
       "ok": true,
