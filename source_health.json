@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T04:54:02.441623+00:00",
+  "checkedAt": "2026-12-09T05:03:04.781009+00:00",
   "sources": {
     "jolpi:calendar": {
       "ok": true,
@@ -60,6 +60,38 @@
     "wiki:Moto3:standings": {
       "ok": true,
       "rows": 34
+    },
+    "wiki:NASCAR:calendar": {
+      "ok": true,
+      "rows": 39
+    },
+    "wiki:NASCAR:standings": {
+      "ok": true,
+      "rows": 41
+    },
+    "wiki:NASCARX:calendar": {
+      "ok": true,
+      "rows": 32
+    },
+    "wiki:NASCARX:standings": {
+      "ok": true,
+      "rows": 67
+    },
+    "wiki:NASCART:calendar": {
+      "ok": true,
+      "rows": 25
+    },
+    "wiki:NASCART:standings": {
+      "ok": true,
+      "rows": 93
+    },
+    "wiki:IndyCar:calendar": {
+      "ok": true,
+      "rows": 18
+    },
+    "wiki:IndyCar:standings": {
+      "ok": true,
+      "rows": 33
     },
     "rss": {
       "ok": true,
