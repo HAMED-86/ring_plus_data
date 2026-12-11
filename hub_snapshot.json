@@ -1,8 +1,128 @@
 {
-  "generatedAt": "2026-12-11T13:40:03Z",
+  "generatedAt": "2026-12-11T23:54:03Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "b6a95ae75109165443d42a70810039ac610fbe80",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-11T19:36:56Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YE9E8x1Y/s6/colton-herta-java-house-grand-.jpg",
+      "link": "https://www.motorsport.com/indycar/news/colton-herta-closes-the-door-on-formula-1-and-embraces-a-fresh-start-with-penske-indy-500-shot/10882339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "b3a667cc0daaf3578d6ff05bda662c9ee590abe8",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-11T17:00:02Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/Y99ebaPY/s6/gianpiero-lambiase-race-engine-a10882278-b707-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/guenther-steiner-reveals-key-to-max-verstappen-and-gianpiero-lambiases-successful-partnership/10882278/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "f7d88c1206139cfaa84345f4355efa33734192ec",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-11T16:55:35Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-11/xpb_1447918_hires.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112358/1/how-watch-kimi-antonelli-pick-f1-trophy-fia-prize-giving-gala",
+      "readMinutes": 1
+    },
+    {
+      "id": "d482f064ddb76fe8d5483273c0fac9ad08124197",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-11T16:55:00Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1374089_hires.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112359/1/fia-demands-russian-motorsport-federation-close-offices-occupied-ukraine",
+      "readMinutes": 1
+    },
+    {
+      "id": "f461baddb5b45dbc6e48f2a1f876ecf1c2059025",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-11T16:35:00Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459501_hires.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112357/1/oscar-piastri-urged-start-exploring-options-away-mclaren",
+      "readMinutes": 1
+    },
+    {
+      "id": "07576c85d01085cb33d992390026815f0c62ef18",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-11T16:00:02Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6zoDAqe0/s6/lewis-hamilton-ferrari-a10882287-b708-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-explains-why-his-ferrari-f40-monza-arrival-was-a-200-metre-drive/10882287/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "ed68bbf5b9fe62f1dbe64c16fa319d323ff1116c",
+      "series": "MotoGP",
+      "category": "news",
+      "publishedAt": "2026-12-11T15:40:03Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVPkm50/s6/diogo-moreira-team-lcr-honda.jpg",
+      "link": "https://www.motorsport.com/motogp/news/how-rising-honda-star-diogo-moreira-exceeded-his-goals-for-rookie-motogp-season/10882132/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "bd4f601098de34db095cc7d712f4f386f712c6fc",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-11T15:09:19Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVPJjG0/s6/max-verstappen-red-bull-racing.jpg",
+      "link": "https://www.motorsport.com/f1/news/red-bull-performance-degradation-a-serious-issue-to-fix-over-winter/10882033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "940a12c8129999c5bd193b2e966ac8908b616b72",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-11T15:00:04Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0mXyvp56/s6/isack-hadjar-red-bull-racing-a10882108-b707-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/isack-hadjar-admits-he-regrets-being-mean-to-former-f1-race-engineer-over-team-radio/10882108/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "88564ba4d3f10f1e190c72c977b77feb4a7e19fc",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-11T15:00:00Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1415413_hires.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112348/1/kim-kardashian-addresses-controversial-martin-brundle-snub-monaco-grand-prix",
+      "readMinutes": 1
+    },
+    {
+      "id": "1cb8a0c59391d8a33c4b4e898620953dcb9a53a1",
+      "series": "MotoGP",
+      "category": "news",
+      "publishedAt": "2026-12-11T14:29:22Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1365350_hires.jpg?width=1200",
+      "link": "https://www.crash.net/motogp/news/1112346/1/raul-fernandez-social-media-change-fuels-speculation-over-ducati-motogp-move",
+      "readMinutes": 1
+    },
+    {
+      "id": "c2a6b60095b01e8e4cc1e92aaa067332d71da519",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-11T14:07:33Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YE9E87MY/s6/oscar-piastri-mclaren-a10882263-b706-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/guenther-steiner-urges-oscar-piastri-to-put-himself-on-the-f1-driver-market/10882263/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
     {
       "id": "734673c46ffe0d153cb0866c2e3d928d7aead3d4",
       "series": "F1",
@@ -3881,126 +4001,6 @@
       "source": "Motorsport.com",
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/68VWoRQ2/s6/w-abu-dhabi-yas-marina-hotel-a10879464-b708-2.jpg",
       "link": "https://www.motorsport.com/f1/news/viral-f1-yacht-video-captures-ultimate-luxury-abu-dhabi-gp-experience-legend-living-the-life/10879464/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "25fd93c0f38bdefd24b9fcf505a14d80883cdb92",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-11-30T13:57:51Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-10/xpb_1446920_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1111568/1/toto-wolff-attacks-cadillac-f1-owner-being-all-show-no-substance",
-      "readMinutes": 1
-    },
-    {
-      "id": "0fb1db154995e56a2e33161eaf27fa598f92c96c",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-11-30T13:25:01Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/68Vwp9V2/s6/george-russell-mercedes-a10879413-b705-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/like-a-fidget-spinner-george-russell-reveals-staggering-lap-2-damage-after-saying-qatar-gp-sums-up-/10879413/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "76c8d455dcfb39d99e4515846ea371b354262bed",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-11-30T13:01:14Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0o5AadwY/s6/marc-marquez-ducati-team-2.jpg",
-      "link": "https://www.motorsport.com/motogp/news/el-seismo-que-desencadena-la-retirada-de-marc-marquez/10879403/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "61e81cd1b1d12cfe19ad3651373bcdf785de4308",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-11-30T13:00:03Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1368998_hires_1600x900.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111567/1/aprilia-calls-2026-motogp-rs-gp-best-bike-ever-after-constructors-title",
-      "readMinutes": 1
-    },
-    {
-      "id": "8b8dda513583a6162d4a35aa3a792b6862cded67",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-11-30T12:46:58Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/25dLZ990/s6/andrea-kimi-antonelli-mercedes-a10879367-b708-3.jpg",
-      "link": "https://www.motorsport.com/f1/news/toto-wolff-gives-kimi-antonelli-green-light-to-race-nordschleife-with-max-verstappen/10879367/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "76294486bb1c7c60137e53740b45ead0ddfb5df7",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-11-30T12:28:49Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1368367_hires.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111566/1/raul-fernandez-fulfils-marc-marquez-dream-unique-valencia-motogp-win",
-      "readMinutes": 1
-    },
-    {
-      "id": "6ed80378fc3b5643719c2c435d99bea8c3f62495",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-11-30T12:13:03Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2eZxe8jY/s6/lewis-hamilton-ferrari.jpg",
-      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-claims-ferrari-is-up-to-40-bhp-down-as-frederic-vasseur-reveals-2027-rethink/10879354/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "3e59c8febd07d43091bfc7e13438130ca1c1176e",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-11-30T12:07:38Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1368843_hires.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111565/1/jorge-martin-undergo-surgery-days-after-yamaha-motogp-debut",
-      "readMinutes": 1
-    },
-    {
-      "id": "820deb153c9fcd45d98936d5abd8004a1ea24d7f",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-11-30T12:04:53Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-11/xpb_1458261_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1111564/1/10m-fight-remains-wide-open-heading-f1-season-finale",
-      "readMinutes": 1
-    },
-    {
-      "id": "b8d9de6c57a502c51c611d80af25bb3a3214eabb",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-11-30T11:35:03Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1368816_hires_1600x900.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111563/1/marc-marquez-possibility-valencia-motogp-test-despite-retirement",
-      "readMinutes": 1
-    },
-    {
-      "id": "7071813341b779cc02acb11a839875cae7c57205",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-11-30T11:35:03Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YN7vBdV6/s6/frederic-vasseur-ferrari-a10879345-b704-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/fred-vasseur-hits-back-at-ferrari-team-orders-questions-nothing-happened-today/10879345/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "8f4a742b7eaa38581c15271a5b3c8f2c5978ba5b",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-11-30T11:23:06Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1368087_hires.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111562/1/pecco-bagnaia-fit-make-aprilia-motogp-debut-valencia-test",
       "readMinutes": 1
     }
   ],
