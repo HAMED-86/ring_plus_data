@@ -1,8 +1,78 @@
 {
-  "generatedAt": "2026-12-12T14:10:06Z",
+  "generatedAt": "2026-12-13T05:46:04Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "e5e69105cac668afcaf28f9dca22a6b62fbfe5bd",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-12T19:00:04Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/25dL59n0/s6/isack-hadjar-red-bull-racing-a10882104-b707-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/frustration-pain-tears-why-isack-hadjar-says-he-didnt-enjoy-racing-before-reaching-formula-1/10882104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "6482d21e545726cd61eff5d27b00590756f2b9f4",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-12T18:00:05Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YE9EmnMY/s6/charles-leclerc-ferrari-lewis-a10882481-b704-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-has-taken-control-of-ferrari-from-charles-leclerc/10882481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "cad11a451466f82207d7abc9076443f21e3c5783",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-12T17:01:31Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2wlKa5WY/s6/dettaglio-tecnico-haas-vf-26.jpg",
+      "link": "https://www.motorsport.com/f1/news/haas-upside-down-rear-wing-in-abu-dhabi/10882486/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "352ae2cd71e70dd24419d8f47a8548287e8648f8",
+      "series": "MotoGP",
+      "category": "news",
+      "publishedAt": "2026-12-12T16:34:30Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-10/gng_1355470_hires_1600x900.jpg?width=1200",
+      "link": "https://www.crash.net/motogp/news/1112368/1/yamaha-star-beats-pre-race-favourite-win-valentino-rossis-100km-champions",
+      "readMinutes": 1
+    },
+    {
+      "id": "5efecaa8167c598ff0b8b8b7ebd4e69d761a1fe7",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-12T16:00:47Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6Al7KdGY/s6/toto-wolff-mercedes.jpg",
+      "link": "https://www.motorsport.com/f1/news/toto-wolff-hands-gift-to-fia-president-at-prize-giving-ceremony-in-china/10882478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "9284c89f823efbc2df6fef3519bb8a02f3149fe2",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-12T16:00:02Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0mXykV56/s6/max-verstappen-red-bull-racing-a10882447-b707-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/max-verstappens-end-of-season-surge-has-jacques-villeneuve-warning-f1-rivals/10882447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "18d8386fbcb94fe69d96712197c2027ac3ff7a09",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-12T15:05:01Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0mXykV56/s6/max-verstappen-red-bull-racing-a10882445-b708-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/max-verstappens-simply-lovely-catchphrase-gets-its-own-topps-trading-card/10882445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
     {
       "id": "86bd9c352d0ea8d4e1898ce6fbe6cc5986aa4f82",
       "series": "F1",
@@ -21,6 +91,16 @@
       "source": "Motorsport.com",
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVPJJW0/s6/lewis-hamilton-ferrari.jpg",
       "link": "https://www.motorsport.com/f1/news/why-lewis-hamilton-isnt-following-max-verstappen-and-fernando-alonso-in-racing-outside-f1/10882228/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "1b8e0bec5b167aa8e01d3c21c7551b6aad52b1cd",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-12T14:00:00Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/8db2548d-3b36-7bfd-f16f-86470abe1a46.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112349/1/kimi-antonelli-finally-lifts-f1-world-championship-trophy-fia-gala",
       "readMinutes": 1
     },
     {
@@ -3921,86 +4001,6 @@
       "source": "Crash.net",
       "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1366339_hires.jpg?width=1200",
       "link": "https://www.crash.net/motogp/news/1111650/1/vr46-provides-rider-update-ducati-still-looks-marc-marquez-replacement",
-      "readMinutes": 1
-    },
-    {
-      "id": "834ef1cd8d70e5aeca9b27e992a98515fe38f423",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-01T10:08:17Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1369155_hires_1600x900.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111643/1/first-look-jorge-martin-begins-yamaha-motogp-career-valencia-test",
-      "readMinutes": 1
-    },
-    {
-      "id": "b2eb75a597f740dae3bbd4d3d81be0c9ac4b96a2",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-01T09:57:23Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1369168_hires.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111636/1/first-look-fabio-quartararo-makes-honda-debut-valencia-motogp-test",
-      "readMinutes": 1
-    },
-    {
-      "id": "8fbcc8613718f37624dfae1fc4b05c1a549b3623",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-01T09:45:09Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/bagnaia.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111634/1/first-look-pecco-bagnaia-makes-aprilia-motogp-debut-2026-valencia-test",
-      "readMinutes": 1
-    },
-    {
-      "id": "f7c8829a2626c263dd2f9f820faa6e2726055de7",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-01T09:42:52Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1369164_hires.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111627/1/first-look-pedro-acosta-makes-his-ducati-motogp-debut-valencia-test",
-      "readMinutes": 1
-    },
-    {
-      "id": "e4e00d45d53b754d560c6710442e75cde6a17abf",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-01T09:40:00Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1407178_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1111626/1/colton-herta-receives-public-apology-will-buxton-after-brutal-criticism",
-      "readMinutes": 1
-    },
-    {
-      "id": "b159f04265a6cbc54906a2615569153ea994860f",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-01T09:20:34Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVPaOm0/s6/liam-lawson-racing-bulls-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/liam-lawson-apologises-for-rude-clash-with-arvid-lindblad-in-qatar-gp/10879481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "06946f9e6344decbf5373bdb02866b3bd3770c63",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-01T09:10:09Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1369206_hires_1600x900.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111599/1/pecco-bagnaias-defiant-first-words-aprilia-motogp-rider",
-      "readMinutes": 1
-    },
-    {
-      "id": "b58c1f5fa8967b044302ceaf67abe449b1dccb58",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-01T08:13:25Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1369315_hires.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/live/1044238/motogp-valencia-test-live-updates-new-850cc-era-begins",
       "readMinutes": 1
     }
   ],
