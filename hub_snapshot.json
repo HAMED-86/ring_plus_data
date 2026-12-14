@@ -1,8 +1,78 @@
 {
-  "generatedAt": "2026-12-13T21:08:04Z",
+  "generatedAt": "2026-12-14T09:42:03Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "dc2f26ef57f34e28a12c55072b0de434a88743fe",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-14T09:34:32Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-10/xpb_1418893_hires.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112376/1/fred-vasseur-resigns-ferrari-f1-team-principal",
+      "readMinutes": 1
+    },
+    {
+      "id": "b351f4afec3e107beb998ffa864cebdb0d27d3d9",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-14T09:31:11Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVPdjJ0/s6/fred-vasseur-ferrari-a10882697-b704-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/ferrari-to-name-fred-vasseurs-successor-before-2027-season-as-team-principal-steps-down/10882697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "713dbca43b053fde9be9e6e300751d5d9acf4cc7",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-14T09:25:07Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YXypjp76/s6/frederic-vasseur-ferrari.jpg",
+      "link": "https://www.motorsport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882691/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "6052478b258d921bf297801e0fffd7c3e1bfc517",
+      "series": "MotoGP",
+      "category": "news",
+      "publishedAt": "2026-12-14T09:11:06Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_17378_hires.jpg?width=1200",
+      "link": "https://www.crash.net/motogp/news/1112375/1/valentino-rossis-father-calls-peace-amid-marquezagostini-fallout",
+      "readMinutes": 1
+    },
+    {
+      "id": "d71f2c4710a92e0a89b9e4427cf859a01481d681",
+      "series": "MotoGP",
+      "category": "news",
+      "publishedAt": "2026-12-14T09:03:41Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6xEwWMm0/s6/paddock.jpg",
+      "link": "https://www.motorsport.com/motogp/news/motogp-dedicated-paddock-moto2-moto3-2027/10882673/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "5041e6b15ca52f314cd0b53f1028295abbff96f9",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-14T08:11:16Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
+      "link": "https://www.motorsport.com/f1/news/kimi-antonelli-record-breaking-campaign-in-numbers/10882026/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "ce64ab773d5aa70a76d2ae6e28e98120aa1f8930",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-13T20:59:13Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1458403_hires_0.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112374/1/aston-martin-splits-with-F1-sponsor-that-supplies-Israeli-army",
+      "readMinutes": 1
+    },
     {
       "id": "f8181cf88af1e805801fdd377f671702ba41e6ee",
       "series": "F1",
@@ -3931,76 +4001,6 @@
       "source": "Crash.net",
       "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1455470_hires.jpg?width=1200",
       "link": "https://www.crash.net/f1/news/1111767/1/kimi-antonellis-hopes-racing-alongside-max-verstappen-addressed-toto-wolff",
-      "readMinutes": 1
-    },
-    {
-      "id": "45a1f339f055697e27a98dcd7158b31a5c8a8bbb",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-01T15:57:25Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1369660_hires.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111769/1/fabio-quartararo-tops-valencia-motogp-test-honda-debut-marc-marquez-fifth",
-      "readMinutes": 1
-    },
-    {
-      "id": "153309083e8450a249ad84f29b22c52379a0eb58",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-01T15:25:09Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1369280_hires_1600x900.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111760/1/ducati-no-decision-marc-marquezs-replacement-valencia",
-      "readMinutes": 1
-    },
-    {
-      "id": "7b376c15c6addf63cc90a5e5fc2ab0de698da9a2",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-01T15:15:00Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1458163_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1111753/1/fia-reviews-f1-start-procedures-after-worrying-qatar-gp-safety-scare",
-      "readMinutes": 1
-    },
-    {
-      "id": "923712e29901ecf00a90a0bdfd60da90349e8769",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-01T15:13:14Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6zoDaxe0/s6/george-russell-mercedes-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/the-reason-for-toto-wolff-stopping-kimi-antonellis-fight-with-george-russell-at-f1s-qatar-gp/10879607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "903ad92f404782382907072ac0a4b3c4e600ac99",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-01T14:55:09Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/pedro-acosta_1600x900.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111617/1/pictures-2026-valencia-motogp-test",
-      "readMinutes": 1
-    },
-    {
-      "id": "23b305c9b5ce32928b17a67af4b9a67912441974",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-01T14:35:10Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YP74Zvj2/s6/raul-fernandez-trackhouse-raci-2.jpg",
-      "link": "https://www.motorsport.com/motogp/news/raul-fernandez-surge-como-opcion-real-para-sustituir-a-marquez-en-ducati/10879675/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "19540d0c0658267e038972a363a62fccd22f0a97",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-01T14:30:09Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-11/whatsapp-image-2026-11-30-at-13.53.13_1600x900.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111740/1/pirelli-explains-stance-asymmetric-motogp-tyres",
       "readMinutes": 1
     }
   ],
