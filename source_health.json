@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T09:42:03.695474+00:00",
+  "checkedAt": "2026-12-15T07:30:05.437860+00:00",
   "sources": {
     "jolpi:calendar": {
       "ok": true,
@@ -95,7 +95,7 @@
     },
     "rss": {
       "ok": true,
-      "rows": 200
+      "rows": 198
     }
   }
 }
