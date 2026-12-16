@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T07:30:05Z",
+  "generatedAt": "2026-12-16T03:09:06Z",
   "entries": {
     "sports": {
-      "generatedAt": "2026-12-15T07:30:05Z",
+      "generatedAt": "2026-12-16T03:09:06Z",
       "season": 2026,
       "races": [
         {
@@ -3424,11 +3424,261 @@
       ]
     },
     "articles": {
-      "generatedAt": "2026-12-15T07:30:05Z",
+      "generatedAt": "2026-12-16T03:09:06Z",
       "count": 400,
       "offset": 0,
       "limit": 50,
       "articles": [
+        {
+          "id": "8dcc3d16de0798f1f2ada67e41b8ba43199c773b",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-16T00:40:18Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0mXylA46/s6/charles-leclerc-ferrari-lewis-a10882942-b704-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "c133d38879d6566a17018b5677986ee21c01cc58",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-16T00:30:16Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2jEAe5g0/s6/lewis-hamilton-ferrari-a10882944-b704-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "9bf82709d93a709b667b450b7d29f25a8cb9a407",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-15T19:46:11Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg",
+          "link": "https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "48704f9f1aa5acc1d96aaca2da89ec0fe5c9c9e0",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-15T16:57:18Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-09/xpb_1428728_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112407/1/charles-leclerc-releases-statement-after-fred-vasseur-leaves-ferrari",
+          "readMinutes": 1
+        },
+        {
+          "id": "19e4acdd9f767d408121e5dc8891a14fd4c4cc97",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-15T16:57:11Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2Qe8LoJ2/s6/frederic-vasseur-ferrari-lewis.jpg",
+          "link": "https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "905ac3eec9bf3e2438810d9be66c7e749f61d8e7",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-15T16:38:48Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra.jpg",
+          "link": "https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "f45d74a66989ec2cc659e31af6469b8b2b1b0b0e",
+          "series": "MotoGP",
+          "category": "news",
+          "publishedAt": "2026-12-15T16:25:27Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0Zq8e4d6/s6/pirelli-detail.jpg",
+          "link": "https://www.motorsport.com/motogp/news/pirelli-explains-simplified-approach-to-2027-motogp-tyre-range/10882681/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "1ea607866605bc3a7c316aa6efca0d496b01f0fe",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-15T16:23:18Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-10/xpb_1431348_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112406/1/mclaren-reveals-start-date-gianpiero-lambiase-red-bull-reshapes-racing-structure",
+          "readMinutes": 1
+        },
+        {
+          "id": "162cad8bc091bbfcfacc170cc0d666937e93aa44",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-15T15:28:18Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YMXbjN32/s6/carlos-sainz-williams.jpg",
+          "link": "https://www.motorsport.com/f1/news/williams-chooses-50th-anniversary-for-2027-season-launch-date/10883001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "6c036b82015625b0d77e70f1c667a76ad0e3658c",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-15T15:03:33Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0Zq8mxV6/s6/lando-norris-mclaren-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/lando-norris-reveals-how-f1-title-boosted-his-confidence-my-lows-are-not-as-low-/10882977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "79925473f25783ceb0121059525ad1557f7b8b57",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-15T14:45:20Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/4c007e84-60ce-0e8a-e8be-c7f49bf25b48.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112401/1/toto-wolff-gifts-surprise-trophy-fia-president-awards-gala",
+          "readMinutes": 1
+        },
+        {
+          "id": "c5e8c491612774241fa41d79c49e61bddbff445b",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-15T14:00:10Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YN7vzV46/s6/george-russell-mercedes-andrea.jpg",
+          "link": "https://www.motorsport.com/f1/news/toto-wolff-f1-2027-should-be-much-easier-for-george-russell-now-kimi-antonelli-is-champion/10882931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "f86abfb38a2bc75fe0a0e18ddeaf947a524e4ad9",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-15T13:55:13Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460255_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112400/1/lewis-hamilton-breaks-silence-fred-vasseurs-ferrari-resignation",
+          "readMinutes": 1
+        },
+        {
+          "id": "19d88f199ceba2c162354069b0cd000413a512ad",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-15T12:59:28Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1443698_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112399/1/mclarens-zak-brown-sends-message-fred-vasseur-after-ferrari-exit",
+          "readMinutes": 1
+        },
+        {
+          "id": "d1e0bf42040ea5d8fe143817a09da836f20d1665",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-15T12:01:41Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2jEDrJ90/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/toto-wolff-2018-is-when-i-first-believed-kimi-antonelli-could-win-an-f1-world-title/10882818/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "cd989b7c6e8aa27aa45fea3e75aa9054c1d38e18",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-15T12:00:04Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/27NobEm0/s6/isack-hadjar-red-bull-racing-a10882779-b707-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/hadjar-not-much-pride-after-abu-dhabi-despite-his-first-pole/10882779/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "78c2ddf4e1b126cc55cf2a11c3e06af30695c7d9",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-15T11:55:58Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1461204_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112397/1/ferrari-urged-involve-lewis-hamilton-fred-vasseur-successor-decision",
+          "readMinutes": 1
+        },
+        {
+          "id": "02f8026c38c13ed5d188a544d35baa82847ce4f7",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-15T11:15:58Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1447286_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112395/1/revealed-factors-behind-fred-vasseurs-decision-quit-ferrari",
+          "readMinutes": 1
+        },
+        {
+          "id": "05777775473aedea2b102f012c5573154ee59bf6",
+          "series": "MotoGP",
+          "category": "news",
+          "publishedAt": "2026-12-15T10:56:57Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1369218_hires.jpg?width=1200",
+          "link": "https://www.crash.net/motogp/news/1112394/1/yamaha-motogp-rookie-undergoes-two-one-arm-surgery",
+          "readMinutes": 1
+        },
+        {
+          "id": "c1004a7690f3fbba07cac50be4dda36b8d73f2cb",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-15T10:50:52Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YBVjX97Y/s6/lando-norris-mclaren-oscar-pia-a10882872-b706-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/which-top-team-lost-the-most-laps-to-reliability-in-2026/10882872/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "b77e55472913fc4ae0d70aadbac1def8ef3aae76",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-15T10:05:29Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-10/xpb_1339163_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112392/1/martin-brundle-ignored-christian-horner-after-text-suggesting-ferrari-move",
+          "readMinutes": 1
+        },
+        {
+          "id": "ab77032c52da80e216a4883258ffc616217cd40a",
+          "series": "MotoGP",
+          "category": "news",
+          "publishedAt": "2026-12-15T10:01:30Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1294995_hires_1600x900_1600x900.jpg?width=1200",
+          "link": "https://www.crash.net/motogp/news/1112393/1/jorge-lorenzo-hits-out-valentino-rossis-2015-claims-its-sad",
+          "readMinutes": 1
+        },
+        {
+          "id": "226620390dd54aa7ae2d59086406bdbe367308b5",
+          "series": "MotoGP",
+          "category": "news",
+          "publishedAt": "2026-12-15T09:28:01Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-07/mir-1.jpg?width=1200",
+          "link": "https://www.crash.net/motogp/news/1112391/1/joan-mir-reveals-hes-been-managing-vision-issues-throughout-motogp-career",
+          "readMinutes": 1
+        },
+        {
+          "id": "88ee838748f45b120d45854303db9518b0189303",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-15T09:18:01Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-11/xpb_1447828_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112390/1/martin-brundle-delivers-verdict-fred-vasseurs-shock-ferrari-exit",
+          "readMinutes": 1
+        },
+        {
+          "id": "3fd66e6e296ba57ecc93abe1222deccf0156d012",
+          "series": "MotoGP",
+          "category": "news",
+          "publishedAt": "2026-12-15T09:06:05Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2d1v47eY/s6/valentino-rossi-y-jorge-lorenz.jpg",
+          "link": "https://www.motorsport.com/motogp/news/lorenzo-hits-back-at-rossi-i-was-better-than-him-in-2015-and-deserved-to-win-the-title/10882882/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
         {
           "id": "d6e990c7ecfd2df36bd191a4c5ebe1af839b44ab",
           "series": "F1",
@@ -3677,256 +3927,6 @@
           "source": "Motorsport.com",
           "imageUrl": "https://cdn-1.motorsport.com/images/amp/6xEwWMm0/s6/paddock.jpg",
           "link": "https://www.motorsport.com/motogp/news/motogp-dedicated-paddock-moto2-moto3-2027/10882673/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "5041e6b15ca52f314cd0b53f1028295abbff96f9",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-14T08:11:16Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
-          "link": "https://www.motorsport.com/f1/news/kimi-antonelli-record-breaking-campaign-in-numbers/10882026/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "ce64ab773d5aa70a76d2ae6e28e98120aa1f8930",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-13T20:59:13Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1458403_hires_0.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1112374/1/aston-martin-splits-with-F1-sponsor-that-supplies-Israeli-army",
-          "readMinutes": 1
-        },
-        {
-          "id": "f8181cf88af1e805801fdd377f671702ba41e6ee",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-13T20:59:13Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1458403_hires_0.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1112374/1/aston-martin-terminates-controversial-sponsorship-deal-isreal-linked-defence-firm",
-          "readMinutes": 1
-        },
-        {
-          "id": "f0c774943971fa98e3293a438c2103ddf83d2b02",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-13T19:28:59Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6x7LBRJY/s6/mari-boya-aston-martin-f1-team.jpg",
-          "link": "https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "7ca061f59962cd7656afba020bdabe9d61cf92e8",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-13T16:00:03Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg",
-          "link": "https://www.motorsport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882566/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "ac823c2ee769a128afc5ce895c089eb0d7e3d935",
-          "series": "MotoGP",
-          "category": "news",
-          "publishedAt": "2026-12-13T14:17:02Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0o5AadwY/s6/marc-marquez-ducati-team-2.jpg",
-          "link": "https://www.motorsport.com/motogp/news/video-marquez-finally-celebrates-his-10th-title-in-cervera-with-ducati/10882618/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "49ac5e36ca7194d6998516bcddf52c6aa08d252e",
-          "series": "MotoGP",
-          "category": "news",
-          "publishedAt": "2026-12-13T14:00:02Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6x7L7RmY/s6/diogo-moreira-team-lcr-honda.jpg",
-          "link": "https://www.motorsport.com/motogp/news/why-diogo-moreira-isnt-feeling-the-pressure-of-becoming-fabio-quartararos-team-mate/10882284/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "fdb3ab11c556127e783f3b5b5ee10d959a5988bc",
-          "series": "MotoGP",
-          "category": "news",
-          "publishedAt": "2026-12-13T14:00:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1369821_hires_1600x900.jpg?width=1200",
-          "link": "https://www.crash.net/motogp/news/1112371/1/motogp-cards-being-reshuffled-bit-new-850s-very-fun-ride",
-          "readMinutes": 1
-        },
-        {
-          "id": "c1fbf60b9c2fb55dc440124461f7d660e1665799",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-13T13:00:01Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/63QaRMg2/s6/isack-hadjar-red-bull-racing-a10882100-b707-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/how-delayed-growth-and-an-inferiority-complex-forged-red-bulls-isack-hadjar/10882100/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "3296a777d04fa1a4ccd2cce87052cb472f400063",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-13T12:00:02Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6VyKNmLY/s6/charles-leclerc-ferrari-a10882470-b708-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-driving-ultra-rare-ferrari-in-monaco-after-season-to-learn-from/10882470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "e517f1357351ecd51b83b438fcdb667af6d285b3",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-13T12:00:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460272_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1112320/1/liam-lawson-questioned-whether-they-were-waiting-me-fail-amid-f1-contract-delay",
-          "readMinutes": 1
-        },
-        {
-          "id": "bc60e91b705a9e5d67794dee479080c9f0064401",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-13T11:45:02Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVxWAy0/s6/lando-norris-mclaren-andrea-ki-a10882579-b706-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/lando-norris-writes-heartfelt-message-to-kimi-antonelli-in-f1-helmet-swap/10882579/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "ab41617c12cfeec2f6569e8f800bc3a541e316b4",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-13T11:00:03Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0Zq8NMR6/s6/lewis-hamilton-ferrari.jpg",
-          "link": "https://www.motorsport.com/f1/news/why-lewis-hamilton-feels-two-and-a-half-years-younger-in-hunt-for-f1-title/10882468/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "5e75cb97b7242835aecd3792e23d9daff2217b70",
-          "series": "MotoGP",
-          "category": "news",
-          "publishedAt": "2026-12-13T10:00:04Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/Y9lLDoX2/s6/cal-crutchlow-team-lcr-honda.jpg",
-          "link": "https://www.motorsport.com/motogp/news/reviewing-all-motogp-supersubs-in-2026/10882275/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "45bdbbf6e83bb60b5b39f078edf8f6417ff484a0",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-13T09:11:32Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action.jpg",
-          "link": "https://www.motorsport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882522/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "fb2798ae5aba9420ee6ae21ed12981500763ced1",
-          "series": "MotoGP",
-          "category": "news",
-          "publishedAt": "2026-12-13T09:00:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1369162_hires.jpg?width=1200",
-          "link": "https://www.crash.net/motogp/news/1112370/1/new-motogp-rules-bring-yamaha-closer-rival-manufacturers",
-          "readMinutes": 1
-        },
-        {
-          "id": "8eac0ac40886cbea21a8b7c0c1b6b305557fd89d",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-13T09:00:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460289_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1112319/1/lando-norris-looking-forward-ditching-current-f1-engines-i-hate-batteries",
-          "readMinutes": 1
-        },
-        {
-          "id": "94f05c13f0181f118e7033d2c956f1df3648e120",
-          "series": "MotoGP",
-          "category": "news",
-          "publishedAt": "2026-12-13T08:00:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1369791_hires_1600x900.jpg?width=1200",
-          "link": "https://www.crash.net/motogp/news/1112369/1/marco-bezzecchi-expected-very-strong-fabio-quartararo-confirms-aprilias-tyre",
-          "readMinutes": 1
-        },
-        {
-          "id": "e5e69105cac668afcaf28f9dca22a6b62fbfe5bd",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-12T19:00:04Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/25dL59n0/s6/isack-hadjar-red-bull-racing-a10882104-b707-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/frustration-pain-tears-why-isack-hadjar-says-he-didnt-enjoy-racing-before-reaching-formula-1/10882104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "6482d21e545726cd61eff5d27b00590756f2b9f4",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-12T18:00:05Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YE9EmnMY/s6/charles-leclerc-ferrari-lewis-a10882481-b704-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-has-taken-control-of-ferrari-from-charles-leclerc/10882481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "cad11a451466f82207d7abc9076443f21e3c5783",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-12T17:01:31Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2wlKa5WY/s6/dettaglio-tecnico-haas-vf-26.jpg",
-          "link": "https://www.motorsport.com/f1/news/haas-upside-down-rear-wing-in-abu-dhabi/10882486/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "352ae2cd71e70dd24419d8f47a8548287e8648f8",
-          "series": "MotoGP",
-          "category": "news",
-          "publishedAt": "2026-12-12T16:34:30Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-10/gng_1355470_hires_1600x900.jpg?width=1200",
-          "link": "https://www.crash.net/motogp/news/1112368/1/yamaha-star-beats-pre-race-favourite-win-valentino-rossis-100km-champions",
-          "readMinutes": 1
-        },
-        {
-          "id": "5efecaa8167c598ff0b8b8b7ebd4e69d761a1fe7",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-12T16:00:47Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6Al7KdGY/s6/toto-wolff-mercedes.jpg",
-          "link": "https://www.motorsport.com/f1/news/toto-wolff-hands-gift-to-fia-president-at-prize-giving-ceremony-in-china/10882478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "9284c89f823efbc2df6fef3519bb8a02f3149fe2",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-12T16:00:02Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0mXykV56/s6/max-verstappen-red-bull-racing-a10882447-b707-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/max-verstappens-end-of-season-surge-has-jacques-villeneuve-warning-f1-rivals/10882447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "18d8386fbcb94fe69d96712197c2027ac3ff7a09",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-12T15:05:01Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0mXykV56/s6/max-verstappen-red-bull-racing-a10882445-b708-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/max-verstappens-simply-lovely-catchphrase-gets-its-own-topps-trading-card/10882445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
           "readMinutes": 1
         }
       ]
@@ -6224,7 +6224,7 @@
           "driverId": "",
           "teamId": "reds-fantic-racing",
           "driverName": null,
-          "teamName": "Reds Fantic Racing"
+          "teamName": "REDS Fantic Racing"
         },
         {
           "position": 10,
