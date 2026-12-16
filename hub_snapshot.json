@@ -1,8 +1,98 @@
 {
-  "generatedAt": "2026-12-16T14:49:02Z",
+  "generatedAt": "2026-12-16T22:35:05Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "69ae1290c24fc1de9711a7ff2c533cf0b5967b3c",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-16T17:24:23Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YMdw4Mg2/s6/frederic-vasseur-team-principa-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "ed17dc5fb1298d8f9826b29377697edfddb4ae23",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-16T17:07:40Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0ZqAlKN6/s6/charles-leclerc-ferrari-lewis-.jpg",
+      "link": "https://www.motorsport.com/f1/news/what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883320/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "3efadb55fb03eeff4c4562fb980731fb26bfa2b7",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-16T17:01:03Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0mXyZq56/s6/lewis-hamilton-ferrari.jpg",
+      "link": "https://www.motorsport.com/f1/news/ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883299/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "38daa6d962b6ae021e6a0e9d0684a4f3125ce986",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-16T16:53:58Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0mXyOEq6/s6/sergio-perez-cadillac-racing.jpg",
+      "link": "https://www.motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "839360d07fab6a9a7f039d80d53a3f1f0d2652b4",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-16T16:30:00Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1457197_hires.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112422/1/mclarens-2027-f1-car-sells-millions-turning-wheel",
+      "readMinutes": 1
+    },
+    {
+      "id": "9cc301746e3f0fc919225cb1139d844400ca766b",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-16T16:19:54Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-08/xpb_1431146_hires_0.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112421/1/ralf-schumacher-makes-wild-claim-about-lewis-hamiltons-preferred-next-ferrari",
+      "readMinutes": 1
+    },
+    {
+      "id": "db51cbd70c68313a3dfbbd5332ddff2a53ee1f8b",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-16T16:00:00Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460341_hires.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112420/1/f2-champion-confirms-next-career-move-major-signing",
+      "readMinutes": 1
+    },
+    {
+      "id": "23dea14bc1d6d41c084cd498d446701de61ac0a9",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-16T15:15:00Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1442824_hires.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112418/1/david-coulthard-defends-fred-vasseur-after-unfair-ferrari-treatment",
+      "readMinutes": 1
+    },
+    {
+      "id": "ef333672085cd5b2bd53589951aa9e697c582bfb",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-16T15:00:04Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6grQJz7Y/s6/lando-norris-mclaren-max-verst.jpg",
+      "link": "https://www.motorsport.com/f1/news/lando-norris-mercedes-will-remain-team-to-beat-in-f1-2027/10883061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
     {
       "id": "61a91a9a3b661f40c3fc8caf77eaec7fd9c73499",
       "series": "MotoGP",
@@ -3911,96 +4001,6 @@
       "source": "Motorsport.com",
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/2eZxeKmY/s6/andrea-kimi-antonelli-mercedes-a10880341-b705-2.jpg",
       "link": "https://www.motorsport.com/f1/news/james-allison-takes-cheeky-swipe-at-the-fia-as-mercedes-debuts-prototype-macarena-wing-in-abu-dhabi/10880341/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "8af4261ae26ac7a5bc57a5bb0088db4c28ed2c8d",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-04T10:39:52Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YpbAJvJ0/s6/max-verstappen-red-bull-racing.jpg",
-      "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880336/10880336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "77433611e2946549c83e12c85e3f7ee6376e89f3",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-04T10:38:38Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1369172_hires_1600x900.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111878/1/bsb-boss-lashes-out-bbc-over-marc-marquez-awards-snub",
-      "readMinutes": 1
-    },
-    {
-      "id": "40f5116135313eb43300662fdb33c024adc6a823",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-04T10:32:39Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1458931_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1111875/1/max-verstappen-heads-ferraris-first-abu-dhabi-practice-mercedes-tests-rotating",
-      "readMinutes": 1
-    },
-    {
-      "id": "36d65ce226c496f212a2fcc50a203b2362ef8907",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-04T10:30:26Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/68VwpqD2/s6/max-verstappen-red-bull-racing-a10880343-b707-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/max-verstappen-honours-late-uncle-with-touching-tribute-at-f1-abu-dhabi-gp/10880343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "e42a054b105fab217d4da4b58f0fc1790cb83d92",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-04T10:17:07Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1369708_hires.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111872/1/nicolo-bulega-motogp-pirellis-have-less-grip-worldsbk-tyres",
-      "readMinutes": 1
-    },
-    {
-      "id": "4831271ede645461c7fc32e91955d37089d87ca6",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-04T10:03:05Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVP7Aq0/s6/max-verstappen-red-bull-racing-a10880330-b708-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/george-russell-picks-up-f1-drivers-dinner-bill-after-max-verstappens-order-the-whole-menu-joke/10880330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "9430d46b35b703f38a968c5d37bf43a13ef2747f",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-04T09:56:30Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1369412_hires.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111863/1/why-one-rookies-previous-motogp-experience-was-almost-useless-valencia-test",
-      "readMinutes": 1
-    },
-    {
-      "id": "a0e7a411a21b2ddc7122f7f8ddd9c478878da70c",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-04T09:45:39Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1458654_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1111835/1/lewis-hamilton-questions-nico-rosbergs-claim-they-shared-720000-mercedes-crash",
-      "readMinutes": 1
-    },
-    {
-      "id": "ba6326d7b189be10d16faeda2a4b02d76000e6a9",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-04T09:34:19Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/63QaDo72/s6/nico-rosberg-mercedes-lewis-ha-a10879892-b705-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/nico-rosberg-admits-bahrain-2014-sparked-hamilton-fallout-and-explains-why-paddy-lowe-couldnt-handl/10879892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "readMinutes": 1
     }
   ],
