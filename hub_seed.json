@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T03:09:04Z",
+  "generatedAt": "2026-12-17T10:25:04Z",
   "entries": {
     "sports": {
-      "generatedAt": "2026-12-17T03:09:04Z",
+      "generatedAt": "2026-12-17T10:25:04Z",
       "season": 2026,
       "races": [
         {
@@ -3424,11 +3424,21 @@
       ]
     },
     "articles": {
-      "generatedAt": "2026-12-17T03:09:04Z",
+      "generatedAt": "2026-12-17T10:25:04Z",
       "count": 400,
       "offset": 0,
       "limit": 50,
       "articles": [
+        {
+          "id": "80ff3b96847bc21310f821fdb74bed1a433724c1",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-17T09:45:00Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1457683_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112423/1/ferrari-outline-requirements-next-f1-team-principal-after-fred-vasseurs-exit",
+          "readMinutes": 1
+        },
         {
           "id": "69ae1290c24fc1de9711a7ff2c533cf0b5967b3c",
           "series": "F1",
@@ -3917,16 +3927,6 @@
           "source": "Crash.net",
           "imageUrl": "https://www.crash.net/sites/default/files/2026-11/xpb_1447828_hires.jpg?width=1200",
           "link": "https://www.crash.net/f1/news/1112390/1/martin-brundle-delivers-verdict-fred-vasseurs-shock-ferrari-exit",
-          "readMinutes": 1
-        },
-        {
-          "id": "3fd66e6e296ba57ecc93abe1222deccf0156d012",
-          "series": "MotoGP",
-          "category": "news",
-          "publishedAt": "2026-12-15T09:06:05Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2d1v47eY/s6/valentino-rossi-y-jorge-lorenz.jpg",
-          "link": "https://www.motorsport.com/motogp/news/lorenzo-hits-back-at-rossi-i-was-better-than-him-in-2015-and-deserved-to-win-the-title/10882882/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
           "readMinutes": 1
         }
       ]
