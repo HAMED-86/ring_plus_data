@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T16:52:04Z",
+  "generatedAt": "2026-12-17T21:03:04Z",
   "entries": {
     "sports": {
-      "generatedAt": "2026-12-17T16:52:04Z",
+      "generatedAt": "2026-12-17T21:03:04Z",
       "season": 2026,
       "races": [
         {
@@ -3424,11 +3424,71 @@
       ]
     },
     "articles": {
-      "generatedAt": "2026-12-17T16:52:04Z",
+      "generatedAt": "2026-12-17T21:03:04Z",
       "count": 400,
       "offset": 0,
       "limit": 50,
       "articles": [
+        {
+          "id": "4037e97bfebcd19d2d5637c5b711b547a5eff140",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-17T19:00:04Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-a10883056-b704-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "333e96b66cf93b4146adca990468e272824dffe8",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-17T18:00:03Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6DGgzK7Y/s6/lewis-hamilton-ferrari-a10883097-b704-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/karun-chandhok-urges-ferrari-to-put-lewis-hamilton-in-the-room-to-pick-fred-vasseurs-replacement/10883097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "3e5d9aa4cf0ea9cbdcfd5847fdb16db442f10425",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-17T17:29:23Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2dEoNdDY/s6/mercedes-team-member-with-winn-a10883546-b708-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/how-a-grandfathers-f1-surprise-kept-getting-bigger-best-present-ive-ever-had/10883546/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "fbadb722aca7db07638a00e15bf31a917b250959",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-17T17:00:03Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea.jpg",
+          "link": "https://www.motorsport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "d1f9ef576ebe2668fb94cce3559ab6fb0e3dc835",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-17T16:55:00Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_726615_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112431/1/ferrari-chairman-set-crucial-talks-frontrunner-replace-fred-vasseur",
+          "readMinutes": 1
+        },
+        {
+          "id": "c9f3a21156aea8d020cb90c522792b05c2ce9e17",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-17T16:54:24Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0o5AVQ7Y/s6/max-verstappen-red-bull-racing-a10883533-b707-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/max-verstappen-wipes-away-tears-as-he-watches-farewell-video-with-gianpiero-lambiase/10883533/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
         {
           "id": "42523f091bd1dd45e146e56f7da30271c6e1c9b6",
           "series": "F1",
@@ -3867,66 +3927,6 @@
           "source": "Motorsport.com",
           "imageUrl": "https://cdn-1.motorsport.com/images/amp/27NoL3v0/s6/charles-leclerc-ferrari-lando-.jpg",
           "link": "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "7d427e45c7827ad292a6c3d6678e9c009b176b44",
-          "series": "MotoGP",
-          "category": "news",
-          "publishedAt": "2026-12-16T08:00:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1320108_hires.jpg?width=1200",
-          "link": "https://www.crash.net/motogp/news/1112258/1/pecco-bagnaia-given-marco-bezzecchi-warning-ahead-2027-aprilia-switch",
-          "readMinutes": 1
-        },
-        {
-          "id": "710e5c1f9f54e69e70bfcff1a7dc69457a5f1852",
-          "series": "MotoGP",
-          "category": "news",
-          "publishedAt": "2026-12-16T07:00:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1352805_hires_1600x900.jpg?width=1200",
-          "link": "https://www.crash.net/motogp/news/1112405/1/marc-marquez-responds-valentino-rossis-latest-attack",
-          "readMinutes": 1
-        },
-        {
-          "id": "8dcc3d16de0798f1f2ada67e41b8ba43199c773b",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-16T00:40:18Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0mXylA46/s6/charles-leclerc-ferrari-lewis-a10882942-b704-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "c133d38879d6566a17018b5677986ee21c01cc58",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-16T00:30:16Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2jEAe5g0/s6/lewis-hamilton-ferrari-a10882944-b704-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "9bf82709d93a709b667b450b7d29f25a8cb9a407",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-15T19:46:11Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg",
-          "link": "https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "48704f9f1aa5acc1d96aaca2da89ec0fe5c9c9e0",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-15T16:57:18Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-09/xpb_1428728_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1112407/1/charles-leclerc-releases-statement-after-fred-vasseur-leaves-ferrari",
           "readMinutes": 1
         }
       ]

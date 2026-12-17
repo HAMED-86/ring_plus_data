@@ -1,8 +1,68 @@
 {
-  "generatedAt": "2026-12-17T16:52:04Z",
+  "generatedAt": "2026-12-17T21:03:04Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "4037e97bfebcd19d2d5637c5b711b547a5eff140",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-17T19:00:04Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-a10883056-b704-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "333e96b66cf93b4146adca990468e272824dffe8",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-17T18:00:03Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6DGgzK7Y/s6/lewis-hamilton-ferrari-a10883097-b704-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/karun-chandhok-urges-ferrari-to-put-lewis-hamilton-in-the-room-to-pick-fred-vasseurs-replacement/10883097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "3e5d9aa4cf0ea9cbdcfd5847fdb16db442f10425",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-17T17:29:23Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2dEoNdDY/s6/mercedes-team-member-with-winn-a10883546-b708-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/how-a-grandfathers-f1-surprise-kept-getting-bigger-best-present-ive-ever-had/10883546/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "fbadb722aca7db07638a00e15bf31a917b250959",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-17T17:00:03Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea.jpg",
+      "link": "https://www.motorsport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "d1f9ef576ebe2668fb94cce3559ab6fb0e3dc835",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-17T16:55:00Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_726615_hires.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112431/1/ferrari-chairman-set-crucial-talks-frontrunner-replace-fred-vasseur",
+      "readMinutes": 1
+    },
+    {
+      "id": "c9f3a21156aea8d020cb90c522792b05c2ce9e17",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-17T16:54:24Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0o5AVQ7Y/s6/max-verstappen-red-bull-racing-a10883533-b707-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/max-verstappen-wipes-away-tears-as-he-watches-farewell-video-with-gianpiero-lambiase/10883533/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
     {
       "id": "42523f091bd1dd45e146e56f7da30271c6e1c9b6",
       "series": "F1",
@@ -3941,66 +4001,6 @@
       "source": "Crash.net",
       "imageUrl": "https://www.crash.net/sites/default/files/2026-12/1_0.png?width=1200",
       "link": "https://www.crash.net/f1/news/1111957/1/lewis-hamilton-reveals-why-he-set-annual-f1-drivers-dinner",
-      "readMinutes": 1
-    },
-    {
-      "id": "1a3047ea3363c57b9414b6e9dcb7d0f3009de8ac",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-04T16:43:31Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6b8ZeDn2/s6/lance-stroll-aston-martin-raci.jpg",
-      "link": "https://www.motorsport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880512/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "0c90ee068380a7cf644079e9e3de0b2b930f55cc",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-04T16:21:33Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1369562_hires_1600x900_0.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1111955/1/motogp-boss-cliffhanger-valencia-test-sets-very-exciting-850cc-era",
-      "readMinutes": 1
-    },
-    {
-      "id": "da6d39f77a5332650fd9ab7bb83ea27628b7eb4e",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-04T16:18:54Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1457374_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1111954/1/lance-stroll-penalised-scary-oscar-piastri-incident-caused-bizarre-gaffe",
-      "readMinutes": 1
-    },
-    {
-      "id": "86a65cc02d0e3edff447ebb59fc45f5fdb6cf35b",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-04T16:12:42Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6zoDZA70/s6/max-verstappen-red-bull-racing.jpg",
-      "link": "https://www.motorsport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "f251a7c73bed328e6dcc6efe209768683d250331",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-04T15:46:42Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0kZX99D6/s6/toto-wolff-mercedes-a10880482-b705-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/toto-wolff-softens-cadillac-criticism-but-maintains-concern-over-ownership-stability/10880482/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "ab9228554b39e2ca1c05ae9633a7fbfa8ab71886",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-04T15:35:00Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1458881_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1111951/1/george-russell-makes-worrying-mercedes-admission-after-abu-dhabi-gp-practice",
       "readMinutes": 1
     }
   ],
