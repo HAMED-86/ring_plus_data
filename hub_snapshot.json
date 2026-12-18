@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-18T00:28:04Z",
+  "generatedAt": "2026-12-18T05:50:03Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "33d97247eea2ea32d96efacace4396745062baac",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-18T04:25:32Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2Qedk3J2/s6/jack-doohan-vantelin-team-tom-.jpg",
+      "link": "https://www.motorsport.com/supergt/news/ex-f1-driver-jack-doohan-secures-factory-toyota-drive-in-super-gt/10883582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
     {
       "id": "4037e97bfebcd19d2d5637c5b711b547a5eff140",
       "series": "F1",
@@ -3991,16 +4001,6 @@
       "source": "Crash.net",
       "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1068970_hires_1600x900.jpg?width=1200",
       "link": "https://www.crash.net/motogp/news/1111958/1/gigi-dalligna-pays-tribute-pecco-bagnaia-we-climbed-top-world",
-      "readMinutes": 1
-    },
-    {
-      "id": "4b538644ade545a94d6e9ad636c3a8ba8f75b185",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-04T16:53:41Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/1_0.png?width=1200",
-      "link": "https://www.crash.net/f1/news/1111957/1/lewis-hamilton-reveals-why-he-set-annual-f1-drivers-dinner",
       "readMinutes": 1
     }
   ],
