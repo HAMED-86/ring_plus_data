@@ -1,8 +1,38 @@
 {
-  "generatedAt": "2026-12-18T17:52:07Z",
+  "generatedAt": "2026-12-18T21:46:02Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "d98cd8277a9802d3858c5ea4289ba1ceb04745fb",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-18T20:00:02Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2y3eBVp6/s6/martin-brundle-a10883809-b708-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "84e2aed0107c5e820f2c8f11bc35553458355ff9",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-18T19:58:50Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow.jpg",
+      "link": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "1071df274db8beac2f2f7cc22de8b66930b09da8",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-18T19:00:04Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2dEolPnY/s6/max-verstappen-red-bull-racing-a10882783-b707-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/max-verstappen-insists-only-one-thing-counts-after-skipping-2026-fia-awards-in-shanghai/10882783/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
     {
       "id": "ad4e93f4631f5fcd545a5d965e514a984fae524a",
       "series": "F1",
@@ -3971,36 +4001,6 @@
       "source": "Motorsport.com",
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/YBVjdpnY/s6/isack-hadjar-red-bull-racing.jpg",
       "link": "https://www.motorsport.com/f1/news/2026-f1-abu-dhabi-grand-prix-starting-grid/10880724/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "dd3c0e70721e66e3ef52ac6d6a019378a476a661",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-05T15:17:53Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6n7ba7l0/s6/charles-leclerc-ferrari-george.jpg",
-      "link": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-final-stats-after-abu-dhabi-gp/10880451/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "e5c1f9e3a6bc2c71cc9baa0345ab05897416a4a8",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-05T15:15:45Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/25dL5pQ0/s6/isack-hadjar-red-bull-racing-3.jpg",
-      "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-qualifying-report-10880687/10880687/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "0d4ef1d172dd651f79500c754d5540717f8c99ea",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-05T15:15:00Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459839_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/results/1112083/1/f1-abu-dhabi-grand-prix-full-qualifying-results",
       "readMinutes": 1
     }
   ],

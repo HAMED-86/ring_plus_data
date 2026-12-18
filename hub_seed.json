@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T17:52:07Z",
+  "generatedAt": "2026-12-18T21:46:02Z",
   "entries": {
     "sports": {
-      "generatedAt": "2026-12-18T17:52:07Z",
+      "generatedAt": "2026-12-18T21:46:02Z",
       "season": 2026,
       "races": [
         {
@@ -3424,11 +3424,41 @@
       ]
     },
     "articles": {
-      "generatedAt": "2026-12-18T17:52:07Z",
+      "generatedAt": "2026-12-18T21:46:02Z",
       "count": 400,
       "offset": 0,
       "limit": 50,
       "articles": [
+        {
+          "id": "d98cd8277a9802d3858c5ea4289ba1ceb04745fb",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-18T20:00:02Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2y3eBVp6/s6/martin-brundle-a10883809-b708-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "84e2aed0107c5e820f2c8f11bc35553458355ff9",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-18T19:58:50Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow.jpg",
+          "link": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "1071df274db8beac2f2f7cc22de8b66930b09da8",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-18T19:00:04Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2dEolPnY/s6/max-verstappen-red-bull-racing-a10882783-b707-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/max-verstappen-insists-only-one-thing-counts-after-skipping-2026-fia-awards-in-shanghai/10882783/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
         {
           "id": "ad4e93f4631f5fcd545a5d965e514a984fae524a",
           "series": "F1",
@@ -3897,36 +3927,6 @@
           "source": "Motorsport.com",
           "imageUrl": "https://cdn-1.motorsport.com/images/amp/0arEJmw2/s6/freddie-slater-audi-f1-team.jpg",
           "link": "https://www.motorsport.com/f1/news/will-audis-2027-f1-season-actually-be-a-write-off/10883255/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "887d45b9bfe7b9b34d3948d8d1db152f6d8db49f",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-17T11:05:28Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YP74kXG2/s6/scuderia-ferrari-lunch.jpg",
-          "link": "https://www.motorsport.com/f1/news/inside-ferraris-intriguing-christmas-lunch-as-its-f1-team-boss-search-ramps-up/10883423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "9fe43efa3ff6f661ef64c0401aa0703377e18037",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-17T11:02:26Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YN7vBdV6/s6/frederic-vasseur-ferrari-a10883052-b704-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/john-elkann-delivers-punchy-warning-as-fred-vasseur-resigns-in-front-of-40-senior-staff/10883052/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "c0ecd36b84e8cf1acd5e28ca9c332b4d1e33c5de",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-17T11:00:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1444982_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1112424/1/cadillac-f1-owners-no-longer-targets-us-criminal-investigation",
           "readMinutes": 1
         }
       ]
