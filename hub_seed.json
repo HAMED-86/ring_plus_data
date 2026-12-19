@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T21:46:02Z",
+  "generatedAt": "2026-12-19T01:07:06Z",
   "entries": {
     "sports": {
-      "generatedAt": "2026-12-18T21:46:02Z",
+      "generatedAt": "2026-12-19T01:07:06Z",
       "season": 2026,
       "races": [
         {
@@ -3424,7 +3424,7 @@
       ]
     },
     "articles": {
-      "generatedAt": "2026-12-18T21:46:02Z",
+      "generatedAt": "2026-12-19T01:07:06Z",
       "count": 400,
       "offset": 0,
       "limit": 50,
@@ -3445,7 +3445,7 @@
           "category": "news",
           "publishedAt": "2026-12-18T19:58:50Z",
           "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow.jpg",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg",
           "link": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
           "readMinutes": 1
         },
