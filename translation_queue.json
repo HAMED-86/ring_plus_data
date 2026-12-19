@@ -1,36 +1,8 @@
 {
   "generatedFor": "build/hub_seed.json",
   "totalArticles": 50,
-  "approved": 47,
-  "pending": 3,
+  "approved": 50,
+  "pending": 0,
   "instructions": "برای هر ردیف، titleFa (عنوان فارسی) و summaryFa (دو جمله) را پر کن و در assets/content/editorial_fa.json زیر کلید articles با همین id بگذار. متن انگلیسی را کپی نکن؛ اپ آن را رد می‌کند.",
-  "items": [
-    {
-      "id": "0125fc08358ee34dafa85270ac28551680762757",
-      "series": "F1",
-      "publishedAt": "2026-12-18T14:54:34Z",
-      "source": "Motorsport.com",
-      "link": "https://www.motorsport.com/f1/news/why-ferrari-feels-its-final-f1-upgrade-was-unnecessary-and-could-cost-the-team-in-2027/10883580/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "titleFa": "",
-      "summaryFa": ""
-    },
-    {
-      "id": "6ab228b501eaac64115aa671ae97cd9fd6f6dee2",
-      "series": "MotoGP",
-      "publishedAt": "2026-12-18T14:00:00Z",
-      "source": "Crash.net",
-      "link": "https://www.crash.net/motogp/news/1112350/1/pecco-bagnaia-reflects-reluctant-end-ducati-motogp-stint",
-      "titleFa": "",
-      "summaryFa": ""
-    },
-    {
-      "id": "3e5d9aa4cf0ea9cbdcfd5847fdb16db442f10425",
-      "series": "F1",
-      "publishedAt": "2026-12-17T17:29:23Z",
-      "source": "Motorsport.com",
-      "link": "https://www.motorsport.com/f1/news/how-a-grandfathers-f1-surprise-kept-getting-bigger-best-present-ive-ever-had/10883546/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "titleFa": "",
-      "summaryFa": ""
-    }
-  ]
+  "items": []
 }
