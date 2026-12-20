@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-20T15:50:04Z",
+  "generatedAt": "2026-12-20T19:54:05Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "dc10196473bc08e510733933b945a0a662bf5da5",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-20T16:00:04Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6zoJeye0/s6/max-verstappen-red-bull-racing-a10883589-b707-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
     {
       "id": "ad00d3d057c44479bfa8f0efb22c62c7ac4f3ad5",
       "series": "F1",
@@ -3991,16 +4001,6 @@
       "source": "Crash.net",
       "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459550_hires.jpg?width=1200",
       "link": "https://www.crash.net/f1/news/1112106/1/fernando-alonso-provides-f1-retirement-hint-candid-martin-brundle-interview",
-      "readMinutes": 1
-    },
-    {
-      "id": "ff5127dc2450b0d808eddb4d5cd6557b5dde99e9",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-06T10:28:50Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0JXRyvpY/s6/george-russell-mercedes-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880896/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "readMinutes": 1
     }
   ],
