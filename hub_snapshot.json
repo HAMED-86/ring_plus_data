@@ -1,8 +1,108 @@
 {
-  "generatedAt": "2026-12-20T10:24:04Z",
+  "generatedAt": "2026-12-20T15:50:04Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "ad00d3d057c44479bfa8f0efb22c62c7ac4f3ad5",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-20T15:00:04Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6VyKR1lY/s6/andrea-stella-mclaren-a10883816-b704-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/guenther-steiner-doubts-andrea-stella-will-return-to-ferrari-never-forget-that-he-was-let-go/10883816/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "d416baf7d1276f3a33f800604c57376a56f7f8f5",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-20T14:30:04Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0mXyoQk6/s6/oscar-piastri-mclaren-a10884058-b706-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/oscar-piastri-under-no-illusion-mclarens-2027-f1-car-will-magically-solve-all-my-problems/10884058/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "70868fa92543a1e5b3e90e43633cc98ecd75563e",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-20T13:30:03Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/24Qe79AY/s6/ayrton-senna-mclaren-a10884054-b708-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/why-martin-brundle-names-ayrton-senna-as-greatest-f1-driver/10884054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "d7d0a0aa418c72400ad7de4c1ddfe345933b0d68",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-20T13:00:03Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/254NVEN0/s6/gianpiero-lambiase-race-engine-a10883587-b707-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "0dc2cc9c40544de0405c63ff7d124cc2b829ce97",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-20T13:00:03Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YBVoEWvY/s6/cadillac-pushed-down-the-pit-l.jpg",
+      "link": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "4354fc80b0afaab1e4ce18f93571feee9df7a743",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-20T12:04:48Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YMdLRRl2/s6/eddie-irvine-2nd-position-mich-a10884031-b708-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/eddie-irvine-dismisses-bullst-idea-that-michael-schumachers-work-ethic-set-him-apart/10884031/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "663f00b8be82dba4dfd4f5c629d9b6f15689f35d",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-20T12:00:03Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVPdjJ0/s6/fred-vasseur-ferrari-a10883102-b704-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/players-should-play-otmar-szafnauer-sends-blunt-warning-on-driver-politics-after-fred-vasseurs-exit/10883102/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "3283eba92d7931ff4ebfb4e1feb067caa0da7a46",
+      "series": "MotoGP",
+      "category": "news",
+      "publishedAt": "2026-12-20T12:00:03Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6DGgwaKY/s6/ducati-lenovo-workshop-2.jpg",
+      "link": "https://www.motorsport.com/motogp/news/inside-the-engineering-rooms-where-ducatis-motogp-decisions-are-made/10883777/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "b8bee08ba6d085944f01b407ae393bb3eeaebc5b",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-20T11:27:00Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YvKBayx6/s6/lewis-hamilton-ferrari-a10884028-b708-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-teases-f-16-fighter-jet-video-after-9g-flight-with-usa-demonstration-team/10884028/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "7198840288030ae6d1f3f04d44763262e3f8f504",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-20T11:00:00Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/21-bra-gp-2026-sat_84e7ef89-263a-4fac-ba66-d7283b2289b5.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112404/1/david-coulthard-issues-be-careful-what-you-wish-ferrari-warning",
+      "readMinutes": 1
+    },
     {
       "id": "e0a73f97d6e191355a33bdaedfc87c0d63a95ad7",
       "series": "MotoGP",
@@ -3901,106 +4001,6 @@
       "source": "Motorsport.com",
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/0JXRyvpY/s6/george-russell-mercedes-2.jpg",
       "link": "https://www.motorsport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880896/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "413482e2d2ea316b147e611a64aa7181d6e820bb",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-06T10:17:00Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459880_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1112105/1/f1-announces-major-abu-dhabi-grand-prix-contract-extension-until-2040",
-      "readMinutes": 1
-    },
-    {
-      "id": "6093c37f1eec571d11d16ac3c9fc0b3b0088c7b0",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-06T10:12:19Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2Qe8m832/s6/f1-cars-lined-up-at-the-start-.jpg",
-      "link": "https://www.motorsport.com/f1/news/abu-dhabi-gp-lands-10-year-contract-extension-with-f1-until-2040/10880902/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "d006381c8e65d6fe949b7c8fcfba0c3a03bba3ca",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-06T10:07:53Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1365149_hires.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1112104/1/marc-marquez-explains-why-he-kept-motogp-retirement-decision-secret-ducati",
-      "readMinutes": 1
-    },
-    {
-      "id": "3c920b1c26ca3525bdd5dbd898e1bcb7929b907c",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-06T09:40:00Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1396704_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1112103/1/mclaren-join-mercedes-questioning-cadillac-f1-ownership-amid-sale-speculation",
-      "readMinutes": 1
-    },
-    {
-      "id": "232ac5d54693e69e0b6c496458c5f8f33707fdb1",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-06T09:31:05Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1458471_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f2/news/1112101/1/alpine-f1-junior-alex-dunne-wins-f2-title-first-corner-crash-nikola-tsolov",
-      "readMinutes": 1
-    },
-    {
-      "id": "66a02204ca812ac9f37c6702658733724e916993",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-06T09:28:51Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1368685_hires.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1112102/1/motogp-hopeful-advanced-discussions-trackhouse-amid-ducati-dilemma",
-      "readMinutes": 1
-    },
-    {
-      "id": "3ff3894e1c20735dde94dd339a3ff5d0e364472a",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-06T08:58:12Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren.jpg",
-      "link": "https://www.motorsport.com/f1/news/zak-brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880882/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "125068bf345d9347174621c79c2e00682bf83959",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-06T08:42:56Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVPJOq0/s6/isack-hadjar-red-bull-racing-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/how-isack-hadjar-raised-his-game-in-f1-watching-the-other-guys-drive-made-me-hungry/10880849/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "d4a90c1910676d5bbedf36101fbef0cb2c2491b0",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-06T08:19:26Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/63QaRMg2/s6/isack-hadjar-red-bull-racing.jpg",
-      "link": "https://www.motorsport.com/f1/news/will-max-verstappen-help-isack-hadjar-to-his-first-f1-win-beating-mclaren-is-the-main-target/10880846/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "10062131ced7ae0d2941a5cfbe87015be3c09112",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-05T18:35:02Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2y7QEVe6/s6/si202612040437-a10880707-b708-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/mad-mike-reveals-rotary-powered-f1-drift-car-livery-to-liam-lawsons-approval/10880707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "readMinutes": 1
     }
   ],
