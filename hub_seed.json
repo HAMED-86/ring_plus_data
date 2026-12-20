@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T23:53:07Z",
+  "generatedAt": "2026-12-20T04:17:02Z",
   "entries": {
     "sports": {
-      "generatedAt": "2026-12-19T23:53:07Z",
+      "generatedAt": "2026-12-20T04:17:02Z",
       "season": 2026,
       "races": [
         {
@@ -3424,7 +3424,7 @@
       ]
     },
     "articles": {
-      "generatedAt": "2026-12-19T23:53:07Z",
+      "generatedAt": "2026-12-20T04:17:02Z",
       "count": 400,
       "offset": 0,
       "limit": 50,
