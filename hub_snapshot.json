@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-20T23:15:07Z",
+  "generatedAt": "2026-12-21T02:33:12Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "ec36fa8f1733b3901910694ed8b4fcf1c2564058",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-20T23:55:12Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6DGgddxY/s6/lewis-hamilton-charles-leclerc-a10884111-b704-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
     {
       "id": "dc10196473bc08e510733933b945a0a662bf5da5",
       "series": "F1",
@@ -3991,16 +4001,6 @@
       "source": "Motorsport.com",
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/0JXRy5yY/s6/isack-hadjar-red-bull-racing-m.jpg",
       "link": "https://www.motorsport.com/f1/news/mclaren-on-abu-dhabi-fight-with-red-bull-max-verstappen-will-want-to-win-not-play-tactical-games/10880926/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "b1ef80761720db5c61e614d368cbdf5342edcd2e",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-06T10:28:50Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459550_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1112106/1/fernando-alonso-provides-f1-retirement-hint-candid-martin-brundle-interview",
       "readMinutes": 1
     }
   ],
