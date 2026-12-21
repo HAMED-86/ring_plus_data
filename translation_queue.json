@@ -1,63 +1,8 @@
 {
   "generatedFor": "build/hub_seed.json",
   "totalArticles": 50,
-  "approved": 44,
-  "pending": 6,
+  "approved": 50,
+  "pending": 0,
   "instructions": "برای هر ردیف، titleFa (عنوان فارسی) و summaryFa (دو جمله) را پر کن و در assets/content/editorial_fa.json زیر کلید articles با همین id بگذار. متن انگلیسی را کپی نکن؛ اپ آن را رد می‌کند.",
-  "items": [
-    {
-      "id": "1071df274db8beac2f2f7cc22de8b66930b09da8",
-      "series": "F1",
-      "publishedAt": "2026-12-18T19:00:04Z",
-      "source": "Motorsport.com",
-      "link": "https://www.motorsport.com/f1/news/max-verstappen-insists-only-one-thing-counts-after-skipping-2026-fia-awards-in-shanghai/10882783/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "titleFa": "",
-      "summaryFa": ""
-    },
-    {
-      "id": "0125fc08358ee34dafa85270ac28551680762757",
-      "series": "F1",
-      "publishedAt": "2026-12-18T14:54:34Z",
-      "source": "Motorsport.com",
-      "link": "https://www.motorsport.com/f1/news/why-ferrari-feels-its-final-f1-upgrade-was-unnecessary-and-could-cost-the-team-in-2027/10883580/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "titleFa": "",
-      "summaryFa": ""
-    },
-    {
-      "id": "2e07f069f65ab11c8e562e38b76e0c7e48b0e0d6",
-      "series": "F1",
-      "publishedAt": "2026-12-18T13:00:04Z",
-      "source": "Motorsport.com",
-      "link": "https://www.motorsport.com/f1/news/isack-hadjar-takes-on-wrc-dakar-and-formula-e-drivers-in-red-bull-off-road-challenge/10883715/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "titleFa": "",
-      "summaryFa": ""
-    },
-    {
-      "id": "59532e5f31529428e381d71edb7dbfe1bd19521d",
-      "series": "F1",
-      "publishedAt": "2026-12-18T12:25:00Z",
-      "source": "Crash.net",
-      "link": "https://www.crash.net/f1/news/1112435/1/ferrari-urged-listen-lewis-hamilton-when-choosing-fred-vasseurs-successor",
-      "titleFa": "",
-      "summaryFa": ""
-    },
-    {
-      "id": "ecfbe4d6d30345286ef1fe0bd155509ca70d33a6",
-      "series": "F1",
-      "publishedAt": "2026-12-18T12:00:04Z",
-      "source": "Motorsport.com",
-      "link": "https://www.motorsport.com/f1/news/martin-brundle-calls-ferrari-a-revolving-door-and-explains-why-christian-horner-wont-take-the-poiso/10882952/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "titleFa": "",
-      "summaryFa": ""
-    },
-    {
-      "id": "157f20bf67c2eb06155bacb4b531b65ab54cc88b",
-      "series": "MotoGP",
-      "publishedAt": "2026-12-18T12:00:00Z",
-      "source": "Crash.net",
-      "link": "https://www.crash.net/motogp/news/1112324/1/honda-motogp-chief-outlines-what-he-needs-fabio-quartararo-2027",
-      "titleFa": "",
-      "summaryFa": ""
-    }
-  ]
+  "items": []
 }
