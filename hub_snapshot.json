@@ -1,8 +1,48 @@
 {
-  "generatedAt": "2026-12-22T16:36:06Z",
+  "generatedAt": "2026-12-22T21:54:07Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "782de77cfac528058cf7d2c5f50cde17f315d19c",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-22T20:00:05Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/24v34nd6/s6/christian-horner-team-principa-a10883821-b704-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "de072ef5c070956c9542589f19d516c4a4353796",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-22T19:00:04Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/68ygGDQ0/s6/gianpiero-lambiase-race-engine-a10883599-b707-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "b7bfd08dd1213d8203bca90b01048157ac861a0a",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-22T17:37:37Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0o5AJXPY/s6/sergio-perez-cadillac-racing.jpg",
+      "link": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "a3e446d1c8d9631cd03159146aa7aac505e5228d",
+      "series": "MotoGP",
+      "category": "news",
+      "publishedAt": "2026-12-22T16:37:58Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0R7BNeV2/s6/motogp-hero-walk.jpg",
+      "link": "https://www.motorsport.com/motogp/news/raul-fernandez-on-motogps-demanding-schedule-the-season-is-too-long-we-have-too-much-stress/10883377/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
     {
       "id": "fa51a3b9fe241ef6960e54865c6d7473dc957c6f",
       "series": "F1",
@@ -3961,46 +4001,6 @@
       "source": "Motorsport.com",
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/2y7QE4e6/s6/lando-norris-mclaren.jpg",
       "link": "https://www.motorsport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-lando-norris-time-penalty/10881105/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "3606a3795fa5dcf4fffaddceecd4745f4aa65333",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-06T17:39:00Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460623_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/results/1112208/1/f1-abu-dhabi-grand-prix-full-race-results",
-      "readMinutes": 1
-    },
-    {
-      "id": "b0ea1d577cf9d406bf6753f56906ff36ad9e8e8d",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-06T17:36:29Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460637_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1112228/1/f1-stewards-drop-verdict-decide-mclaren-red-bull-p3",
-      "readMinutes": 1
-    },
-    {
-      "id": "1a1dd50d74ac16bf03f706b8c7302dbbd68e4f93",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-06T16:56:34Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YMXbjyn2/s6/isack-hadjar-red-bull-racing.jpg",
-      "link": "https://www.motorsport.com/f1/news/from-good-to-terrible-and-an-embarrassing-end-isack-hadjar-bemoans-red-bull-issue/10881080/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "9a22841886a582d2acb5c813ef35bcb6b14ef96f",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-06T16:50:27Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/si202612060395.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1112224/1/max-verstappen-discloses-secret-surprise-turn-12-overtakes",
       "readMinutes": 1
     }
   ],
