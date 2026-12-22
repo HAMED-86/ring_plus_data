@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T08:48:04Z",
+  "generatedAt": "2026-12-22T16:36:06Z",
   "entries": {
     "sports": {
-      "generatedAt": "2026-12-22T08:48:04Z",
+      "generatedAt": "2026-12-22T16:36:06Z",
       "season": 2026,
       "races": [
         {
@@ -3424,11 +3424,111 @@
       ]
     },
     "articles": {
-      "generatedAt": "2026-12-22T08:48:04Z",
+      "generatedAt": "2026-12-22T16:36:06Z",
       "count": 400,
       "offset": 0,
       "limit": 50,
       "articles": [
+        {
+          "id": "fa51a3b9fe241ef6960e54865c6d7473dc957c6f",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-22T15:11:45Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YP74XNA2/s6/pierre-gasly-alpine.jpg",
+          "link": "https://www.motorsport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884428/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "322911725786600f2ff90bd54b436f43bbc995e9",
+          "series": "MotoGP",
+          "category": "news",
+          "publishedAt": "2026-12-22T13:52:50Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-09/adelaide-aerial_1600x900.jpg?width=1200",
+          "link": "https://www.crash.net/motogp/news/1112454/1/motogp-devastated-after-worker-dies-adelaide-track",
+          "readMinutes": 1
+        },
+        {
+          "id": "3473989983b01720d623b5452a4a26fc7677c9dc",
+          "series": "MotoGP",
+          "category": "news",
+          "publishedAt": "2026-12-22T13:07:18Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2wlKEAbY/s6/fans.jpg",
+          "link": "https://www.motorsport.com/motogp/news/motogp-reports-drop-trackside-attendance-2026/10884324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "70ba791e33cb50c297f95e52b5a328974be81375",
+          "series": "MotoGP",
+          "category": "news",
+          "publishedAt": "2026-12-22T12:00:00Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-08/gng_1334574_hires_1600x900.jpg?width=1200",
+          "link": "https://www.crash.net/motogp/news/1112382/1/ai-ogura-rates-his-breakout-2026-motogp-season",
+          "readMinutes": 1
+        },
+        {
+          "id": "4aecebc55f44557934c7674d76c9e8c7dc6d90bb",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-22T11:41:12Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0Ld5ynN0/s6/christian-horner-red-bull-raci.jpg",
+          "link": "https://www.motorsport.com/f1/news/f1-ferrari-and-the-horner-option-why-he-should-be-first-choice/10884374/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "93bdd23eb3412b4cf14ecd778c22747e2247f220",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-22T11:00:00Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1451107_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112425/1/max-verstappen-responds-glowing-dale-earnhardt-jr-praise-ahead-daytona-debut",
+          "readMinutes": 1
+        },
+        {
+          "id": "ecd3665dcaa5f20c8fbcb46f630a61e18b539a4a",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-22T10:00:00Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1443813_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112416/1/which-f1-team-had-worst-reliability-2026",
+          "readMinutes": 1
+        },
+        {
+          "id": "71f29e71ef5634bc24eb7aa4eb7d3eaaca8bd5ad",
+          "series": "MotoGP",
+          "category": "news",
+          "publishedAt": "2026-12-22T10:00:00Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1112991_hires.jpg?width=1200",
+          "link": "https://www.crash.net/motogp/news/1112366/1/marc-marquez-recalls-moment-liberation-his-motogp-career",
+          "readMinutes": 1
+        },
+        {
+          "id": "268a3d72edb86c06efe012b61c1ec1f9081ec570",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-22T09:25:32Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YE9wGvDY/s6/oscar-piastri-mclaren.jpg",
+          "link": "https://www.motorsport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-driving-style-change-/10884346/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "6e6a1d80271736de1bab536b559edff818fa1adf",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-22T09:00:00Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-11/xpb_1455706_hires.jpg?width=1200",
+          "link": "https://www.crash.net/f1/news/1112302/1/kimi-antonelli-relishing-much-needed-f1-break-after-intense-season",
+          "readMinutes": 1
+        },
         {
           "id": "914f233cdce7f6e0da3d04944ea5790e49ebc5fd",
           "series": "MotoGP",
@@ -3827,106 +3927,6 @@
           "source": "Motorsport.com",
           "imageUrl": "https://cdn-1.motorsport.com/images/amp/YE9EkvwY/s6/andrea-kimi-antonelli-saluta-i.jpg",
           "link": "https://www.motorsport.com/f1/news/20000-fans-cheer-kimi-antonelli-as-they-celebrate-f1-2026-world-title-in-imola/10883944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "c1556a559bd2ab9683831158792d58696ab2d44e",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-19T14:30:02Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YBVokJnY/s6/lily-collins-sergio-perez-cadi-a10883912-b708-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/emily-in-paris-star-lily-collins-recalls-sergio-perez-f1-hot-laps-that-left-her-almost-vomiting/10883912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "6cd5bc3ff9e0e5e699ad8ba86d7270a11b949d8d",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-19T13:30:02Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YXypLXd6/s6/kim-kardashian-in-parc-ferme-a10883907-b708-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/martin-brundle-recalls-kim-kardashian-monaco-gp-run-in-and-admits-f1-grid-walk-still-scares-him/10883907/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "261f4e3129bf300b29e028e8faa2b8ac8c96d71e",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-19T13:00:02Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-a10883099-b704-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/otmar-szafnauer-calls-ferrari-job-a-poisoned-chalice-and-questions-personal-reasons-behind-fred-vas/10883099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "3c1538624c7654f6edd6593e9889626e0c059b22",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-19T12:35:02Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6zoJeye0/s6/max-verstappen-red-bull-racing-a10883901-b707-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/eddie-irvine-sees-shades-of-michael-schumacher-in-max-verstappen-monster-every-lap/10883901/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "4c6ab6c617b521492b3c5211262c7c866c63580f",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-19T11:23:30Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/63QaDaJ2/s6/andrea-kimi-antonelli-mercedes-a10883905-b708-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/kimi-antonellis-first-autograph-as-f1-world-champion-goes-on-a-one-of-one-topps-card/10883905/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "5d7e1e9e1c544b107998029ebbd2f4ed54c5e17a",
-          "series": "MotoGP",
-          "category": "news",
-          "publishedAt": "2026-12-19T11:08:35Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YK15Njz0/s6/alex-rins-yamaha-factory-racin.jpg",
-          "link": "https://www.motorsport.com/motogp/news/alex-rins-opens-up-on-mental-toll-of-difficult-yamaha-years-in-motogp/10883689/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "2c511a544e263a487d69349dcf04e6a037c97614",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-19T11:00:02Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6x7ZkA1Y/s6/lewis-hamilton-ferrari-a10883864-b704-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/steiner-says-vasseur-regrets-signing-lewis-hamilton-and-contrasts-him-with-michael-schumacher/10883864/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "6235337ad6046f9450f635f29d7b9e51083fcb25",
-          "series": "MotoGP",
-          "category": "news",
-          "publishedAt": "2026-12-19T11:00:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1369033_hires.jpg?width=1200",
-          "link": "https://www.crash.net/motogp/news/1112281/1/marc-marquez-reveals-moment-responsibility-motogp-fame-hit-him",
-          "readMinutes": 1
-        },
-        {
-          "id": "110216cecfc5ae1c814024e82917da475cbf53f6",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-19T11:00:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1453957_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1112254/1/lando-norris-loses-number-one-his-car-despite-best-year-f1",
-          "readMinutes": 1
-        },
-        {
-          "id": "6192d50cd3654990d1057c2100e9f87a96821ae5",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-19T10:49:31Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6DGqXQGY/s6/george-russell-mercedes-a10883898-b708-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/george-russell-teases-january-reveal-for-summery-new-car-he-came-up-with-in-2023/10883898/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
           "readMinutes": 1
         }
       ]
@@ -6626,7 +6626,7 @@
       "teams": [
         {
           "position": 1,
-          "points": 584,
+          "points": 583,
           "wins": 12,
           "podiums": 18,
           "driverId": "",
@@ -6636,7 +6636,7 @@
         },
         {
           "position": 2,
-          "points": 474,
+          "points": 470,
           "wins": 2,
           "podiums": 6,
           "driverId": "",
