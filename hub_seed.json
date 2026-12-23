@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T21:54:07Z",
+  "generatedAt": "2026-12-23T02:03:05Z",
   "entries": {
     "sports": {
-      "generatedAt": "2026-12-22T21:54:07Z",
+      "generatedAt": "2026-12-23T02:03:05Z",
       "season": 2026,
       "races": [
         {
@@ -3424,7 +3424,7 @@
       ]
     },
     "articles": {
-      "generatedAt": "2026-12-22T21:54:07Z",
+      "generatedAt": "2026-12-23T02:03:05Z",
       "count": 400,
       "offset": 0,
       "limit": 50,
@@ -11871,7 +11871,7 @@
           "driverName": "Gabriel Bortoleto",
           "teamId": "audi",
           "teamName": "Audi",
-          "grid": 16,
+          "grid": 23,
           "laps": 78,
           "points": 0,
           "status": "Finished",
@@ -13507,7 +13507,7 @@
           "driverName": "Fernando Alonso",
           "teamId": "aston_martin",
           "teamName": "Aston Martin",
-          "grid": 21,
+          "grid": 23,
           "laps": 51,
           "points": 0,
           "status": "Lapped",
@@ -19615,7 +19615,7 @@
           "driverName": "Liam Lawson",
           "teamId": "rb",
           "teamName": "RB F1 Team",
-          "grid": 7,
+          "grid": 23,
           "laps": 50,
           "points": 0,
           "status": "Finished",
