@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T01:50:04Z",
+  "generatedAt": "2026-12-24T08:32:06Z",
   "entries": {
     "sports": {
-      "generatedAt": "2026-12-24T01:50:04Z",
+      "generatedAt": "2026-12-24T08:32:06Z",
       "season": 2026,
       "races": [
         {
@@ -3424,11 +3424,21 @@
       ]
     },
     "articles": {
-      "generatedAt": "2026-12-24T01:50:04Z",
+      "generatedAt": "2026-12-24T08:32:06Z",
       "count": 400,
       "offset": 0,
       "limit": 50,
       "articles": [
+        {
+          "id": "6e774e5040ace7bcb7162ac9b0123d21ce51451f",
+          "series": "MotoGP",
+          "category": "news",
+          "publishedAt": "2026-12-24T08:00:00Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_670732_hires.jpg?width=1200",
+          "link": "https://www.crash.net/motogp/news/1112285/1/how-marc-marquez-utilised-opposite-riding-approach-motogp",
+          "readMinutes": 1
+        },
         {
           "id": "f428ad9dda9b79913feccb7a3759393e75755ab2",
           "series": "F1",
@@ -3917,16 +3927,6 @@
           "source": "Motorsport.com",
           "imageUrl": "https://cdn-1.motorsport.com/images/amp/24QeLwNY/s6/jenson-button-brawn-gp-ross-br-a10883853-b708-2.jpg",
           "link": "https://www.motorsport.com/culture/news/why-button-races-in-brawn-colours-ross-brawn-said-of-course-jb/10883853/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "c0686e910db3d0cfb452c3f46d628a8d8fbc81ef",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-21T13:40:00Z",
-          "source": "Crash.net",
-          "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459781_hires.jpg?width=1200",
-          "link": "https://www.crash.net/f1/news/1112449/1/aston-martin-announce-two-major-f1-team-changes-after-disaster-2026-season",
           "readMinutes": 1
         }
       ]

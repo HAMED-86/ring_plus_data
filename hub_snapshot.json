@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-24T01:50:04Z",
+  "generatedAt": "2026-12-24T08:32:06Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "6e774e5040ace7bcb7162ac9b0123d21ce51451f",
+      "series": "MotoGP",
+      "category": "news",
+      "publishedAt": "2026-12-24T08:00:00Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_670732_hires.jpg?width=1200",
+      "link": "https://www.crash.net/motogp/news/1112285/1/how-marc-marquez-utilised-opposite-riding-approach-motogp",
+      "readMinutes": 1
+    },
     {
       "id": "f428ad9dda9b79913feccb7a3759393e75755ab2",
       "series": "F1",
@@ -3991,16 +4001,6 @@
       "source": "Crash.net",
       "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1369858_hires.jpg?width=1200",
       "link": "https://www.crash.net/motogp/news/1112245/1/motogp-pushing-introduce-f1-style-cost-cap",
-      "readMinutes": 1
-    },
-    {
-      "id": "ae43369eff78439301c580a0a20f9b926340d3c2",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-07T12:25:43Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1369319_hires_1600x900.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1112244/1/850cc-motogp-era-will-bring-better-fights-double-pace-drop",
       "readMinutes": 1
     }
   ],
