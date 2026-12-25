@@ -1,8 +1,459 @@
 {
   "generatedFor": "build/hub_seed.json",
   "totalArticles": 50,
-  "approved": 50,
-  "pending": 0,
+  "approved": 0,
+  "pending": 50,
   "instructions": "برای هر ردیف، titleFa (عنوان فارسی) و summaryFa (دو جمله) را پر کن و در assets/content/editorial_fa.json زیر کلید articles با همین id بگذار. متن انگلیسی را کپی نکن؛ اپ آن را رد می‌کند.",
-  "items": []
+  "items": [
+    {
+      "id": "d85eefbbd6f0e0d3d346a5477495386cf36ab24e",
+      "series": "F1",
+      "publishedAt": "2026-12-24T18:00:03Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "a303c5bb875d4d8df46b308a3c2054df9c7899bb",
+      "series": "F1",
+      "publishedAt": "2026-12-24T17:30:03Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/red-bull-rivals-did-well-politically-to-get-f1-engine-upgrades-says-bernie-collins/10884769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "0654b2ce4d8779dd77e7a0c10e512cef6a0e7bf0",
+      "series": "F1",
+      "publishedAt": "2026-12-24T17:11:07Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-debutant-cadillac-stalls-after-respectable-debut/10884851/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "9293a68d6a2f1c203342b9188c75fc55181ea05e",
+      "series": "F1",
+      "publishedAt": "2026-12-24T16:00:02Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/karun-chandhok-changes-his-mind-and-names-max-verstappen-f1s-best-driver-of-2026/10884586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "4032a532e3613530be8d1ea90c60198372fcd3aa",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-24T15:00:02Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/motogp/news/motogp-all-teams-agree-transfer-window-ezpeleta/10884762/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "32bcf0454355a31b64fa4a2e415c864cae632c56",
+      "series": "F1",
+      "publishedAt": "2026-12-24T14:00:02Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884737/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "a5dcad94958f9b124187398570f6844f61aefc84",
+      "series": "F1",
+      "publishedAt": "2026-12-24T13:30:02Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/karun-chandhok-praises-isack-hadjars-qualifying-pace-but-questions-his-sunday-form/10884764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "40c96d9f7e40fe04545577174ad11a78585bd9b8",
+      "series": "F1",
+      "publishedAt": "2026-12-24T13:00:03Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/why-haass-seventh-place-tells-only-half-the-story-of-its-2026-season/10884756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "379dd134804c34f1406a250422d6a09f6ae19ec3",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-24T12:10:00Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/motogp/feature/1084011/1/2027-motogp-rider-line-up",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "2a308f2b49684155b9f0f860e7f14db07a1fe21f",
+      "series": "F1",
+      "publishedAt": "2026-12-24T11:00:02Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/charles-leclercs-maranello-move-gets-a-reality-check-from-steiner-max-doesnt-live-in-bloody-milton-/10884288/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "ee27d1ae3ba1db6d84fd5ff3bae71c945352d96a",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-24T10:29:01Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/motogp/news/why-marc-marquez-wants-to-train-like-a-motogp-rider-at-start-of-2027-despite-retirement/10884741/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "4ae030434f220611ed5689966eca127df8541c42",
+      "series": "F1",
+      "publishedAt": "2026-12-24T10:00:01Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/lambiase-had-given-up-all-hope-in-abu-dhabi-2021/10883603/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "35bef52f6ab4a56032e25d7b9c984a241bb4bb67",
+      "series": "F1",
+      "publishedAt": "2026-12-24T09:00:00Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/f1/news/1112325/1/how-lewis-hamilton-has-inspired-lando-norris-life-after-f1",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "9c411e12689a4fca109ac6b4bb52596acbeb376d",
+      "series": "F1",
+      "publishedAt": "2026-12-24T08:39:51Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/what-formula-1-teams-are-still-allowed-to-do-between-christmas-and-new-year/10884716/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "6e774e5040ace7bcb7162ac9b0123d21ce51451f",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-24T08:00:00Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/motogp/news/1112285/1/how-marc-marquez-utilised-opposite-riding-approach-motogp",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "f428ad9dda9b79913feccb7a3759393e75755ab2",
+      "series": "F1",
+      "publishedAt": "2026-12-23T23:53:00Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/fernando-alonso-pokes-fun-at-lando-norris-losing-no-1-in-f1-secret-santa/10884690/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "eabebfb86c85b0b29ac5668af8e7d82a37065db7",
+      "series": "F1",
+      "publishedAt": "2026-12-23T21:00:02Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/lando-norris-shocked-at-oscar-piastris-seafood-christmas-meal/10884676/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "3214319d30b496de73d5f9981151f55a4c9ab875",
+      "series": "F1",
+      "publishedAt": "2026-12-23T20:00:03Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/eddie-irvine-reveals-how-michael-schumacher-defied-ferraris-shocker-of-a-car-in-1996/10884669/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "0dbf1565e2722936f702be7c5d92d9f852d540e7",
+      "series": "F1",
+      "publishedAt": "2026-12-23T19:00:04Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/arvid-lindblad-and-family-volunteer-at-london-homelessness-charity/10884666/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "28b6634af50639dd8aaa13d7269d867fbcb622ea",
+      "series": "F1",
+      "publishedAt": "2026-12-23T17:10:18Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/f1-power-units-2027-all-engine-suppliers-and-contract-durations/10884593/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "7f5caba1133274ae63699456204f29618bbc4daf",
+      "series": "F1",
+      "publishedAt": "2026-12-23T17:04:41Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/oscar-piastri-swaps-f1-circuits-for-snowy-subaru-rally-car-during-winter-break/10884662/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "7a1bcf468019788428a186cc3a0b21794f7e9e63",
+      "series": "F1",
+      "publishedAt": "2026-12-23T16:00:02Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/verstappens-sim-racers-had-never-seen-anything-like-his-radio-with-lambiase/10883606/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "4251c17d01dd727e34461d9242329cfef7c49f7d",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-23T15:28:12Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/motogp/news/trackhouse-signs-moto2-champion-manu-gonzalez-to-complete-2027-motogp-grid/10884642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "aeb939b035ad4002e77e588d76576d8b6b0f04b6",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-23T15:07:00Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/motogp/news/1112316/1/trackhouse-announces-manu-gonzalez-raul-fernandezs-motogp-replacement",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "82eafa0e81ec5a9182ee8c70518b7bc71cecc4df",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-23T15:00:48Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/wsbk/news/1112455/1/former-motogp-racer-and-worldsbk-champion-confirms-next-career-move",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "71e4bf427fafdda56e0cf1e9e1c6d593f0290a85",
+      "series": "F1",
+      "publishedAt": "2026-12-23T15:00:03Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/oscar-piastri-should-leave-mclaren-for-audi-in-2028-says-steiner-calling-lando-norris-the-chosen-one/10884293/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "1651b6b7c1d2c66dfbeca52c8f59fb1fa0b2e5ae",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-23T13:12:41Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/motogp/news/what-motogp-riders-will-miss-about-the-rocket-1000cc-bikes/10884531/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "ee6d02e230fdb1c2d495bf0e9cd7172d9b96e10d",
+      "series": "F1",
+      "publishedAt": "2026-12-23T13:00:02Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/scheckter-applauds-russell-for-standing-up-to-verstappens-formula-3-tactics-i-would-have-done-the-s/10884489/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "d3c88fbaf069b7b26209ce5b14e037023afb7c22",
+      "series": "F1",
+      "publishedAt": "2026-12-23T12:00:02Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner-grading-his-2026-wow-not-wow-wow/10884286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "76234fe6850f3b043dec3f9087abc8b7a4baf353",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-23T12:00:00Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/motogp/news/1112384/1/timeline-given-when-850cc-motogp-bikes-will-be-fast-1000cc-machines",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "0dcbfff1c2c6c0d25a1e385cdd443ac43c91b8f4",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-23T12:00:00Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/motogp/news/1112252/1/motogp-2026-marco-bezzecchi-beat-marc-marquez-sundays-lost-title-saturdays",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "53b8ff640dc6473c16a6b80c6bf371ecd1333d2c",
+      "series": "F1",
+      "publishedAt": "2026-12-23T11:42:12Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "b9dba506a3445e8b6fd6781454a1be757ab94056",
+      "series": "F1",
+      "publishedAt": "2026-12-23T11:00:05Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/lambiase-really-proud-of-2025-despite-losing-the-title/10883596/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "d5556531c576bf06aac4423057958865be4984ae",
+      "series": "F1",
+      "publishedAt": "2026-12-23T11:00:00Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/f1/news/1112427/1/alex-albon-admits-williams-have-big-mountain-climb-catch-f1-midfield-rivals-2027",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "1873a4ddaf40f3460c695cb1bd83b9aa55ff5f39",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-23T10:13:52Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/motogp/news/motogp-2027-grid-all-confirmed-rider-signings/10836955/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "f4771b6772c6e131c420bc551e760cd4d8e0c3bc",
+      "series": "F1",
+      "publishedAt": "2026-12-23T10:12:21Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/jody-scheckter-tells-ferrari-to-fire-one-of-them-and-says-it-wouldnt-be-lewis/10884487/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "88c88606481e6f8332ca5d8588f691ff2214ef65",
+      "series": "F1",
+      "publishedAt": "2026-12-23T10:00:00Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/f1/news/1112417/1/george-russell-urged-leave-mercedes-and-join-rival-f1-team-guenther-steiner",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "3e323dd6073c11c69925c6cc31ef7eb9f43155f5",
+      "series": "F1",
+      "publishedAt": "2026-12-23T09:28:49Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "b065afa1f84ca985bdfe04319fac165aba2c0e51",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-23T09:00:00Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/motogp/news/1112284/1/marc-marquez-cut-same-cloth-marco-simoncelli",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "b12cb4962f6410fe7a89fc24bf51d10943b82b12",
+      "series": "F1",
+      "publishedAt": "2026-12-23T09:00:00Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/f1/news/1112323/1/fernando-alonso-reveals-his-top-four-f1-drivers-including-himself",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "782de77cfac528058cf7d2c5f50cde17f315d19c",
+      "series": "F1",
+      "publishedAt": "2026-12-22T20:00:05Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "de072ef5c070956c9542589f19d516c4a4353796",
+      "series": "F1",
+      "publishedAt": "2026-12-22T19:00:04Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "b7bfd08dd1213d8203bca90b01048157ac861a0a",
+      "series": "F1",
+      "publishedAt": "2026-12-22T17:37:37Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "a3e446d1c8d9631cd03159146aa7aac505e5228d",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-22T16:37:58Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/motogp/news/raul-fernandez-on-motogps-demanding-schedule-the-season-is-too-long-we-have-too-much-stress/10883377/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "fa51a3b9fe241ef6960e54865c6d7473dc957c6f",
+      "series": "F1",
+      "publishedAt": "2026-12-22T15:11:45Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884428/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "322911725786600f2ff90bd54b436f43bbc995e9",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-22T13:52:50Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/motogp/news/1112454/1/motogp-devastated-after-worker-dies-adelaide-track",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "3473989983b01720d623b5452a4a26fc7677c9dc",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-22T13:07:18Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/motogp/news/motogp-reports-drop-trackside-attendance-2026/10884324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "70ba791e33cb50c297f95e52b5a328974be81375",
+      "series": "MotoGP",
+      "publishedAt": "2026-12-22T12:00:00Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/motogp/news/1112382/1/ai-ogura-rates-his-breakout-2026-motogp-season",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "4aecebc55f44557934c7674d76c9e8c7dc6d90bb",
+      "series": "F1",
+      "publishedAt": "2026-12-22T11:41:12Z",
+      "source": "Motorsport.com",
+      "link": "https://www.motorsport.com/f1/news/f1-ferrari-and-the-horner-option-why-he-should-be-first-choice/10884374/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "titleFa": "",
+      "summaryFa": ""
+    },
+    {
+      "id": "93bdd23eb3412b4cf14ecd778c22747e2247f220",
+      "series": "F1",
+      "publishedAt": "2026-12-22T11:00:00Z",
+      "source": "Crash.net",
+      "link": "https://www.crash.net/f1/news/1112425/1/max-verstappen-responds-glowing-dale-earnhardt-jr-praise-ahead-daytona-debut",
+      "titleFa": "",
+      "summaryFa": ""
+    }
+  ]
 }
