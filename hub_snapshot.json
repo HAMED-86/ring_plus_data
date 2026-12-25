@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:41:04Z",
+  "generatedAt": "2026-12-25T08:48:03Z",
   "season": 2026,
   "count": 400,
   "articles": [
@@ -4018,9 +4018,8 @@
     },
     {
       "name": "standings:F1",
-      "state": "kept",
-      "rows": 36,
-      "detail": "خطای منبع؛ 36 ردیف قبلی نگه داشته شد — دسترسی به https://api.jolpi.ca/ergast/f1/current/22/qualifying.json ناموفق بود: HTTP Error 429: Too Many Requests"
+      "state": "refreshed",
+      "rows": 36
     },
     {
       "name": "results:F1",
