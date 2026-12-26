@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-26T15:11:04Z",
+  "generatedAt": "2026-12-26T19:39:07Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "90912cdd8f90731c7d0e063a80eed994a3a97deb",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-26T17:48:12Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2dEoq5pY/s6/oscar-piastri-mclaren-a10884582-b706-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
     {
       "id": "32a38facd14c02a16fbd4f8d51f1290d58397ba2",
       "series": "F1",
@@ -3991,16 +4001,6 @@
       "source": "Crash.net",
       "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460903_hires.jpg?width=1200",
       "link": "https://www.crash.net/f1/results/1112272/1/2026-f1-abu-dhabi-post-season-test-full-timings-and-results",
-      "readMinutes": 1
-    },
-    {
-      "id": "390437269a9c4ea91ac4e06fe4769f974f84da0c",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-08T13:42:18Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/27NoXxK0/s6/lando-norris-mclaren-max-verst.jpg",
-      "link": "https://www.motorsport.com/f1/news/lando-norris-f1-abu-dhabi-gp-penalty-was-straightforward-red-bull/10881504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "readMinutes": 1
     }
   ],
