@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-26T01:40:04Z",
+  "generatedAt": "2026-12-26T08:24:05Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "62c0672827810c0080789cffc8c680024cdb7115",
+      "series": "MotoGP",
+      "category": "news",
+      "publishedAt": "2026-12-26T08:00:00Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1369206_hires_1600x900.jpg?width=1200",
+      "link": "https://www.crash.net/motogp/news/1112286/1/why-aprilias-motogp-tech-boss-believes-it-can-bring-back-best-pecco-bagnaia",
+      "readMinutes": 1
+    },
     {
       "id": "a63d7533cd5364431764ecc87163f7110feaec5c",
       "series": "F1",
@@ -3991,16 +4001,6 @@
       "source": "Motorsport.com",
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/01QN71q0/s6/jorge-martin-aprilia-leads-mar.jpg",
       "link": "https://www.motorsport.com/motogp/news/jorge-martin-concedes-i-was-never-the-fastest-rider-in-2026-motogp-season/10881243/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "2a1c8ce5f366b3d0cac9de5a9a3c7bb7158094fc",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-08T11:00:00Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459567_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1112263/1/martin-brundle-weighs-lando-norris-penalty-cost-mclaren-p3",
       "readMinutes": 1
     }
   ],
