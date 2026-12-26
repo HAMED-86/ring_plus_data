@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-26T19:39:07Z",
+  "generatedAt": "2026-12-26T23:31:03Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "347e9ea680a706d84345e43f8628f9002ad0c9c2",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-26T20:00:04Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YWKAdgyY/s6/laurent-mekies-red-bull-racing-a10884571-b707-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
     {
       "id": "90912cdd8f90731c7d0e063a80eed994a3a97deb",
       "series": "F1",
@@ -3991,16 +4001,6 @@
       "source": "Motorsport.com",
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/6zoDZxl0/s6/isack-hadjar-red-bull-racing.jpg",
       "link": "https://www.motorsport.com/f1/news/red-bull-fastest-in-abu-dhabi-f1-tyre-test-ferrari-hit-by-power-unit-problems/10881558/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "e13e6eba1dd22e29015b132d7e069018afea2ec2",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-08T14:10:00Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460903_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/results/1112272/1/2026-f1-abu-dhabi-post-season-test-full-timings-and-results",
       "readMinutes": 1
     }
   ],

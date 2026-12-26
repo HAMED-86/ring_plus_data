@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T19:39:07Z",
+  "generatedAt": "2026-12-26T23:31:03Z",
   "entries": {
     "sports": {
-      "generatedAt": "2026-12-26T19:39:07Z",
+      "generatedAt": "2026-12-26T23:31:03Z",
       "season": 2026,
       "races": [
         {
@@ -3424,11 +3424,21 @@
       ]
     },
     "articles": {
-      "generatedAt": "2026-12-26T19:39:07Z",
+      "generatedAt": "2026-12-26T23:31:03Z",
       "count": 400,
       "offset": 0,
       "limit": 50,
       "articles": [
+        {
+          "id": "347e9ea680a706d84345e43f8628f9002ad0c9c2",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-26T20:00:04Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YWKAdgyY/s6/laurent-mekies-red-bull-racing-a10884571-b707-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
         {
           "id": "90912cdd8f90731c7d0e063a80eed994a3a97deb",
           "series": "F1",
@@ -3917,16 +3927,6 @@
           "source": "Motorsport.com",
           "imageUrl": "https://cdn-1.motorsport.com/images/amp/68VWGZ82/s6/max-verstappen-red-bull-racing-a10884489-b707-2.jpg",
           "link": "https://www.motorsport.com/f1/news/scheckter-applauds-russell-for-standing-up-to-verstappens-formula-3-tactics-i-would-have-done-the-s/10884489/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "d3c88fbaf069b7b26209ce5b14e037023afb7c22",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-23T12:00:02Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YvKBmn16/s6/lewis-hamilton-ferrari-a10884286-b704-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner-grading-his-2026-wow-not-wow-wow/10884286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
           "readMinutes": 1
         }
       ]
