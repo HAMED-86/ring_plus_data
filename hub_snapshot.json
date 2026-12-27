@@ -1,8 +1,68 @@
 {
-  "generatedAt": "2026-12-27T10:00:04Z",
+  "generatedAt": "2026-12-27T16:55:07Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "0f96cc8537cf519900cd060516021d404ae1797e",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-27T15:00:04Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2QedeE32/s6/gabriel-bortoleto-audi.jpg",
+      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "030f453137e3800dbea748531841b4eb23867390",
+      "series": "MotoGP",
+      "category": "news",
+      "publishedAt": "2026-12-27T14:00:04Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVPqPW0/s6/ai-ogura-trackhouse-racing.jpg",
+      "link": "https://www.motorsport.com/motogp/news/what-people-get-wrong-about-ai-oguras-personality/10884812/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "a8a8966883300af8bbcbcabcf61f0763701b37f9",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-27T11:30:14Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YMXbjXm2/s6/max-verstappen-red-bull-racing.jpg",
+      "link": "https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "c2a18576dfdfaf70af9f7e67515f9cc84afd2a4d",
+      "series": "MotoGP",
+      "category": "news",
+      "publishedAt": "2026-12-27T11:02:53Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/63QaOpE2/s6/diogo-moreira-team-lcr-honda-2.jpg",
+      "link": "https://www.motorsport.com/motogp/news/diogo-moreira-apologises-for-drink-driving-on-christmas-eve/10885124/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "dfc17c8543431ef9f2eff31b76da1b13d9561672",
+      "series": "MotoGP",
+      "category": "news",
+      "publishedAt": "2026-12-27T10:18:37Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1365601_hires.jpg?width=1200",
+      "link": "https://www.crash.net/motogp/news/1112456/1/honda-motogp-rider-diogo-moreira-involved-drink-driving-incident",
+      "readMinutes": 1
+    },
+    {
+      "id": "e83e756d37163aef08b1f2e12ca7f90b6354aab3",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-27T10:00:02Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0JXRDxpY/s6/max-verstappen-red-bull-racing-a10884315-b708-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/f1s-2030-turbo-v8s-wont-sound-like-the-old-days-warns-guenther-steiner-manage-expectations/10884315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
     {
       "id": "a4579b2d77fa66b19183fa4bfa848f2bdbfb07d5",
       "series": "F1",
@@ -3942,66 +4002,6 @@
       "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1458071_hires-1.jpg?width=1200",
       "link": "https://www.crash.net/f1/news/1112283/1/lewis-hamilton-hits-back-after-elon-musk-criticism-im-going-keep-speaking",
       "readMinutes": 1
-    },
-    {
-      "id": "f05cf9f4ae9764b48f879e7b578866ed82df6353",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-08T16:55:30Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1365397_hires_1600x900.jpg?width=1200",
-      "link": "https://www.crash.net/motogp/news/1112280/1/giacomo-agostini-surprised-and-upset-valentino-rossis-vulgar-remarks",
-      "readMinutes": 1
-    },
-    {
-      "id": "ca2effbccd9b0676a8242e5e57abec9a038fbf88",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-08T16:54:32Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2jEAe5g0/s6/lewis-hamilton-ferrari-a10881614-b708-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881614/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "185e4fa11b674db4b4bb27f2e2b44e1b295fd8e6",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-08T16:45:57Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2GzXnrK0/s6/helmut-marko-red-bull-racing.jpg",
-      "link": "https://www.motorsport.com/f1/news/got-rid-of-the-old-guy-helmut-marko-responds-to-lewis-hamiltons-criticism/10881581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "5031578e27a13ad1be880c9f8e1a842a2363f159",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-08T16:40:00Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1326694_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1112278/1/f1-announces-return-live-season-launch-event-2027",
-      "readMinutes": 1
-    },
-    {
-      "id": "7138c68293f71da8d9841e08b5092e0e9dd4bb23",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-08T15:53:12Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/254NVEN0/s6/gianpiero-lambiase-race-engine-a10881462-b707-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/max-verstappen-shares-heartwarming-farewell-post-to-gianpiero-lambiase-a-friend-for-life/10881462/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "e05c7f05df7b553ee065c9948e3e06de9d117649",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-08T15:45:00Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460637_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1112274/1/fia-stewards-criticised-over-lengthy-wait-lando-norris-penalty-verdict",
-      "readMinutes": 1
     }
   ],
   "status": [
@@ -4018,9 +4018,8 @@
     },
     {
       "name": "standings:F1",
-      "state": "kept",
-      "rows": 36,
-      "detail": "خطای منبع؛ 36 ردیف قبلی نگه داشته شد — دسترسی به https://api.jolpi.ca/ergast/f1/current/21/results.json ناموفق بود: HTTP Error 429: Too Many Requests"
+      "state": "refreshed",
+      "rows": 36
     },
     {
       "name": "results:F1",
