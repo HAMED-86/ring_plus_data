@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-27T21:21:03Z",
+  "generatedAt": "2026-12-28T01:33:03Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "f3c5cd3967552f8f95d347e13eada3adfd4ba2c3",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-27T23:47:31Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YE9EZWMY/s6/lewis-hamilton-ferrari-a10884493-b704-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
     {
       "id": "dfc17c8543431ef9f2eff31b76da1b13d9561672",
       "series": "MotoGP",
@@ -3991,16 +4001,6 @@
       "source": "Motorsport.com",
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/0R7B3bV2/s6/liam-lawson-racing-bulls.jpg",
       "link": "https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "965fb2b6d7d68b691881fd2b5f42ac5f36489e41",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-08T17:10:00Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1458071_hires-1.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1112283/1/lewis-hamilton-hits-back-after-elon-musk-criticism-im-going-keep-speaking",
       "readMinutes": 1
     }
   ],
