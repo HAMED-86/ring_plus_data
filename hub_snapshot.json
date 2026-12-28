@@ -1,8 +1,38 @@
 {
-  "generatedAt": "2026-12-28T01:33:03Z",
+  "generatedAt": "2026-12-28T09:34:07Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "f7e78175c434a3f27313b750cbeccf1f4ce7cd56",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-28T09:12:14Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6AlvmxvY/s6/max-verstappen-red-bull-racing.jpg",
+      "link": "https://www.motorsport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885159/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "ef73be5c4e5732bca2ff83d7c0f6b1366529fd9e",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-28T09:00:00Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459511_hires.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112352/1/what-lando-norris-has-learned-accept-after-short-lived-f1-reign",
+      "readMinutes": 1
+    },
+    {
+      "id": "05c9a2b8a476ea65664b1aecd0330012f78b3e7f",
+      "series": "MotoGP",
+      "category": "news",
+      "publishedAt": "2026-12-28T09:00:00Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/39-toprak-razgatlioglu-braking-motegi.jpg?width=1200",
+      "link": "https://www.crash.net/motogp/feature/1112331/1/pictures-thrills-and-spills-motogp-2026",
+      "readMinutes": 1
+    },
     {
       "id": "f3c5cd3967552f8f95d347e13eada3adfd4ba2c3",
       "series": "F1",
@@ -3971,36 +4001,6 @@
       "source": "Motorsport.com",
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/YvKBrV16/s6/max-verstappen-red-bull-racing-a10881537-b707-2.jpg",
       "link": "https://www.motorsport.com/f1/news/james-hinchcliffe-doubts-any-other-f1-driver-could-have-replicated-max-verstappens-abu-dhabi-victory/10881537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "3624c53c1dd79d5cc9d995fa96541f36dc4b486b",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-08T20:15:35Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/01QNyMD0/s6/lando-norris-mclaren.jpg",
-      "link": "https://www.motorsport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881648/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "2652ab8c7838396aceb34ea485cdcfc467e7e35c",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-08T20:11:15Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1460658_hires_0.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1112287/1/mclaren-lodges-right-review-request-over-costly-lando-norris-abu-dhabi-gp-penalty",
-      "readMinutes": 1
-    },
-    {
-      "id": "2eca82e449e9dc5a04d5bc29c82acd188729cfc3",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-08T18:06:16Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0R7B3bV2/s6/liam-lawson-racing-bulls.jpg",
-      "link": "https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "readMinutes": 1
     }
   ],
