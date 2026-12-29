@@ -1,8 +1,28 @@
 {
-  "generatedAt": "2026-12-28T20:21:04Z",
+  "generatedAt": "2026-12-29T03:13:04Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "5d97f548ef0b150fd163d69847cb0c584fe8e4ed",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-28T21:55:11Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459300_hires.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112457/1/red-bull-secures-futures-two-more-crucial-f1-figures-after-max-verstappen-and",
+      "readMinutes": 1
+    },
+    {
+      "id": "00dfeac9f12ba82586d62d893d158539d9a83846",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-28T20:25:41Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YMXbjZg2/s6/max-verstappen-red-bull-racing.jpg",
+      "link": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
     {
       "id": "36ad47a9d8354293340b4f7e89bb2455d077ce5d",
       "series": "F1",
@@ -3981,26 +4001,6 @@
       "source": "Motorsport.com",
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/YE9E8oLY/s6/lando-norris-mclaren.jpg",
       "link": "https://www.motorsport.com/f1/news/fia-sets-date-for-mclarens-right-of-review/10881848/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "305fea3ff6b4e1e893836ac078f5baec4b6a8911",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-09T16:44:09Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/Y9lNO9G2/s6/fernando-alonso-aston-martin-r-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/what-gives-fernando-alonso-cause-for-optimism-in-2027/10881819/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "3dea6e5a315e12cf7b26843924dbef084253c098",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-09T16:18:21Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6DGgwV7Y/s6/si202612090012.jpg",
-      "link": "https://www.motorsport.com/imsa/news/max-verstappen-unveils-daytona-24-hours-livery/10881827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "readMinutes": 1
     }
   ],
