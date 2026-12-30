@@ -1,8 +1,38 @@
 {
-  "generatedAt": "2026-12-30T15:56:06Z",
+  "generatedAt": "2026-12-30T21:57:03Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "f6d3169af5cf05647f2d3e8b7558c21fe6349b34",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-30T20:00:04Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6DGgddxY/s6/lewis-hamilton-charles-leclerc-a10885624-b704-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/eddie-irvine-ferraris-lewis-hamilton-charles-leclerc-rows-shouldve-been-straight-in-a-room/10885624/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "d3cf36822f158984346a04e3957fbb6494a98e9e",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-30T18:00:02Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6xEDEKm0/s6/ayrton-senna-mclaren-mp4-4-hon-a10885618-b708-2.jpg",
+      "link": "https://www.motorsport.com/f1/news/ayrton-sennas-monaco-qualifying-lap-flow-explained-by-nephew-bruno-senna/10885618/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "0e3e41558fbe4a5f1b3f539cdbc79c7e49091479",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-30T17:00:05Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2GdwM91Y/s6/arvid-lindblad-racing-bulls-al.jpg",
+      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-racing-bulls-leads-the-midfield-after-best-ever-season/10885610/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
     {
       "id": "8c4cf5251017425f4e4f19b623890dbc42574a46",
       "series": "F1",
@@ -3972,36 +4002,6 @@
       "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1370291_hires.jpg?width=1200",
       "link": "https://www.crash.net/wsbk/news/1112327/1/worldsbk-valencia-test-full-day-2-results-ducati-leads-bmw",
       "readMinutes": 1
-    },
-    {
-      "id": "2fd0fa2d3f29e4fbb8c4f54b34cef9d8dce8bb3f",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-10T15:00:00Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1126124_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1112313/1/will-buxton-compares-lando-norris-penalty-incident-lewis-hamilton-max-verstappen",
-      "readMinutes": 1
-    },
-    {
-      "id": "0b4b859a3c441e35b03b0982fcb6bb5010e583b5",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-10T14:30:02Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/63QaR182/s6/max-verstappen-red-bull-racing-a10881906-b707-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/max-verstappens-abu-dhabi-radio-i-might-have-to-retire-the-car/10881906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "ba84ab86b28d71349108b1d1f35f20a0e5f20c65",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-10T13:42:30Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YN7vObP6/s6/andrea-kimi-antonelli-mercedes-a10882018-b708-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/inside-mercedes-new-15000sq-ft-abu-dhabi-f1-club-designed-by-restoration-hardware/10882018/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
     }
   ],
   "status": [
@@ -4018,8 +4018,9 @@
     },
     {
       "name": "standings:F1",
-      "state": "refreshed",
-      "rows": 36
+      "state": "kept",
+      "rows": 36,
+      "detail": "خطای منبع؛ 36 ردیف قبلی نگه داشته شد — دسترسی به https://api.jolpi.ca/ergast/f1/current/11/results.json ناموفق بود: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "results:F1",
