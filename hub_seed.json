@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T19:07:07Z",
+  "generatedAt": "2026-12-30T01:00:07Z",
   "entries": {
     "sports": {
-      "generatedAt": "2026-12-29T19:07:07Z",
+      "generatedAt": "2026-12-30T01:00:07Z",
       "season": 2026,
       "races": [
         {
@@ -3424,11 +3424,21 @@
       ]
     },
     "articles": {
-      "generatedAt": "2026-12-29T19:07:07Z",
+      "generatedAt": "2026-12-30T01:00:07Z",
       "count": 400,
       "offset": 0,
       "limit": 50,
       "articles": [
+        {
+          "id": "c60d30c5a4f97aca01f35038658ed4ba9d80878e",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2026-12-29T23:18:22Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVxZXW0/s6/the-2026-f1-drivers-photo-a10885417-b708-2.jpg",
+          "link": "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
         {
           "id": "f51093c6a1bd9ac241cf9af313cd9ef59828ad94",
           "series": "F1",
@@ -3917,16 +3927,6 @@
           "source": "Motorsport.com",
           "imageUrl": "https://cdn-1.motorsport.com/images/amp/YWKAdgyY/s6/laurent-mekies-red-bull-racing-a10884571-b707-2.jpg",
           "link": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "90912cdd8f90731c7d0e063a80eed994a3a97deb",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-26T17:48:12Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2dEoq5pY/s6/oscar-piastri-mclaren-a10884582-b706-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
           "readMinutes": 1
         }
       ]

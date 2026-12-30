@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-29T19:07:07Z",
+  "generatedAt": "2026-12-30T01:00:07Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "c60d30c5a4f97aca01f35038658ed4ba9d80878e",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-29T23:18:22Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVxZXW0/s6/the-2026-f1-drivers-photo-a10885417-b708-2.jpg",
+      "link": "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
     {
       "id": "f51093c6a1bd9ac241cf9af313cd9ef59828ad94",
       "series": "F1",
@@ -3991,16 +4001,6 @@
       "source": "Crash.net",
       "imageUrl": "https://www.crash.net/sites/default/files/2026-07/gng_1263517_hires.jpg?width=1200",
       "link": "https://www.crash.net/motogp/news/1112311/1/motogp-legend-valentino-rossi-linked-us-racing-series-debut-2027",
-      "readMinutes": 1
-    },
-    {
-      "id": "f22e299312f49ea3eaf3f2c7c2574bbe4c2b994e",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-10T11:27:18Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/xpb_1459730_hires.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1112309/1/f1s-v8-return-2030-confirmed-key-framework-details-emerge",
       "readMinutes": 1
     }
   ],
