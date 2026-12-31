@@ -1,8 +1,48 @@
 {
-  "generatedAt": "2026-12-31T02:22:03Z",
+  "generatedAt": "2026-12-31T09:49:03Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "ec5ef32235ee2822838dcd0c0515c313f8ff9e52",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-31T09:25:46Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-08/xpb_1431076_hires.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112460/1/lando-norris-recognised-kings-new-year-honours-list",
+      "readMinutes": 1
+    },
+    {
+      "id": "dc017c3b6696d456716fb97515420953a15e1842",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-31T09:13:06Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2GdK19KY/s6/lando-norris-mclaren.jpg",
+      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-mclarens-title-defence-falls-flat-in-a-season-of-contrasts/10884639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
+    {
+      "id": "13353b6ff222caae1ace6d0c5face2f8b7626abe",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2026-12-31T09:00:00Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-11/xpb_1451025_hires.jpg?width=1200",
+      "link": "https://www.crash.net/f1/news/1112326/1/lewis-hamilton-reveals-lifestyle-fix-made-him-two-and-half-years-younger",
+      "readMinutes": 1
+    },
+    {
+      "id": "1c6b7f7ade4916a9ca545a567984332b35028c92",
+      "series": "MotoGP",
+      "category": "news",
+      "publishedAt": "2026-12-31T09:00:00Z",
+      "source": "Crash.net",
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1315043_hires_1600x900.jpg?width=1200",
+      "link": "https://www.crash.net/motogp/news/1112372/1/2026-motogp-race-winning-margins-closest-finishes-and-biggest-victories",
+      "readMinutes": 1
+    },
     {
       "id": "f6d3169af5cf05647f2d3e8b7558c21fe6349b34",
       "series": "F1",
@@ -3962,46 +4002,6 @@
       "imageUrl": "https://www.crash.net/sites/default/files/2026-12/tvs-bike.jpeg?width=1200",
       "link": "https://www.crash.net/motogp/news/1112329/1/indian-manufacturer-enters-motogp-paddock-moto2-team-2027",
       "readMinutes": 1
-    },
-    {
-      "id": "50ee0f454a88e9cae446da69cadc3891a08503d3",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-10T16:35:50Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/63QaRX82/s6/max-verstappen-red-bull-racing-a10881519-b707-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/jolyon-palmer-backs-max-verstappen-as-2027-f1-title-favourite-if-red-bull-gives-him-half-a-chance/10881519/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "5c62ce3111c401e4d2528e74a3e08df1683e0271",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-10T16:31:25Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/1a139652-e186-100a-1c36-333fcd2f7e66.jpg?width=1200",
-      "link": "https://www.crash.net/f1/news/1112257/1/jonathan-wheatley-joins-aston-martin-team-principal-f1-2027",
-      "readMinutes": 1
-    },
-    {
-      "id": "84af59275ce63f9f7e45d90c5ebbfa0ad9087175",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-10T16:29:09Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "1141d33995701a9820723889cda05b3a6cf65418",
-      "series": "MotoGP",
-      "category": "news",
-      "publishedAt": "2026-12-10T16:14:31Z",
-      "source": "Crash.net",
-      "imageUrl": "https://www.crash.net/sites/default/files/2026-12/gng_1370291_hires.jpg?width=1200",
-      "link": "https://www.crash.net/wsbk/news/1112327/1/worldsbk-valencia-test-full-day-2-results-ducati-leads-bmw",
-      "readMinutes": 1
     }
   ],
   "status": [
@@ -4018,9 +4018,8 @@
     },
     {
       "name": "standings:F1",
-      "state": "kept",
-      "rows": 36,
-      "detail": "خطای منبع؛ 36 ردیف قبلی نگه داشته شد — دسترسی به https://api.jolpi.ca/ergast/f1/current/11/results.json ناموفق بود: HTTP Error 429: Too Many Requests"
+      "state": "refreshed",
+      "rows": 36
     },
     {
       "name": "results:F1",
