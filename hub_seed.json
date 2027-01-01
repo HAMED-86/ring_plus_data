@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T23:19:04Z",
+  "generatedAt": "2027-01-01T03:57:05Z",
   "entries": {
     "sports": {
-      "generatedAt": "2026-12-31T23:19:04Z",
+      "generatedAt": "2027-01-01T03:57:05Z",
       "season": 2026,
       "races": [
         {
@@ -3424,7 +3424,7 @@
       ]
     },
     "articles": {
-      "generatedAt": "2026-12-31T23:19:04Z",
+      "generatedAt": "2027-01-01T03:57:05Z",
       "count": 400,
       "offset": 0,
       "limit": 50,
@@ -6626,7 +6626,7 @@
       "teams": [
         {
           "position": 1,
-          "points": 583,
+          "points": 584,
           "wins": 12,
           "podiums": 18,
           "driverId": "",
@@ -6636,7 +6636,7 @@
         },
         {
           "position": 2,
-          "points": 470,
+          "points": 474,
           "wins": 2,
           "podiums": 6,
           "driverId": "",

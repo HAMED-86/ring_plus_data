@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-31T23:19:05.291730+00:00",
+  "checkedAt": "2027-01-01T03:57:05.427862+00:00",
   "sources": {
     "jolpi:calendar": {
       "ok": true,
-      "rows": 23
+      "rows": 0
     },
     "jolpi:standings": {
       "ok": true,
-      "rows": 25
+      "rows": 0
     },
     "jolpi:results": {
       "ok": true,
-      "rows": 1
+      "rows": 0
     },
     "wiki:F2:calendar": {
       "ok": true,

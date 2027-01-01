@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:19:04Z",
+  "generatedAt": "2027-01-01T03:57:05Z",
   "season": 2026,
   "count": 400,
   "articles": [
@@ -4013,18 +4013,21 @@
     },
     {
       "name": "calendar:F1",
-      "state": "refreshed",
-      "rows": 23
+      "state": "kept",
+      "rows": 23,
+      "detail": "منبع خالی بود؛ 23 ردیف قبلی نگه داشته شد"
     },
     {
       "name": "standings:F1",
-      "state": "refreshed",
-      "rows": 36
+      "state": "kept",
+      "rows": 36,
+      "detail": "منبع خالی بود؛ 36 ردیف قبلی نگه داشته شد"
     },
     {
       "name": "results:F1",
-      "state": "refreshed",
-      "rows": 1007
+      "state": "kept",
+      "rows": 1007,
+      "detail": "منبع خالی بود؛ 1007 ردیف قبلی نگه داشته شد"
     },
     {
       "name": "calendar:F2",
