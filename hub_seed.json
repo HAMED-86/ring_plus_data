@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T20:20:06Z",
+  "generatedAt": "2027-01-02T01:30:04Z",
   "entries": {
     "sports": {
-      "generatedAt": "2027-01-01T20:20:06Z",
+      "generatedAt": "2027-01-02T01:30:04Z",
       "season": 2026,
       "races": [
         {
@@ -3424,11 +3424,51 @@
       ]
     },
     "articles": {
-      "generatedAt": "2027-01-01T20:20:06Z",
+      "generatedAt": "2027-01-02T01:30:04Z",
       "count": 400,
       "offset": 0,
       "limit": 50,
       "articles": [
+        {
+          "id": "2ddf5b407dfa8d31a9bf0fe4d308393609e8c726",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2027-01-02T01:00:02Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6AlvmAwY/s6/charles-leclerc-ferrari-lewis-a10885865-b704-2.jpg",
+          "link": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "277726ccf488b81ada3872fdcd2f0c589f47e588",
+          "series": "MotoGP",
+          "category": "news",
+          "publishedAt": "2027-01-01T21:14:32Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/2y7QgW96/s6/diogo-moreira-team-lcr-honda-2.jpg",
+          "link": "https://www.motorsport.com/motogp/news/honda-issues-formal-warning-to-motogp-rider-diogo-moreira-over-drink-driving-incident/10885919/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
+        {
+          "id": "74c320283f48eade6431ab81e783bb4aad31caba",
+          "series": "MotoGP",
+          "category": "news",
+          "publishedAt": "2027-01-01T20:56:48Z",
+          "source": "Crash.net",
+          "imageUrl": "https://www.crash.net/sites/default/files/2026-11/gng_1362721_hires.jpg?width=1200",
+          "link": "https://www.crash.net/motogp/news/1112462/1/honda-issues-statement-unacceptable-diogo-moreira-drink-driving-incident",
+          "readMinutes": 1
+        },
+        {
+          "id": "e13145df6df15af92b7640bd47cf1b3b8975a28a",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2027-01-01T20:37:31Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0o5A4GoY/s6/andrea-kimi-antonelli-mercedes.jpg",
+          "link": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
         {
           "id": "d700f8add0b62aae498593be97de74e43d535ef2",
           "series": "F1",
@@ -3887,46 +3927,6 @@
           "source": "Motorsport.com",
           "imageUrl": "https://cdn-1.motorsport.com/images/amp/01QNyxv0/s6/lewis-hamilton-ferrari-a10885423-b708-2.jpg",
           "link": "https://www.motorsport.com/f1/news/lewis-hamilton-takes-a-coffee-run-in-new-york-with-a-ferrari-amalfi/10885423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "5e5ece3f684841f60862e3534eb91ca0f6569abe",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-29T12:39:40Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0qgKpWBY/s6/lewis-hamilton-ferrari-a10885434-b708-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "d3e867735c9593df0fd0afed22895f73cae0b5a8",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-29T12:08:31Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6D1wQR90/s6/1-rebellion-racing-rebellion-r-a10885425-b708-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/bruno-senna-on-missing-out-on-brawns-title-winning-f1-seat-you-have-to-take-the-gambles/10885425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "02a1341a1ea09dd63eb64816544cd3a8b43d9717",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-29T11:54:39Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
-          "link": "https://www.motorsport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885390/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "3880ad17d8e9276f15d092c47376aaf8ba8f9761",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-29T11:50:05Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/6l9rEnN0/s6/zak-brown-mclaren-a10885415-b708-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/zak-brown-puts-mclaren-speedtail-production-prototype-up-for-sale/10885415/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
           "readMinutes": 1
         }
       ]
@@ -6626,7 +6626,7 @@
       "teams": [
         {
           "position": 1,
-          "points": 584,
+          "points": 583,
           "wins": 12,
           "podiums": 18,
           "driverId": "",
@@ -6636,7 +6636,7 @@
         },
         {
           "position": 2,
-          "points": 474,
+          "points": 470,
           "wins": 2,
           "podiums": 6,
           "driverId": "",
