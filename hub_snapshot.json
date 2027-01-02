@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2027-01-02T01:30:04Z",
+  "generatedAt": "2027-01-02T08:25:05Z",
   "season": 2026,
   "count": 400,
   "articles": [
+    {
+      "id": "18e8a5f6ea75fa4a7a3aa7394d3ae2cf2b2b8f51",
+      "series": "F1",
+      "category": "news",
+      "publishedAt": "2027-01-02T03:00:03Z",
+      "source": "Motorsport.com",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YK15knk0/s6/charles-leclerc-ferrari-a10885230-b704-4.jpg",
+      "link": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-reveals-jules-bianchis-leclerc-tip-off-and-the-2017-f2-shootout/10885230/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "readMinutes": 1
+    },
     {
       "id": "2ddf5b407dfa8d31a9bf0fe4d308393609e8c726",
       "series": "F1",
@@ -3991,16 +4001,6 @@
       "source": "Motorsport.com",
       "imageUrl": "https://cdn-1.motorsport.com/images/amp/0rVPJjG0/s6/max-verstappen-red-bull-racing.jpg",
       "link": "https://www.motorsport.com/f1/news/red-bull-performance-degradation-a-serious-issue-to-fix-over-winter/10882033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "readMinutes": 1
-    },
-    {
-      "id": "940a12c8129999c5bd193b2e966ac8908b616b72",
-      "series": "F1",
-      "category": "news",
-      "publishedAt": "2026-12-11T15:00:04Z",
-      "source": "Motorsport.com",
-      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0mXyvp56/s6/isack-hadjar-red-bull-racing-a10882108-b707-2.jpg",
-      "link": "https://www.motorsport.com/f1/news/isack-hadjar-admits-he-regrets-being-mean-to-former-f1-race-engineer-over-team-radio/10882108/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "readMinutes": 1
     }
   ],

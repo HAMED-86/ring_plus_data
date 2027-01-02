@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T01:30:04Z",
+  "generatedAt": "2027-01-02T08:25:05Z",
   "entries": {
     "sports": {
-      "generatedAt": "2027-01-02T01:30:04Z",
+      "generatedAt": "2027-01-02T08:25:05Z",
       "season": 2026,
       "races": [
         {
@@ -3424,11 +3424,21 @@
       ]
     },
     "articles": {
-      "generatedAt": "2027-01-02T01:30:04Z",
+      "generatedAt": "2027-01-02T08:25:05Z",
       "count": 400,
       "offset": 0,
       "limit": 50,
       "articles": [
+        {
+          "id": "18e8a5f6ea75fa4a7a3aa7394d3ae2cf2b2b8f51",
+          "series": "F1",
+          "category": "news",
+          "publishedAt": "2027-01-02T03:00:03Z",
+          "source": "Motorsport.com",
+          "imageUrl": "https://cdn-1.motorsport.com/images/amp/YK15knk0/s6/charles-leclerc-ferrari-a10885230-b704-4.jpg",
+          "link": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-reveals-jules-bianchis-leclerc-tip-off-and-the-2017-f2-shootout/10885230/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+          "readMinutes": 1
+        },
         {
           "id": "2ddf5b407dfa8d31a9bf0fe4d308393609e8c726",
           "series": "F1",
@@ -3917,16 +3927,6 @@
           "source": "Motorsport.com",
           "imageUrl": "https://cdn-1.motorsport.com/images/amp/2eZxe1lY/s6/carmelo-ezpeleta-the-ceo-of-mo.jpg",
           "link": "https://www.motorsport.com/motogp/news/stashmarc-marquez-ready-to-help-motogp-take-better-care-of-riders-if-they-need-my-advice-i-will-try/10879466/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=www",
-          "readMinutes": 1
-        },
-        {
-          "id": "0ade65d475d068427b00cfebe4fd98d91f6ba011",
-          "series": "F1",
-          "category": "news",
-          "publishedAt": "2026-12-29T13:35:03Z",
-          "source": "Motorsport.com",
-          "imageUrl": "https://cdn-1.motorsport.com/images/amp/01QNyxv0/s6/lewis-hamilton-ferrari-a10885423-b708-2.jpg",
-          "link": "https://www.motorsport.com/f1/news/lewis-hamilton-takes-a-coffee-run-in-new-york-with-a-ferrari-amalfi/10885423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
           "readMinutes": 1
         }
       ]
